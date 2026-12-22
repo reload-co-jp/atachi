@@ -1,0 +1,44 @@
+[
+  {
+    "id": "minato-mirai-p1",
+    "spotId": "minato-mirai",
+    "name": "旧横浜船渠第1号ドック（帆船日本丸）",
+    "description": "1898年に竣工した石造のドック。国の重要文化財で、帆船日本丸が係留されている。",
+    "latitude": 35.4539,
+    "longitude": 139.6325,
+    "approximate": true,
+    "observationGuide": "大正期に内陸側へ延ばされ、長さは約168mから約204mになった。陸側の端に立ち、船の長さと比べてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["bunka-dock1", "yokohama-sketch1"]
+  },
+  {
+    "id": "minato-mirai-p2",
+    "spotId": "minato-mirai",
+    "name": "ドックヤードガーデン（旧第2号ドック）",
+    "description": "1896年に竣工したドックを復元した広場。現存する民営の石造ドックでは日本で最も古い。",
+    "latitude": 35.45505,
+    "longitude": 139.63232,
+    "approximate": false,
+    "observationGuide": "底まで降りて石積みを見上げてみよう。フジツボのついた石が残るという。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["yokohama-sketch23", "jsce-dock"]
+  },
+  {
+    "id": "minato-mirai-p3",
+    "spotId": "minato-mirai",
+    "name": "造船所の船台と岸壁",
+    "description": "海へ突き出した船台に、建造中や修理中の船が並んでいた一帯。いまは陸地になっている。",
+    "latitude": 35.457,
+    "longitude": 139.633,
+    "approximate": true,
+    "observationGuide": "1974〜78年の空中写真で昔の海岸線を確かめ、いまの海までの距離と比べてみよう。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["gsi-tiles"]
+  }
+]

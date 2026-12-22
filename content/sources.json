@@ -448,5 +448,135 @@
     "accessedAt": "2026-12-22",
     "license": "CC BY-SA 4.0",
     "type": "other"
+  },
+  {
+    "id": "smtrc-ikebukuro",
+    "title": "このまちアーカイブス 池袋 「巣鴨プリズン」から「サンシャインシティ」へ",
+    "publisher": "三井住友トラスト不動産",
+    "url": "https://smtrc.jp/town-archives/city/ikebukuro/p09.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "sociologos-sugamo",
+    "title": "都市において「記憶の場」はいかにして存続するのか ——旧東京拘置所跡地開発を事例に——（PDF）",
+    "publisher": "荻堂志野（『ソシオロゴス』48号）",
+    "url": "https://www.l.u-tokyo.ac.jp/~slogos/archive/48/48_ogido.pdf",
+    "publishedAt": "2024",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "academic"
+  },
+  {
+    "id": "mof-ikebukuro",
+    "title": "路線価でひもとく街の歴史 第53回 東京都豊島区（巣鴨・大塚・池袋）",
+    "publisher": "財務省（広報誌「ファイナンス」）",
+    "url": "https://www.mof.go.jp/public_relations/finance/202407/202407m.html",
+    "publishedAt": "2024-07",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "trafficnews-narihira",
+    "title": "実はむかし駅でした「スカイツリー」「国技館」「ヨドバシAkiba」 もう一つの共通点とは？ 埋もれた「港」の痕跡",
+    "publisher": "乗りものニュース",
+    "url": "https://trafficnews.jp/post/519902/3",
+    "publishedAt": "2025-02-14",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "santatsu-skytree",
+    "title": "とうきょうスカイツリー駅、実は「浅草駅」だった時代も！ その歴史を歩いて探る",
+    "publisher": "さんたつ by 散歩の達人",
+    "url": "https://san-tatsu.jp/articles/124626/",
+    "publishedAt": "2021-09-13",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "tobu-skytree",
+    "title": "東京スカイツリータウン事業",
+    "publisher": "東武鉄道",
+    "url": "https://www.tobu.co.jp/corporation/dev/narihirabashi",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "ur-oshinari",
+    "title": "押上・業平橋駅周辺地区 東京スカイツリーのまちづくり（PDF）",
+    "publisher": "UR都市機構",
+    "url": "https://www.ur-net.go.jp/toshisaisei/comp/lrmhph000000c9d3-att/oshinari01.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "jsce-dock",
+    "title": "旧横浜船渠（株）第1号ドック・第2号ドック ─ドックからひもとく横浜港近代化の歴史に迫る─（PDF）",
+    "publisher": "土木学会（土木学会誌 Vol.104 No.9）",
+    "url": "https://jsce.or.jp/journal/student/fushigi/201909.pdf",
+    "publishedAt": "2019-09",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "academic"
+  },
+  {
+    "id": "bunka-dock1",
+    "title": "旧横浜船渠株式会社第一号船渠（ドック）",
+    "publisher": "文化庁 文化遺産オンライン",
+    "url": "https://online.bunka.go.jp/heritages/detail/196350",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "yokohama-sketch1",
+    "title": "温故知新！西区てくてくスケッチ 第一回 旧横浜船渠第1号ドック",
+    "publisher": "横浜市西区",
+    "url": "https://www.city.yokohama.lg.jp/nishi/shokai/kanko/spot/tekuteku/tekutekusketch1.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "yokohama-sketch23",
+    "title": "温故知新！西区てくてくスケッチ 第二十三回 ドックヤードガーデン",
+    "publisher": "横浜市西区",
+    "url": "https://www.city.yokohama.lg.jp/nishi/shokai/kanko/spot/tekuteku/tekutekusketch23.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "mm21-vision",
+    "title": "みなとみらい地区 将来ビジョン（PDF）",
+    "publisher": "横浜市",
+    "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/toshiseibi/mm21/mmvision.files/0017_20261126.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "mm21-chronology",
+    "title": "講演会資料：みなとみらい21の歩みと市の動向・首長の変遷年表（PDF）",
+    "publisher": "横浜市",
+    "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/toshiseibi/design/ud50th.files/0069_20220304.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
   }
 ]

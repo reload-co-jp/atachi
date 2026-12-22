@@ -28,6 +28,13 @@
     "parentRegionId": "tokyo"
   },
   {
+    "id": "ikebukuro",
+    "slug": "ikebukuro",
+    "name": "池袋",
+    "description": "明治の農村に監獄や学校が置かれ、鉄道が集まって副都心に育った地域。郊外だったころの広い敷地が、街の核に変わった。",
+    "parentRegionId": "tokyo"
+  },
+  {
     "id": "joto",
     "slug": "joto",
     "name": "城東（墨田・江東北部）",
@@ -46,6 +53,13 @@
     "slug": "kawasaki",
     "name": "川崎",
     "description": "多摩川と鉄道に恵まれ、明治の末から工場を迎え入れた街。駅前の大工場が、街の新しい中心に変わった。",
+    "parentRegionId": "kanagawa"
+  },
+  {
+    "id": "yokohama",
+    "slug": "yokohama",
+    "name": "横浜",
+    "description": "開港をきっかけに、桟橋やドック、貨物線が海辺に集まった街。港の働きが沖へ移ったあとの土地が、新しい都心になった。",
     "parentRegionId": "kanagawa"
   }
 ]

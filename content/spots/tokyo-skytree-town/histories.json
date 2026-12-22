@@ -1,0 +1,62 @@
+[
+  {
+    "id": "tokyo-skytree-town-h1",
+    "spotId": "tokyo-skytree-town",
+    "period": "1902年〜1910年",
+    "startYear": 1902,
+    "endYear": 1910,
+    "name": "吾妻橋駅",
+    "usage": "鉄道駅",
+    "description": "東武鉄道が北千住から線路を延ばし、終点の吾妻橋駅を開いた。",
+    "background": "亀戸線の開通にともなっていったん廃止され、1908年に貨物駅として復活した。",
+    "turningPoint": "1910年に旅客の扱いも再開し、浅草駅と改称した。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["trafficnews-narihira", "santatsu-skytree"]
+  },
+  {
+    "id": "tokyo-skytree-town-h2",
+    "spotId": "tokyo-skytree-town",
+    "period": "1910年〜1931年",
+    "startYear": 1910,
+    "endYear": 1931,
+    "name": "浅草駅（初代）",
+    "usage": "鉄道駅・貨物駅",
+    "description": "旅客と貨物のターミナル。貨物の増加に合わせてヤードを広げ、北十間川に通じる長い船渠を設けた。",
+    "background": "到着する荷は砂利、石材、石灰石などで、かなりの量が艀に積み替えて運ばれた。",
+    "turningPoint": "1931年に線路が隅田川を越え、現在の浅草駅が開業したため、業平橋駅と改称した。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["trafficnews-narihira", "santatsu-skytree"]
+  },
+  {
+    "id": "tokyo-skytree-town-h3",
+    "spotId": "tokyo-skytree-town",
+    "period": "1931年〜1995年",
+    "startYear": 1931,
+    "endYear": 1995,
+    "name": "業平橋駅 貨物ヤード",
+    "usage": "貨物駅",
+    "description": "旅客のターミナルの役割を浅草に譲ったあとも、貨物の拠点として使われ続けた。",
+    "background": "船渠は1950年代後半に埋め立てられ、船との積み替えは終わった。",
+    "turningPoint": "1995年に貨物の扱いを終えたとされる。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["trafficnews-narihira", "gsi-tiles"]
+  },
+  {
+    "id": "tokyo-skytree-town-h4",
+    "spotId": "tokyo-skytree-town",
+    "period": "2012年〜現在",
+    "startYear": 2012,
+    "endYear": null,
+    "name": "東京スカイツリータウン",
+    "usage": "電波塔・複合施設",
+    "description": "2006年3月に新しい電波塔の建設地に決まり、2012年5月22日に開業した。",
+    "background": "周辺では土地区画整理事業が行われ、道路や駅前広場も合わせて整えられた。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["tobu-skytree", "ur-oshinari"]
+  }
+]

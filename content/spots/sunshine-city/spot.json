@@ -1,0 +1,59 @@
+{
+  "id": "sunshine-city",
+  "slug": "sunshine-city",
+  "name": "東京拘置所（巣鴨プリズン）跡地",
+  "currentName": "サンシャインシティ・東池袋中央公園",
+  "formerName": "東京拘置所（巣鴨プリズン）",
+  "address": "東京都豊島区東池袋3-1",
+  "latitude": 35.729,
+  "longitude": 139.7187,
+  "description": "水族館や展望台のある池袋の複合施設。ここには明治の監獄に始まり、占領期に「巣鴨プリズン」と呼ばれた拘置所が、1971年まであった。",
+  "hook": "買い物や水族館に向かう人が行き交うこの街区は、76年にわたって塀の内側だった。",
+  "extentNote": "1936〜42年頃の空中写真では、塀で囲まれた敷地がサンシャインシティと東池袋中央公園の範囲を越え、南東側にも広がっている。1971年まで残った拘置所の敷地が、いまの施設と公園になった。",
+  "access": [
+    "東京メトロ有楽町線東池袋駅から徒歩",
+    "JR・私鉄・地下鉄各線の池袋駅東口から徒歩"
+  ],
+  "currentUsage": "複合施設・公園",
+  "formerUsages": ["監獄・刑務所", "拘置所"],
+  "turnedYear": 1971,
+  "regionId": "ikebukuro",
+  "categoryIds": ["government", "redevelopment"],
+  "comparison": {
+    "layerIds": ["1936", "1945", "1961", "1974", "1979"],
+    "zoom": 16,
+    "note": "1961〜69年までは、塀の中に細長い棟が何列も並びます。1974〜78年の写真では更地になり、1979〜83年には高層ビルが長い影を落としています。"
+  },
+  "mainImage": null,
+  "historyIds": [
+    "sunshine-city-h1",
+    "sunshine-city-h2",
+    "sunshine-city-h3",
+    "sunshine-city-h4",
+    "sunshine-city-h5"
+  ],
+  "fieldPointIds": [
+    "sunshine-city-p1",
+    "sunshine-city-p2",
+    "sunshine-city-p3",
+    "sunshine-city-p4"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "tokyo-midtown",
+      "reason": "占領期に米軍に接収され、のちに大規模な複合施設になった国の土地。"
+    },
+    {
+      "spotId": "nishi-shinjuku",
+      "reason": "同じ副都心で、広い公共施設の跡地が超高層の街になった例。"
+    }
+  ],
+  "questions": [
+    "町が望んで招いた施設が、なぜのちに移転を求められるようになったのだろう。",
+    "公園の碑は、正面と裏面で何を伝えているだろう。書かれていないことは何だろう。"
+  ],
+  "article": "spots/sunshine-city",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}
