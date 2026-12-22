@@ -1,0 +1,58 @@
+[
+  {
+    "id": "saitama-shintoshin-p1",
+    "spotId": "saitama-shintoshin",
+    "name": "さいたま新都心駅の自由通路と線路",
+    "description": "駅の西側に、いまも貨物列車の通る線路が残る。",
+    "latitude": 35.89363,
+    "longitude": 139.63394,
+    "approximate": true,
+    "observationGuide": "旅客のホームと、その西側の線路の数を数えてみよう。操車場の名残を最も実感できる。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["omiya-yard-wikipedia"]
+  },
+  {
+    "id": "saitama-shintoshin-p2",
+    "spotId": "saitama-shintoshin",
+    "name": "さいたまスーパーアリーナ",
+    "description": "操車場の跡地に建つ大型アリーナ。",
+    "latitude": 35.89511,
+    "longitude": 139.63075,
+    "approximate": false,
+    "observationGuide": "空中写真を重ねると、線路が束になっていた場所にあたる。建物の向きと線路の向きを比べよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["saitama-shintoshin-city", "gsi-tiles"]
+  },
+  {
+    "id": "saitama-shintoshin-p3",
+    "spotId": "saitama-shintoshin",
+    "name": "けやきひろば",
+    "description": "ケヤキの木が規則正しく並ぶ広場。",
+    "latitude": 35.89322,
+    "longitude": 139.63117,
+    "approximate": false,
+    "observationGuide": "木々の足元が、かつて何本もの線路だったことを思い浮かべながら歩いてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["saitama-shintoshin-city"]
+  },
+  {
+    "id": "saitama-shintoshin-p4",
+    "spotId": "saitama-shintoshin",
+    "name": "貨車が並んでいた線路の束",
+    "description": "両端がすぼまり、中央がふくらんだ形に広がっていた線路。",
+    "latitude": 35.8928,
+    "longitude": 139.6325,
+    "approximate": true,
+    "observationGuide": "1974〜78年の空中写真で、線路が分かれていく様子をたどってみよう。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["gsi-tiles"]
+  }
+]

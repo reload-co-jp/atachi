@@ -1,0 +1,47 @@
+[
+  {
+    "id": "saitama-shintoshin-h1",
+    "spotId": "saitama-shintoshin",
+    "period": "1927年〜1984年",
+    "startYear": 1927,
+    "endYear": 1984,
+    "name": "大宮操車場",
+    "usage": "鉄道操車場",
+    "description": "大宮駅の付属設備として開設された。1961年には、貨物の扱いと操車を担う「大宮操駅」が置かれた。",
+    "background": "貨車を行き先ごとに仕分け、列車を組み直す場所。大宮の鉄道貨物の拠点だった。",
+    "turningPoint": "鉄道貨物が衰え、1984年2月のダイヤ改正で操車場の機能が廃止された。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["omiya-yard-wikipedia", "gsi-tiles"]
+  },
+  {
+    "id": "saitama-shintoshin-h2",
+    "spotId": "saitama-shintoshin",
+    "period": "1984年〜2000年",
+    "startYear": 1984,
+    "endYear": 2000,
+    "name": "跡地の整備",
+    "usage": "開発用地",
+    "description": "1986年に貨物駅としても廃止され、敷地が大きく縮小した。1989年に国の行政機関の移転が決まり、1991年に工事が始まった。",
+    "background": "埼玉県は、首都の機能を分担する新しい都市づくりを目指していた。",
+    "turningPoint": "2000年5月に、さいたま新都心がまちびらきを迎えた。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["omiya-yard-wikipedia", "gendai-shintoshin"]
+  },
+  {
+    "id": "saitama-shintoshin-h3",
+    "spotId": "saitama-shintoshin",
+    "period": "2000年〜現在",
+    "startYear": 2000,
+    "endYear": null,
+    "name": "さいたま新都心",
+    "usage": "業務・文化・商業地区",
+    "description": "さいたまスーパーアリーナやけやきひろば、国の機関、オフィスビル、商業施設などが集まる街になった。",
+    "background": "まちびらきに先立つ2000年4月に、さいたま新都心駅が開業した。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["saitama-shintoshin-city", "omiya-yard-wikipedia"]
+  }
+]

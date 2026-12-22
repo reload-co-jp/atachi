@@ -1,0 +1,58 @@
+[
+  {
+    "id": "tsukiji-market-p1",
+    "spotId": "tsukiji-market",
+    "name": "浜離宮前踏切の警報機",
+    "description": "市場へ向かう貨物線の踏切にあった警報機。線路がなくなったあとも、市場関係者らの働きかけで残された。",
+    "latitude": 35.66464,
+    "longitude": 139.76363,
+    "approximate": false,
+    "observationGuide": "警報機の前を通る道が線路の跡。汐留と築地のどちらへ続いていたのか、道の向きを確かめよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["trafficnews-tsukiji", "trafficnews-tsukiji-end"]
+  },
+  {
+    "id": "tsukiji-market-p2",
+    "spotId": "tsukiji-market",
+    "name": "築地大橋からの眺め",
+    "description": "隅田川の河口近くに架かる橋。市場の跡地のすぐ脇を通る。",
+    "latitude": 35.65926,
+    "longitude": 139.7708,
+    "approximate": false,
+    "observationGuide": "橋の歩道から跡地の広さを見渡してみよう。工事の区域には立ち入らないこと。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["gsi-tiles"]
+  },
+  {
+    "id": "tsukiji-market-p3",
+    "spotId": "tsukiji-market",
+    "name": "弧を描いた市場の建物",
+    "description": "水産物の売場が円弧の形に並び、その外周に線路が敷かれていた。建物は残っていない。",
+    "latitude": 35.6612,
+    "longitude": 139.7703,
+    "approximate": true,
+    "observationGuide": "空中写真で弧の向きを確かめ、川岸の線と見比べてみよう。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["trafficnews-tsukiji", "gsi-tiles"]
+  },
+  {
+    "id": "tsukiji-market-p4",
+    "spotId": "tsukiji-market",
+    "name": "浴恩園の二つの池",
+    "description": "「春風の池」「秋風の池」と呼ばれた、潮の満ち引きする池。関東大震災後に埋め立てられた。",
+    "latitude": 35.662,
+    "longitude": 139.77,
+    "approximate": true,
+    "observationGuide": "川向かいの浜離宮恩賜庭園には、同じように海水を引き入れた池がある。失われた庭の姿を想像する手がかりにしたい。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["tsukiji-maizou"]
+  }
+]

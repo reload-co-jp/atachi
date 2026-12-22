@@ -1,0 +1,62 @@
+[
+  {
+    "id": "tsukiji-market-h1",
+    "spotId": "tsukiji-market",
+    "period": "1792年〜1829年",
+    "startYear": 1792,
+    "endYear": 1829,
+    "name": "浴恩園",
+    "usage": "大名の庭園",
+    "description": "老中を務めた松平定信が譲り受けて隠居所とし、庭園をつくった。海水を引き入れた二つの池があった。",
+    "background": "一帯は江戸時代に海を埋め立てた土地で、それ以前には稲葉家や一橋家の屋敷があった。",
+    "turningPoint": "1829年の大火で焼失した。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["tsukiji-maizou", "tsukiji-kentou"]
+  },
+  {
+    "id": "tsukiji-market-h2",
+    "spotId": "tsukiji-market",
+    "period": "1872年頃〜1923年",
+    "startYear": 1872,
+    "endYear": 1923,
+    "name": "海軍省用地",
+    "usage": "海軍施設",
+    "description": "大名屋敷が明治政府に接収され、海軍の用地となった。海軍兵学校の生徒館や、海軍軍医学校が置かれた。",
+    "background": "浴恩園の二つの池は、海軍の時代にも残されていた。",
+    "turningPoint": "1923年の関東大震災で大きな被害を受けた。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["tsukiji-maizou", "tsukiji-kentou"]
+  },
+  {
+    "id": "tsukiji-market-h3",
+    "spotId": "tsukiji-market",
+    "period": "1935年〜2018年",
+    "startYear": 1935,
+    "endYear": 2018,
+    "name": "築地市場",
+    "usage": "中央卸売市場",
+    "description": "震災後、日本橋の魚河岸と京橋の青物市場が移り、1935年に中央卸売市場として開設された。",
+    "background": "荷は、汐留駅からの引き込み線と、隅田川の桟橋から運び込まれた。戦後は1955年まで米軍の接収も受けた。",
+    "turningPoint": "2018年10月に閉場し、豊洲へ移転した。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["tsukiji-maizou", "tsukiji-kentou", "tsukiji-chiku"]
+  },
+  {
+    "id": "tsukiji-market-h4",
+    "spotId": "tsukiji-market",
+    "period": "2018年〜現在",
+    "startYear": 2018,
+    "endYear": null,
+    "name": "築地地区まちづくり事業",
+    "usage": "再開発区域",
+    "description": "2019年に東京都がまちづくり方針を定め、2024年に事業予定者を決めた。2025年8月に基本計画がまとめられた。",
+    "background": "多機能のスタジアムや、国際会議施設、ホテルなどが計画されている。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["tsukiji-chiku"]
+  }
+]

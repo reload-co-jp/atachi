@@ -1,0 +1,58 @@
+{
+  "id": "saitama-shintoshin",
+  "slug": "saitama-shintoshin",
+  "name": "大宮操車場跡地",
+  "currentName": "さいたま新都心",
+  "formerName": "大宮操車場",
+  "address": "埼玉県さいたま市中央区新都心ほか",
+  "latitude": 35.894,
+  "longitude": 139.6318,
+  "description": "大型アリーナと国の機関の高層ビルが並ぶ街。ここには、貨車を行き先ごとに組み替える広大な操車場があった。",
+  "hook": "何万人もの観客が集まるアリーナの足元は、かつて貨車が行き交う線路で埋まっていた。",
+  "extentNote": "操車場は、いまの線路の西側に南北に長く広がっていた。跡地はその一部で、残った線路では現在も貨物列車が運行されている。駅の東側の商業施設は、操車場の範囲の外にあたる。",
+  "access": ["JRさいたま新都心駅からすぐ", "JR埼京線北与野駅から徒歩"],
+  "currentUsage": "業務・文化・商業地区",
+  "formerUsages": ["鉄道操車場"],
+  "turnedYear": 1984,
+  "regionId": "omiya",
+  "categoryIds": ["railway", "redevelopment"],
+  "comparison": {
+    "layerIds": ["1945", "1961", "1974", "1984", "1987"],
+    "zoom": 16,
+    "note": "1984〜86年までは、何十本もの線路が紡錘形に広がっています。1987〜90年には線路の多くがはがされ、土の見える空き地に変わっています。"
+  },
+  "mainImage": null,
+  "historyIds": [
+    "saitama-shintoshin-h1",
+    "saitama-shintoshin-h2",
+    "saitama-shintoshin-h3"
+  ],
+  "fieldPointIds": [
+    "saitama-shintoshin-p1",
+    "saitama-shintoshin-p2",
+    "saitama-shintoshin-p3",
+    "saitama-shintoshin-p4"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "shiodome",
+      "reason": "鉄道貨物の変化で役目を終え、官民の高層ビル街になった。"
+    },
+    {
+      "spotId": "tokyo-skytree-town",
+      "reason": "貨物ヤードの跡地に、人を集める大きな施設が建った例。"
+    },
+    {
+      "spotId": "akihabara-udx",
+      "reason": "鉄道貨物と結びついた土地が、再開発で業務の街になった。"
+    }
+  ],
+  "questions": [
+    "操車場の細長い形は、いまの街路や建物の並びのどこに残っているだろう。",
+    "線路の東側と西側で、街のつくりはどう違うだろう。"
+  ],
+  "article": "spots/saitama-shintoshin",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

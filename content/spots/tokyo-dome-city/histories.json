@@ -1,0 +1,62 @@
+[
+  {
+    "id": "tokyo-dome-city-h1",
+    "spotId": "tokyo-dome-city",
+    "period": "1629年〜1869年",
+    "startYear": 1629,
+    "endYear": 1869,
+    "name": "水戸徳川家 小石川屋敷",
+    "usage": "大名屋敷",
+    "description": "初代の徳川頼房が拝領した低湿地に屋敷を築き、庭園をつくった。1657年の明暦の大火のあと、上屋敷となった。",
+    "background": "神田上水が敷地に引き入れられ、庭園の池に使われた。庭園は二代光圀の時代に「後楽園」と名づけられた。",
+    "turningPoint": "明治維新後、新政府の所有となった。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["smtrc-korakuen", "korakuen-plan"]
+  },
+  {
+    "id": "tokyo-dome-city-h2",
+    "spotId": "tokyo-dome-city",
+    "period": "1871年〜1935年頃",
+    "startYear": 1871,
+    "endYear": 1935,
+    "name": "東京砲兵工廠",
+    "usage": "兵器工場",
+    "description": "陸軍の兵器をつくる工場。1871年に造兵司が置かれ、1879年に東京砲兵工廠と改称した。",
+    "background": "庭園も工場になる予定だったが、山縣有朋らの提言で残された。1923年に改称し、同じ年の関東大震災で大きな被害を受けた。",
+    "turningPoint": "1931年から1935年にかけて小倉へ移転した。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["smtrc-korakuen", "korakuen-plan"]
+  },
+  {
+    "id": "tokyo-dome-city-h3",
+    "spotId": "tokyo-dome-city",
+    "period": "1937年〜1987年",
+    "startYear": 1937,
+    "endYear": 1987,
+    "name": "後楽園球場",
+    "usage": "野球場",
+    "description": "払い下げられた跡地に、プロ野球の興行を主な目的とする球場が開場した。",
+    "background": "戦時中は陸軍に接収され、グラウンドで芋などが栽培された。戦後は競輪場や遊園地も加わり、娯楽の街になった。",
+    "turningPoint": "ドームの建設にともない、50年の歴史を閉じた。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["smtrc-korakuen-leisure", "tokyo-dome-history"]
+  },
+  {
+    "id": "tokyo-dome-city-h4",
+    "spotId": "tokyo-dome-city",
+    "period": "1988年〜現在",
+    "startYear": 1988,
+    "endYear": null,
+    "name": "東京ドームシティ",
+    "usage": "スポーツ・娯楽施設",
+    "description": "競輪場の跡地に、日本初のドーム球場である東京ドームが開場した。",
+    "background": "球場のあった場所も含めて整備が進み、複合施設となった。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["smtrc-korakuen-leisure", "tokyo-dome-history"]
+  }
+]

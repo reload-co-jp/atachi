@@ -14,10 +14,24 @@
     "parentRegionId": null
   },
   {
+    "id": "saitama",
+    "slug": "saitama",
+    "name": "埼玉県",
+    "description": "東京から北へ向かう街道と鉄道が通る県。線路の分かれ目に、鉄道の大きな施設が置かれた。",
+    "parentRegionId": null
+  },
+  {
     "id": "toshin",
     "slug": "toshin",
     "name": "都心（千代田・港）",
     "description": "大名屋敷の広い敷地が、明治以降に駅や軍、官庁の用地となった地域。大きな区画が、そのまま次の時代へ引き継がれてきた。",
+    "parentRegionId": "tokyo"
+  },
+  {
+    "id": "bunkyo",
+    "slug": "bunkyo",
+    "name": "文京",
+    "description": "台地と谷が入り組む、江戸の武家地。大名屋敷の庭園と広い敷地が、公園や工場、学校に引き継がれた。",
     "parentRegionId": "tokyo"
   },
   {
@@ -61,5 +75,12 @@
     "name": "横浜",
     "description": "開港をきっかけに、桟橋やドック、貨物線が海辺に集まった街。港の働きが沖へ移ったあとの土地が、新しい都心になった。",
     "parentRegionId": "kanagawa"
+  },
+  {
+    "id": "omiya",
+    "slug": "omiya",
+    "name": "大宮・さいたま新都心",
+    "description": "鉄道の分岐点として育った街。貨車を組み替えた広い線路の跡が、新しい都心に変わった。",
+    "parentRegionId": "saitama"
   }
 ]

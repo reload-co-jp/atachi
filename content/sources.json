@@ -578,5 +578,125 @@
     "accessedAt": "2026-12-22",
     "license": null,
     "type": "public"
+  },
+  {
+    "id": "smtrc-korakuen",
+    "title": "このまちアーカイブス 文京 戦前期までの「後楽園」",
+    "publisher": "三井住友トラスト不動産",
+    "url": "https://smtrc.jp/town-archives/city/bunkyo/p08.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "smtrc-korakuen-leisure",
+    "title": "このまちアーカイブス 文京 レジャー・スポーツエリアとなった後楽園",
+    "publisher": "三井住友トラスト不動産",
+    "url": "https://smtrc.jp/town-archives/city/bunkyo/p09.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "korakuen-plan",
+    "title": "東京都における文化財庭園の保存活用計画（小石川後楽園）（PDF）",
+    "publisher": "東京都建設局",
+    "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000029842.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "tokyo-dome-history",
+    "title": "東京ドームの歴史",
+    "publisher": "東京ドーム",
+    "url": "https://www.tokyo-dome.co.jp/dome/baseball/fan_information/history/1/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "tsukiji-maizou",
+    "title": "築地市場跡地に係る埋蔵文化財試掘調査委託（5築-3）業務報告書（PDF）",
+    "publisher": "東京都第一市街地整備事務所",
+    "url": "https://www.toshiseibi.metro.tokyo.lg.jp/documents/d/toshiseibi/pdf_bosai_toshi_saisei_data_maizou_bunkazai_houkoku_r05",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "tsukiji-kentou",
+    "title": "築地再開発検討会議 資料2 補足説明（PDF）",
+    "publisher": "東京都都市整備局",
+    "url": "https://www.toshiseibi.metro.tokyo.lg.jp/bosai/toshi_saisei/data/saisei0801_31.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "tsukiji-chiku",
+    "title": "築地四・五・六丁目地区に係る都市計画案の説明会 資料1（PDF）",
+    "publisher": "東京都都市整備局",
+    "url": "https://www.toshiseibi.metro.tokyo.lg.jp/documents/d/toshiseibi/2026-11-24-141658-443",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "trafficnews-tsukiji",
+    "title": "「銀座唯一の踏切」が物語る築地の歴史 特急貨物列車が行き交った東京市場線（1ページ）",
+    "publisher": "乗りものニュース",
+    "url": "https://trafficnews.jp/post/80509",
+    "publishedAt": "2018-06-10",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "trafficnews-tsukiji-end",
+    "title": "「銀座唯一の踏切」が物語る築地の歴史 特急貨物列車が行き交った東京市場線（3ページ）",
+    "publisher": "乗りものニュース",
+    "url": "https://trafficnews.jp/post/80509/3",
+    "publishedAt": "2018-06-10",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "omiya-yard-wikipedia",
+    "title": "大宮操車場",
+    "publisher": "Wikipedia（日本語版）",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%AE%AE%E6%93%8D%E8%BB%8A%E5%A0%B4",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  },
+  {
+    "id": "gendai-shintoshin",
+    "title": "5月5日 さいたま新都心が街びらき（2000年）",
+    "publisher": "現代ビジネス（講談社ブルーバックス編集部）",
+    "url": "https://gendai.media/articles/-/72244",
+    "publishedAt": "2020-05-05",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "saitama-shintoshin-city",
+    "title": "さいたま新都心 まちづくりの軌跡（PDF）",
+    "publisher": "さいたま市",
+    "url": "https://www.city.saitama.lg.jp/001/010/011/002/002/p085755_d/fil/p1-2.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
   }
 ]
