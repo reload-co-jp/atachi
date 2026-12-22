@@ -1,0 +1,62 @@
+[
+  {
+    "id": "yokohama-red-brick-h1",
+    "spotId": "yokohama-red-brick",
+    "period": "1911年〜1945年",
+    "startYear": 1911,
+    "endYear": 1945,
+    "name": "新港埠頭の倉庫",
+    "usage": "税関倉庫",
+    "description": "国の模範倉庫として建てられた。2号倉庫が1911年、1号倉庫が1913年に竣工した。葉タバコや羊毛、洋酒などを扱った。",
+    "background": "埋め立てでつくられた新港埠頭に置かれ、1943年まで横浜税関が管理した。",
+    "turningPoint": "1923年の関東大震災で1号倉庫が大きな被害を受け、1930年まで復旧工事が行われた。終戦後は米軍に接収された。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["yokohama-renga-history", "yokohama-renga-overview"]
+  },
+  {
+    "id": "yokohama-red-brick-h2",
+    "spotId": "yokohama-red-brick",
+    "period": "1945年〜1956年",
+    "startYear": 1945,
+    "endYear": 1956,
+    "name": "米軍の港湾司令部",
+    "usage": "米軍施設",
+    "description": "1階が事務室、2階と3階が倉庫として使われた。",
+    "background": "税関の倉庫だった建物が、戦後の接収で別の役割を担うことになった。",
+    "turningPoint": "1956年に接収が解除された。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["yokohama-renga-history"]
+  },
+  {
+    "id": "yokohama-red-brick-h3",
+    "spotId": "yokohama-red-brick",
+    "period": "1956年〜1989年",
+    "startYear": 1956,
+    "endYear": 1989,
+    "name": "税関倉庫・公共上屋",
+    "usage": "倉庫",
+    "description": "1号倉庫は税関の倉庫、2号倉庫は公共の上屋として、再び港の荷物を扱った。",
+    "background": "港の物流は、ほかの埠頭へ移っていった。1976年には取引量が激減した。",
+    "turningPoint": "1989年に倉庫としての用途が廃止された。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["yokohama-renga-history", "yokohama-renga-overview"]
+  },
+  {
+    "id": "yokohama-red-brick-h4",
+    "spotId": "yokohama-red-brick",
+    "period": "2002年〜現在",
+    "startYear": 2002,
+    "endYear": null,
+    "name": "横浜赤レンガ倉庫",
+    "usage": "文化・商業施設",
+    "description": "1号館は文化施設、2号館は商業施設として、2002年4月12日に開業した。",
+    "background": "1992年に横浜市が国から取得し、補強と改修を行った。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["yokohama-renga-overview", "yokohama-renga-history"]
+  }
+]

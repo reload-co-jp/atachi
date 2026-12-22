@@ -1,0 +1,58 @@
+{
+  "id": "itabashi-gunpowder",
+  "slug": "itabashi-gunpowder",
+  "name": "板橋火薬製造所跡地",
+  "currentName": "加賀公園・板橋区史跡公園（仮称）の予定地",
+  "formerName": "陸軍板橋火薬製造所",
+  "address": "東京都板橋区加賀1丁目",
+  "latitude": 35.75288,
+  "longitude": 139.71983,
+  "description": "石神井川のほとりに残る、官営の火薬工場の跡。加賀藩の下屋敷だった土地で、戦後は研究所が入り、国の史跡になった。",
+  "hook": "公園の小さな山は、大名庭園の築山であり、火薬の試射の的でもあった。",
+  "extentNote": "下屋敷も火薬製造所も、加賀公園より広い一帯に及んでいた。国の史跡に指定されたのは、加賀1丁目7・8番の地域とそこに残る遺構や建物。",
+  "access": ["都営三田線新板橋駅から徒歩", "JR埼京線十条駅・板橋駅から徒歩"],
+  "currentUsage": "公園・史跡",
+  "formerUsages": ["大名屋敷", "火薬製造所", "研究所"],
+  "turnedYear": 1945,
+  "regionId": "nerima-itabashi",
+  "categoryIds": ["military", "factory", "daimyo"],
+  "comparison": {
+    "layerIds": ["1936", "1945", "1961", "1974", "1987"],
+    "zoom": 16,
+    "note": "石神井川に沿って緑が続き、その周りに工場の細長い建物が並んでいます。戦後の写真でも、多くの建物が残っていることがわかります。"
+  },
+  "mainImage": null,
+  "historyIds": [
+    "itabashi-gunpowder-h1",
+    "itabashi-gunpowder-h2",
+    "itabashi-gunpowder-h3",
+    "itabashi-gunpowder-h4"
+  ],
+  "fieldPointIds": [
+    "itabashi-gunpowder-p1",
+    "itabashi-gunpowder-p2",
+    "itabashi-gunpowder-p3"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "tokyo-dome-city",
+      "reason": "大名屋敷の跡に置かれた、陸軍のもう一つの工場。"
+    },
+    {
+      "spotId": "yebisu-garden-place",
+      "reason": "水を利用した工場が、街の記憶として残る例。"
+    },
+    {
+      "spotId": "tokyo-midtown",
+      "reason": "大名屋敷から軍の用地へと変わった土地。"
+    }
+  ],
+  "questions": [
+    "火薬をつくった場所が、戦後に宇宙や化学を研究する場所になった。何が引き継がれたのだろう。",
+    "戦争に関わる工場の跡を、史跡として残す意味は何だろう。"
+  ],
+  "article": "spots/itabashi-gunpowder",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

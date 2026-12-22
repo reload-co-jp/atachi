@@ -1,0 +1,44 @@
+[
+  {
+    "id": "yokohama-red-brick-p1",
+    "spotId": "yokohama-red-brick",
+    "name": "2号館",
+    "description": "1911年に竣工した倉庫。いまは商業施設になっている。",
+    "latitude": 35.4525,
+    "longitude": 139.6427,
+    "approximate": true,
+    "observationGuide": "れんがの壁と、窓の扉やひさしを観察しよう。腐食していた部分を復元した工事の成果でもある。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["yokohama-renga-history", "yokohama-renga-preservation"]
+  },
+  {
+    "id": "yokohama-red-brick-p2",
+    "spotId": "yokohama-red-brick",
+    "name": "1号館",
+    "description": "1913年に竣工し、関東大震災で大きな被害を受けた倉庫。いまは文化施設になっている。",
+    "latitude": 35.4518,
+    "longitude": 139.6436,
+    "approximate": true,
+    "observationGuide": "2号館と長さを見比べてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["yokohama-renga-history"]
+  },
+  {
+    "id": "yokohama-red-brick-p3",
+    "spotId": "yokohama-red-brick",
+    "name": "二棟のあいだの広場",
+    "description": "倉庫にはさまれた広場。催しの会場にもなる。",
+    "latitude": 35.4521,
+    "longitude": 139.6432,
+    "approximate": true,
+    "observationGuide": "二棟と海の位置関係を確かめ、荷物がどこから運び込まれたかを想像してみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["gsi-tiles"]
+  }
+]

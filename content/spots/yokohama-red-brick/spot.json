@@ -1,0 +1,58 @@
+{
+  "id": "yokohama-red-brick",
+  "slug": "yokohama-red-brick",
+  "name": "新港埠頭の税関倉庫跡地",
+  "currentName": "横浜赤レンガ倉庫",
+  "formerName": "新港埠頭の税関倉庫",
+  "address": "神奈川県横浜市中区新港1丁目",
+  "latitude": 35.4524,
+  "longitude": 139.64291,
+  "description": "港に面した二棟のれんが造りの倉庫。明治の末から大正の初めに建てられ、倉庫の役目を終えたあと、文化と商業の施設に生まれ変わった。",
+  "hook": "跡地に残ったのは、建物そのものだった。",
+  "extentNote": "ここで扱うのは二棟の倉庫とその周り。倉庫のあった新港埠頭は、いまのみなとみらい21地区の一部になっている。",
+  "access": ["みなとみらい線馬車道駅・日本大通り駅から徒歩"],
+  "currentUsage": "文化・商業施設",
+  "formerUsages": ["税関倉庫", "米軍の司令部", "公共の倉庫"],
+  "turnedYear": 1989,
+  "regionId": "yokohama",
+  "categoryIds": ["waterfront"],
+  "comparison": {
+    "layerIds": ["1945", "1961", "1974", "1987"],
+    "zoom": 17,
+    "note": "海に突き出した埠頭に、細長い倉庫が何棟も並んでいます。現在の写真では周りの倉庫がなくなり、二棟の赤レンガ倉庫が残っています。"
+  },
+  "mainImage": null,
+  "historyIds": [
+    "yokohama-red-brick-h1",
+    "yokohama-red-brick-h2",
+    "yokohama-red-brick-h3",
+    "yokohama-red-brick-h4"
+  ],
+  "fieldPointIds": [
+    "yokohama-red-brick-p1",
+    "yokohama-red-brick-p2",
+    "yokohama-red-brick-p3"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "minato-mirai",
+      "reason": "隣り合う造船所の跡地に生まれた街。"
+    },
+    {
+      "spotId": "akihabara-udx",
+      "reason": "物流の役目を終えた土地が、人の集まる場所になった例。"
+    },
+    {
+      "spotId": "tokyo-international-forum",
+      "reason": "役目を終えた公共の土地を、文化のために使う例。"
+    }
+  ],
+  "questions": [
+    "建物を残して使い続けることと、記録だけを残すことは、何が違うだろう。",
+    "二棟の大きさが違うのはなぜだろう。震災の被害と合わせて考えてみよう。"
+  ],
+  "article": "spots/yokohama-red-brick",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

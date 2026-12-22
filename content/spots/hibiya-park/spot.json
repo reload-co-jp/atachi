@@ -1,0 +1,52 @@
+{
+  "id": "hibiya-park",
+  "slug": "hibiya-park",
+  "name": "日比谷練兵場跡地",
+  "currentName": "日比谷公園",
+  "formerName": "日比谷練兵場（陸軍操練所）",
+  "address": "東京都千代田区日比谷公園",
+  "latitude": 35.67404,
+  "longitude": 139.75632,
+  "description": "官庁街と日比谷の街のあいだにある、1903年開園の公園。大名屋敷の跡に陸軍の練兵場が置かれ、その跡地につくられた。",
+  "hook": "池の水面は、江戸城の濠の名残である。",
+  "extentNote": "ここでは、いまの日比谷公園の区域を扱う。練兵場の範囲が公園の区域とどこまで一致するかは確認できていない。",
+  "access": [
+    "東京メトロ・都営地下鉄日比谷駅からすぐ",
+    "東京メトロ霞ケ関駅から徒歩"
+  ],
+  "currentUsage": "都市公園",
+  "formerUsages": ["大名屋敷", "練兵場"],
+  "turnedYear": 1886,
+  "regionId": "toshin",
+  "categoryIds": ["military", "daimyo"],
+  "comparison": {
+    "layerIds": ["1936", "1945", "1961", "1974", "1987"],
+    "zoom": 17,
+    "note": "公園になったあとの写真です。どの年代にも、曲線の園路と池が見えます。公園の形が保たれる一方で、周りの建物は大きくなっていきます。"
+  },
+  "mainImage": null,
+  "historyIds": ["hibiya-park-h1", "hibiya-park-h2", "hibiya-park-h3"],
+  "fieldPointIds": ["hibiya-park-p1", "hibiya-park-p2", "hibiya-park-p3"],
+  "relatedSpots": [
+    {
+      "spotId": "yoyogi-park",
+      "reason": "練兵場の跡地にできた、もう一つの大きな公園。"
+    },
+    {
+      "spotId": "tokyo-midtown",
+      "reason": "大名屋敷から陸軍の用地になった、都心の土地。"
+    },
+    {
+      "spotId": "tokyo-international-forum",
+      "reason": "歩いて行ける、都庁舎の跡地。"
+    }
+  ],
+  "questions": [
+    "軍の土地が市民の公園になったとき、人々は最初に何をして過ごしただろう。",
+    "都心の公園は、建物が建つことをどうやって免れてきたのだろう。"
+  ],
+  "article": "spots/hibiya-park",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ario-kitasuna-p1",
+    "spotId": "ario-kitasuna",
+    "name": "「小名木川駅前」交差点",
+    "description": "明治通りの交差点。近くに同じ名の駅はもうない。",
+    "latitude": 35.683797,
+    "longitude": 139.82684,
+    "approximate": false,
+    "observationGuide": "信号機の下の標識を見てみよう。街に残った駅の名札のような存在である。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["trafficnews-onagigawa"]
+  },
+  {
+    "id": "ario-kitasuna-p2",
+    "spotId": "ario-kitasuna",
+    "name": "越中島支線の線路",
+    "description": "アリオ北砂の脇を通る貨物線。列車が行き違える設備が残っている。",
+    "latitude": 35.682,
+    "longitude": 139.8243,
+    "approximate": true,
+    "observationGuide": "電線のない線路が何本に分かれているかを見よう。線路には立ち入らないこと。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["trafficnews-onagigawa-3"]
+  },
+  {
+    "id": "ario-kitasuna-p3",
+    "spotId": "ario-kitasuna",
+    "name": "小名木川",
+    "description": "駅の名のもとになった運河。鉄道が水運と結びついた場所。",
+    "latitude": 35.6854,
+    "longitude": 139.8255,
+    "approximate": true,
+    "observationGuide": "川岸から跡地までの近さを確かめよう。船の荷を貨車へ移した流れが見えてくる。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["trafficnews-onagigawa", "gsi-tiles"]
+  }
+]

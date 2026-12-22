@@ -1,0 +1,44 @@
+[
+  {
+    "id": "kiba-park-p1",
+    "spotId": "kiba-park",
+    "name": "木場公園大橋",
+    "description": "葛西橋通りと仙台堀川を越えて、公園の三つの地区を結ぶ長さ250mの橋。",
+    "latitude": 35.676177,
+    "longitude": 139.808778,
+    "approximate": false,
+    "observationGuide": "橋の上から仙台堀川を見下ろそう。材木の町を支えた水路の一つである。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["kiba-plan"]
+  },
+  {
+    "id": "kiba-park-p2",
+    "spotId": "kiba-park",
+    "name": "入口広場のイベント池",
+    "description": "かつての貯木場をイメージした池。木場の伝統芸「角乗」が行われる。",
+    "latitude": 35.6727,
+    "longitude": 139.8079,
+    "approximate": true,
+    "observationGuide": "池は災害時の用水も兼ねている。伝統と防災の二つの役割を確かめよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["kiba-plan-2025"]
+  },
+  {
+    "id": "kiba-park-p3",
+    "spotId": "kiba-park",
+    "name": "東京都現代美術館",
+    "description": "公園の北地区にある美術館。",
+    "latitude": 35.679775,
+    "longitude": 139.808787,
+    "approximate": false,
+    "observationGuide": "美術館の周りの道と、公園の外の町の区画を見比べてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["kiba-plan"]
+  }
+]

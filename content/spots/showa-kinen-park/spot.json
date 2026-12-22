@@ -1,0 +1,57 @@
+{
+  "id": "showa-kinen-park",
+  "slug": "showa-kinen-park",
+  "name": "立川飛行場跡地",
+  "currentName": "国営昭和記念公園",
+  "formerName": "立川飛行場・米軍立川基地",
+  "address": "東京都立川市緑町・昭島市ほか",
+  "latitude": 35.71225,
+  "longitude": 139.39432,
+  "description": "立川市と昭島市にまたがる国営公園。陸軍の飛行場、米軍の立川基地を経て、1983年に開園した。",
+  "hook": "羽田に空港ができるまで、東京の空の玄関は立川にあった。",
+  "extentNote": "公園は飛行場と基地の西側の部分にあたる。東側は立川広域防災基地や、駅前のファーレ立川などになった。",
+  "access": ["JR青梅線西立川駅から徒歩", "JR立川駅から徒歩"],
+  "currentUsage": "国営公園",
+  "formerUsages": ["飛行場", "米軍基地"],
+  "turnedYear": 1977,
+  "regionId": "tama",
+  "categoryIds": ["military", "redevelopment"],
+  "comparison": {
+    "layerIds": ["1961", "1974", "1979", "1984", "1987"],
+    "zoom": 16,
+    "note": "1961〜69年から1979〜83年までは、碁盤の目の道に基地の建物が並んでいます。1984〜86年には道の跡を残しながら、丸い大きな原っぱが現れます。"
+  },
+  "mainImage": null,
+  "historyIds": [
+    "showa-kinen-park-h1",
+    "showa-kinen-park-h2",
+    "showa-kinen-park-h3"
+  ],
+  "fieldPointIds": [
+    "showa-kinen-park-p1",
+    "showa-kinen-park-p2",
+    "showa-kinen-park-p3"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "hikarigaoka-park",
+      "reason": "飛行場と米軍の町を経て、公園になった土地。"
+    },
+    {
+      "spotId": "kashiwanoha-park",
+      "reason": "立川から飛行部隊が移った、柏の飛行場の跡地。"
+    },
+    {
+      "spotId": "saitama-shintoshin",
+      "reason": "広い跡地に、官庁の施設と街を計画した例。"
+    }
+  ],
+  "questions": [
+    "基地の拡張に反対した人々の声は、いまの街の姿にどうつながっているだろう。",
+    "公園の並木や道に、基地だったころの碁盤の目は残っているだろうか。"
+  ],
+  "article": "spots/showa-kinen-park",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

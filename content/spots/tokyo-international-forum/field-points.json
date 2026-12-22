@@ -1,0 +1,44 @@
+[
+  {
+    "id": "tokyo-international-forum-p1",
+    "spotId": "tokyo-international-forum",
+    "name": "東京国際フォーラム",
+    "description": "都庁舎の跡地に建つ施設。ホールの棟とガラスの棟のあいだに、通り抜けられる広場がある。",
+    "latitude": 35.67679,
+    "longitude": 139.76354,
+    "approximate": false,
+    "observationGuide": "広場を南北に歩いてみよう。庁舎があったころ、ここには行政の中心があった。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["forum-20th", "gsi-tiles"]
+  },
+  {
+    "id": "tokyo-international-forum-p2",
+    "spotId": "tokyo-international-forum",
+    "name": "線路に沿うガラス棟",
+    "description": "線路のカーブに沿って建つ、先のとがった形の建物。",
+    "latitude": 35.6768,
+    "longitude": 139.7641,
+    "approximate": true,
+    "observationGuide": "建物の形と線路の曲がり方を見比べよう。鉄道が敷地の形を決めていることがわかる。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["gsi-tiles"]
+  },
+  {
+    "id": "tokyo-international-forum-p3",
+    "spotId": "tokyo-international-forum",
+    "name": "旧丸の内第一本庁舎",
+    "description": "1964年の東京オリンピックで、全国を回った聖火が集まった庁舎。残っていない。",
+    "latitude": 35.6766,
+    "longitude": 139.7634,
+    "approximate": true,
+    "observationGuide": "壁に五輪のマークと万国旗が飾られたという。広場に立って、その日の人出を想像してみよう。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["forum-panel"]
+  }
+]

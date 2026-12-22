@@ -1,0 +1,62 @@
+[
+  {
+    "id": "yoyogi-park-h1",
+    "spotId": "yoyogi-park",
+    "period": "1909年〜1945年",
+    "startYear": 1909,
+    "endYear": 1945,
+    "name": "代々木練兵場",
+    "usage": "陸軍練兵場",
+    "description": "陸軍が訓練に使った広い原。1910年には徳川好敏大尉が、ここで日本初の飛行機の飛行に成功した。",
+    "background": "江戸時代には、大名や旗本の下屋敷があった。",
+    "turningPoint": "終戦を迎え、米軍の用地となった。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["smtrc-yoyogi", "yoyogi-plan"]
+  },
+  {
+    "id": "yoyogi-park-h2",
+    "spotId": "yoyogi-park",
+    "period": "戦後〜1964年",
+    "startYear": 1945,
+    "endYear": 1964,
+    "name": "ワシントンハイツ",
+    "usage": "米軍住宅地区",
+    "description": "アメリカ軍の兵舎と、家族用の宿舎が置かれた。",
+    "background": "練兵場だった広い土地が、そのまま住宅地区に変わった。",
+    "turningPoint": "返還され、東京オリンピックの選手村となった。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["smtrc-yoyogi", "yoyogi-plan"]
+  },
+  {
+    "id": "yoyogi-park-h3",
+    "spotId": "yoyogi-park",
+    "period": "1964年",
+    "startYear": 1964,
+    "endYear": 1964,
+    "name": "代々木選手村",
+    "usage": "オリンピック選手村",
+    "description": "ワシントンハイツの住宅が、選手の宿舎として活用された。",
+    "background": "会場となる代々木競技場は、すぐ南に建てられた。",
+    "turningPoint": "大会後、公園として整備された。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["smtrc-yoyogi", "gsi-tiles"]
+  },
+  {
+    "id": "yoyogi-park-h4",
+    "spotId": "yoyogi-park",
+    "period": "1967年〜現在",
+    "startYear": 1967,
+    "endYear": null,
+    "name": "代々木公園",
+    "usage": "都立公園",
+    "description": "1967年10月20日に開園した。園内は、森のある地区と、競技場や野外ステージのある地区に分かれる。",
+    "background": "開園面積は約54ha。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["yoyogi-plan", "smtrc-yoyogi"]
+  }
+]

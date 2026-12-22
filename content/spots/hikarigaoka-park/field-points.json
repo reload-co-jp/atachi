@@ -1,0 +1,44 @@
+[
+  {
+    "id": "hikarigaoka-park-p1",
+    "spotId": "hikarigaoka-park",
+    "name": "光が丘公園",
+    "description": "グラントハイツの跡地につくられた都立公園。",
+    "latitude": 35.76243,
+    "longitude": 139.6289,
+    "approximate": false,
+    "observationGuide": "広い芝生に立ち、滑走路が延びていた南の方向を見通してみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["smtrc-hikarigaoka", "nerima-kuho"]
+  },
+  {
+    "id": "hikarigaoka-park-p2",
+    "spotId": "hikarigaoka-park",
+    "name": "南北に延びる道",
+    "description": "街の中央を通る道。練馬区の広報は、成増飛行場の滑走路だったと紹介している。",
+    "latitude": 35.7585,
+    "longitude": 139.6289,
+    "approximate": true,
+    "observationGuide": "道の幅と長さを体で確かめよう。まっすぐに続く先が、飛行機の飛び立った方向になる。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["nerima-kuho", "gsi-tiles"]
+  },
+  {
+    "id": "hikarigaoka-park-p3",
+    "spotId": "hikarigaoka-park",
+    "name": "ケーシー駅の跡",
+    "description": "グラントハイツへ資材と生活物資を運んだ鉄道の終点。光が丘秋の陽小学校の北側にあった。",
+    "latitude": 35.7624,
+    "longitude": 139.635,
+    "approximate": true,
+    "observationGuide": "いまは秋の陽公園になっている。線路が東武東上線の方向へ続いていたことを地図で確かめよう。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["nerima-chomei"]
+  }
+]

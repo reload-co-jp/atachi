@@ -1,0 +1,44 @@
+[
+  {
+    "id": "yoyogi-park-p1",
+    "spotId": "yoyogi-park",
+    "name": "オリンピック記念宿舎",
+    "description": "選手村でオランダの選手が使った建物。もとはワシントンハイツの住宅で、園内に一棟だけ保存されている。",
+    "latitude": 35.6695,
+    "longitude": 139.6975,
+    "approximate": true,
+    "observationGuide": "住宅一棟の大きさを見て、同じような家が並んでいた風景を想像してみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["smtrc-yoyogi"]
+  },
+  {
+    "id": "yoyogi-park-p2",
+    "spotId": "yoyogi-park",
+    "name": "日本航空発始之地の碑",
+    "description": "1910年の初飛行を記念する碑。練兵場の時代を伝える。",
+    "latitude": 35.668625,
+    "longitude": 139.692849,
+    "approximate": false,
+    "observationGuide": "木に囲まれたいまの景色と、飛行機が飛び立てた広い原を重ねてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["smtrc-yoyogi"]
+  },
+  {
+    "id": "yoyogi-park-p3",
+    "spotId": "yoyogi-park",
+    "name": "代々木公園陸上競技場",
+    "description": "公園の南側にある競技場。織田フィールドとも呼ばれる。",
+    "latitude": 35.666897,
+    "longitude": 139.694101,
+    "approximate": false,
+    "observationGuide": "競技場と森のあいだを通る道から、二つの地区の雰囲気の違いを比べてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["smtrc-yoyogi", "yoyogi-plan"]
+  }
+]

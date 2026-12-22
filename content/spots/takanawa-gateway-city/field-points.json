@@ -1,0 +1,44 @@
+[
+  {
+    "id": "takanawa-gateway-city-p1",
+    "spotId": "takanawa-gateway-city",
+    "name": "高輪ゲートウェイ駅",
+    "description": "車両基地の再編とあわせて新設された駅。街の玄関口になっている。",
+    "latitude": 35.63471,
+    "longitude": 139.73819,
+    "approximate": false,
+    "observationGuide": "駅から東の線路を眺めてみよう。残った車両基地の広さから、かつての規模を想像できる。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["minato-takanawa", "gsi-tiles"]
+  },
+  {
+    "id": "takanawa-gateway-city-p2",
+    "spotId": "takanawa-gateway-city",
+    "name": "高輪築堤 第7橋梁部",
+    "description": "船を通すために開けられた橋の跡。長さ約80mの築堤とともに現地で保存された。",
+    "latitude": 35.6374,
+    "longitude": 139.7398,
+    "approximate": true,
+    "observationGuide": "漁に出る船のために設けられた橋である。海がどちら側に広がっていたかを考えてみよう。公開の状況は事前に確認を。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["bunkacho-takanawa", "minato-takanawa"]
+  },
+  {
+    "id": "takanawa-gateway-city-p3",
+    "spotId": "takanawa-gateway-city",
+    "name": "第一京浜",
+    "description": "線路の西を通る広い道。旧東海道にあたり、明治の初めはこの道のすぐ先が海だった。",
+    "latitude": 35.6362,
+    "longitude": 139.7385,
+    "approximate": true,
+    "observationGuide": "道の西側は台地へ上る坂、東側は平らな土地。昔の海岸線を足元から読み取ってみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["bunkacho-takanawa", "gsi-tiles"]
+  }
+]

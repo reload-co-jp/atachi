@@ -1,0 +1,44 @@
+[
+  {
+    "id": "showa-kinen-park-p1",
+    "spotId": "showa-kinen-park",
+    "name": "みんなの原っぱ",
+    "description": "公園の中央にある広い草地。第一期に開園した区域の一つ。",
+    "latitude": 35.711006,
+    "longitude": 139.396184,
+    "approximate": false,
+    "observationGuide": "原っぱの東の端に立って、滑走路のあった方向を眺めてみよう。基地の広さが体でわかる。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["smtrc-tachikawa-return", "gsi-tiles"]
+  },
+  {
+    "id": "showa-kinen-park-p2",
+    "spotId": "showa-kinen-park",
+    "name": "立川広域防災基地",
+    "description": "基地の滑走路があった一帯。防災や警察、消防、自衛隊の施設が並ぶ。",
+    "latitude": 35.71,
+    "longitude": 139.403,
+    "approximate": true,
+    "observationGuide": "公園の側から見える滑走路の向きを確かめよう。敷地には立ち入らないこと。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["smtrc-tachikawa-return", "gsi-tiles"]
+  },
+  {
+    "id": "showa-kinen-park-p3",
+    "spotId": "showa-kinen-park",
+    "name": "飛行第五連隊の正門",
+    "description": "陸軍の飛行部隊の正門。いまのファーレ立川東交差点の付近にあった。",
+    "latitude": 35.701,
+    "longitude": 139.415,
+    "approximate": true,
+    "observationGuide": "駅前の大きな街区は、飛行場と基地の土地だった。古い町並みとの境目を探してみよう。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["smtrc-tachikawa-airfield"]
+  }
+]

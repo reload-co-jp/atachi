@@ -1,0 +1,47 @@
+[
+  {
+    "id": "showa-kinen-park-h1",
+    "spotId": "showa-kinen-park",
+    "period": "1922年〜1945年",
+    "startYear": 1922,
+    "endYear": 1945,
+    "name": "立川飛行場",
+    "usage": "陸軍飛行場",
+    "description": "首都を守る陸軍の航空部隊の拠点として開設された。民間の飛行場としても使われた。",
+    "background": "昭和の初めには、外国の飛行家も訪れる東京の空の玄関だった。羽田に飛行場が開くと、陸軍専用になった。",
+    "turningPoint": "1945年9月に米軍が接収した。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["smtrc-tachikawa-airfield", "showa-park-history"]
+  },
+  {
+    "id": "showa-kinen-park-h2",
+    "spotId": "showa-kinen-park",
+    "period": "1945年〜1977年",
+    "startYear": 1945,
+    "endYear": 1977,
+    "name": "米軍立川基地",
+    "usage": "米軍基地",
+    "description": "朝鮮戦争では、米軍の極東最大の輸送基地となった。",
+    "background": "1955年に拡張の計画が伝えられると、住民の反対運動「砂川闘争」が起こった。1968年に計画の中止が発表された。",
+    "turningPoint": "1977年11月30日に全面返還された。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["smtrc-tachikawa-return", "showa-park-history"]
+  },
+  {
+    "id": "showa-kinen-park-h3",
+    "spotId": "showa-kinen-park",
+    "period": "1983年〜現在",
+    "startYear": 1983,
+    "endYear": null,
+    "name": "国営昭和記念公園",
+    "usage": "国営公園",
+    "description": "昭和天皇の在位50年を記念する事業として整備された。第一期は約70haで開園した。",
+    "background": "計画の総面積は180haで、約169.4haが開園している。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["showa-park-history", "smtrc-tachikawa-return"]
+  }
+]

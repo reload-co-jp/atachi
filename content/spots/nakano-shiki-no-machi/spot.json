@@ -1,0 +1,59 @@
+{
+  "id": "nakano-shiki-no-machi",
+  "slug": "nakano-shiki-no-machi",
+  "name": "警察大学校跡地",
+  "currentName": "中野四季の都市",
+  "formerName": "警察大学校",
+  "address": "東京都中野区中野4丁目",
+  "latitude": 35.7078,
+  "longitude": 139.66136,
+  "description": "中野駅の北西に広がる、公園とオフィスと大学の街。江戸の犬小屋、陸軍の鉄道大隊、陸軍中野学校、警察大学校と、使い手が何度も替わった。",
+  "hook": "この土地は、江戸時代の巨大な犬小屋の一部だった。",
+  "extentNote": "犬小屋は、いまの中野区役所付近を中心に約30万坪に及び、駅の南側にも広がっていた。陸軍の用地も、中野四季の都市より広い。",
+  "access": ["JR・東京メトロ東西線中野駅から徒歩"],
+  "currentUsage": "業務・教育・公園地区",
+  "formerUsages": ["犬小屋", "陸軍用地", "警察大学校"],
+  "turnedYear": 2001,
+  "regionId": "nakano",
+  "categoryIds": ["military", "government", "redevelopment"],
+  "comparison": {
+    "layerIds": ["1936", "1945", "1961", "1974", "1979", "1987"],
+    "zoom": 16,
+    "note": "駅の北西に、周りの住宅地とは区画の大きさが違う敷地が続いています。1936〜42年頃は軍の兵舎と空き地、戦後の写真では校舎とグラウンドが見えます。"
+  },
+  "mainImage": null,
+  "historyIds": [
+    "nakano-shiki-no-machi-h1",
+    "nakano-shiki-no-machi-h2",
+    "nakano-shiki-no-machi-h3",
+    "nakano-shiki-no-machi-h4",
+    "nakano-shiki-no-machi-h5"
+  ],
+  "fieldPointIds": [
+    "nakano-shiki-no-machi-p1",
+    "nakano-shiki-no-machi-p2",
+    "nakano-shiki-no-machi-p3"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "tokyo-midtown",
+      "reason": "軍の用地が官庁の施設となり、移転後に再開発された例。"
+    },
+    {
+      "spotId": "hibiya-park",
+      "reason": "明治の陸軍用地が、公園に変わった例。"
+    },
+    {
+      "spotId": "saitama-shintoshin",
+      "reason": "公共の施設の跡地を、計画的に街へ変えた例。"
+    }
+  ],
+  "questions": [
+    "使い手が替わっても、敷地の大きさはなぜ保たれたのだろう。",
+    "中野学校の存在は、当時は極秘だった。知られていない施設の隣で、街はどう暮らしていただろう。"
+  ],
+  "article": "spots/nakano-shiki-no-machi",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

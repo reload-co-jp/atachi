@@ -1,0 +1,58 @@
+{
+  "id": "kashiwanoha-park",
+  "slug": "kashiwanoha-park",
+  "name": "柏飛行場・柏通信所跡地",
+  "currentName": "柏の葉公園・柏の葉地区",
+  "formerName": "陸軍柏飛行場、米軍柏通信所",
+  "address": "千葉県柏市柏の葉",
+  "latitude": 35.897,
+  "longitude": 139.93805,
+  "description": "公園と大学、研究所の集まる街。陸軍の飛行場、戦後の開拓地、米軍の通信所と、短いあいだに姿を変えた。",
+  "hook": "飛行場の跡に入植した農家は、のちに米軍の通信所と同じ土地で暮らした。",
+  "extentNote": "返還された通信所の広さは約188ha。柏の葉公園のほか、大学や研究所のある一帯を含む。",
+  "access": ["つくばエクスプレス柏の葉キャンパス駅からバスまたは徒歩"],
+  "currentUsage": "県立公園・研究学園地区",
+  "formerUsages": ["陸軍飛行場", "開拓農地", "米軍通信所"],
+  "turnedYear": 1979,
+  "regionId": "kashiwa",
+  "categoryIds": ["military", "redevelopment"],
+  "comparison": {
+    "layerIds": ["1961", "1974", "1979", "1984", "1987"],
+    "zoom": 15,
+    "note": "1961〜69年は、斜めに区切られた畑が広がっています。1974〜78年には畑が荒れ地に変わり、中央に通信所の建物が見えます。1987〜90年には周りで造成が進みます。"
+  },
+  "mainImage": null,
+  "historyIds": [
+    "kashiwanoha-park-h1",
+    "kashiwanoha-park-h2",
+    "kashiwanoha-park-h3",
+    "kashiwanoha-park-h4"
+  ],
+  "fieldPointIds": [
+    "kashiwanoha-park-p1",
+    "kashiwanoha-park-p2",
+    "kashiwanoha-park-p3"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "showa-kinen-park",
+      "reason": "柏へ移った飛行部隊が、もとは置かれていた飛行場。"
+    },
+    {
+      "spotId": "hikarigaoka-park",
+      "reason": "首都の防衛のためにつくられた、もう一つの飛行場。"
+    },
+    {
+      "spotId": "saitama-shintoshin",
+      "reason": "大きな跡地に新しい都市を計画した例。"
+    }
+  ],
+  "questions": [
+    "飛行場を畑に戻した人々は、二度目に土地を手放すとき、何を思っただろう。",
+    "研究所や大学の広い敷地は、どの時代の区切りを引き継いでいるのだろう。"
+  ],
+  "article": "spots/kashiwanoha-park",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

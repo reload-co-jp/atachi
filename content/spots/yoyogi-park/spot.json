@@ -1,0 +1,54 @@
+{
+  "id": "yoyogi-park",
+  "slug": "yoyogi-park",
+  "name": "ワシントンハイツ跡地",
+  "currentName": "代々木公園",
+  "formerName": "ワシントンハイツ（米軍の住宅地区）",
+  "address": "東京都渋谷区代々木神園町",
+  "latitude": 35.6714,
+  "longitude": 139.69517,
+  "description": "明治神宮の隣に広がる都立公園。陸軍の練兵場、米軍の住宅地区、オリンピックの選手村を経て、1967年に開園した。",
+  "hook": "選手村の宿舎になったのは、米軍の家族が暮らしていた家だった。",
+  "extentNote": "練兵場とワシントンハイツは、いまの代々木公園だけでなく、NHK放送センターのある一帯にも及んでいた。",
+  "access": ["JR原宿駅から徒歩", "東京メトロ千代田線代々木公園駅から徒歩"],
+  "currentUsage": "都立公園",
+  "formerUsages": ["練兵場", "米軍住宅地区", "オリンピック選手村"],
+  "turnedYear": 1964,
+  "regionId": "shinjuku-shibuya",
+  "categoryIds": ["military"],
+  "comparison": {
+    "layerIds": ["1936", "1945", "1961", "1974", "1987"],
+    "zoom": 16,
+    "note": "1936〜42年頃は、建物のほとんどない練兵場です。1945〜50年と1961〜69年には、曲線の道に沿って住宅が並びます。1974〜78年には住宅が消え、南側に代々木競技場の屋根が見えます。"
+  },
+  "mainImage": null,
+  "historyIds": [
+    "yoyogi-park-h1",
+    "yoyogi-park-h2",
+    "yoyogi-park-h3",
+    "yoyogi-park-h4"
+  ],
+  "fieldPointIds": ["yoyogi-park-p1", "yoyogi-park-p2", "yoyogi-park-p3"],
+  "relatedSpots": [
+    {
+      "spotId": "hikarigaoka-park",
+      "reason": "同じく米軍の家族宿舎となり、返還後に公園と街になった。"
+    },
+    {
+      "spotId": "shibuya-stream",
+      "reason": "坂を下った先にある、渋谷の土地の変化。"
+    },
+    {
+      "spotId": "hibiya-park",
+      "reason": "明治の練兵場の跡地につくられた公園。"
+    }
+  ],
+  "questions": [
+    "軍の練兵場、外国の住宅地、選手村、公園。使う人が変わるたび、出入りできる人はどう変わっただろう。",
+    "公園を歩いて、かつての道の曲がり方を思わせる場所を探してみよう。"
+  ],
+  "article": "spots/yoyogi-park",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "hibiya-park-h1",
+    "spotId": "hibiya-park",
+    "period": "江戸時代〜1871年",
+    "startYear": null,
+    "endYear": 1871,
+    "name": "大名の上屋敷",
+    "usage": "大名屋敷",
+    "description": "萩藩毛利家などの上屋敷があった。",
+    "background": "江戸城のすぐ外側で、いまの公園の東側に濠が通っていた。",
+    "turningPoint": "明治維新後、陸軍の用地となった。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["smtrc-hibiya", "tokyo-park-hibiya"]
+  },
+  {
+    "id": "hibiya-park-h2",
+    "spotId": "hibiya-park",
+    "period": "1871年〜1886年",
+    "startYear": 1871,
+    "endYear": 1886,
+    "name": "陸軍操練所・日比谷練兵場",
+    "usage": "陸軍練兵場",
+    "description": "1871年に陸軍操練所が置かれ、1885年に日比谷練兵場と改称した。",
+    "background": "周辺の開発が進み、市街地の中の練兵場となっていた。",
+    "turningPoint": "1886年に青山練兵場へ移転した。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["smtrc-hibiya"]
+  },
+  {
+    "id": "hibiya-park-h3",
+    "spotId": "hibiya-park",
+    "period": "1903年〜現在",
+    "startYear": 1903,
+    "endYear": null,
+    "name": "日比谷公園",
+    "usage": "都市公園",
+    "description": "1903年6月1日に開園した、日本初の洋風近代式公園とされる公園。",
+    "background": "市区改正の計画で1889年に設置が決まり、本多静六らが設計をまとめた。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["smtrc-hibiya", "tokyo-park-hibiya"]
+  }
+]
