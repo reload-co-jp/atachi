@@ -44,3 +44,6 @@ lib-cov
 out/
 
 next-env.d.ts
+
+# Panda CSS が生成するコード
+styled-system/

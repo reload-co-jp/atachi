@@ -1,0 +1,54 @@
+{
+  "id": "olinas-kinshicho",
+  "slug": "olinas-kinshicho",
+  "name": "精工舎（セイコー）工場跡地",
+  "currentName": "オリナス錦糸町",
+  "formerName": "精工舎の時計工場",
+  "address": "東京都墨田区太平4-1-2",
+  "latitude": 35.7002,
+  "longitude": 139.8149,
+  "description": "錦糸公園の北に建つ複合施設。1893年から約100年間、ここは日本の時計産業を育てた「精工舎」の工場だった。",
+  "hook": "日本の時計が世界に並ぶまでの100年が、錦糸町のこの一角で刻まれた。",
+  "extentNote": "工場は錦糸公園の北側の広い一角を占めていた。現在のオリナスは、その主要部分を再開発したもの。範囲の細部は未確認。",
+  "access": ["JR・東京メトロ錦糸町駅から徒歩約5分"],
+  "currentUsage": "商業・オフィス・住宅の複合施設",
+  "formerUsages": ["工場"],
+  "turnedYear": 1997,
+  "regionId": "joto",
+  "categoryIds": ["factory", "redevelopment"],
+  "mainImage": "olinas-exterior",
+  "comparison": {
+    "layerIds": ["1936", "1945", "1961", "1974", "1987"],
+    "zoom": 17,
+    "note": "錦糸公園のすぐ北に、中庭を囲むような工場の建物が並びます。公園の位置が変わらないので、場所を確かめる目印になります。"
+  },
+  "historyIds": [
+    "olinas-kinshicho-h1",
+    "olinas-kinshicho-h2",
+    "olinas-kinshicho-h3",
+    "olinas-kinshicho-h4"
+  ],
+  "fieldPointIds": ["olinas-kinshicho-p1", "olinas-kinshicho-p2"],
+  "relatedSpots": [
+    {
+      "spotId": "lazona-kawasaki",
+      "reason": "ともに製造業の拠点から、2006年に商業施設へ変わった。"
+    },
+    {
+      "spotId": "yebisu-garden-place",
+      "reason": "明治20年代に始まり、約100年で郊外などへ移った工場。"
+    },
+    {
+      "spotId": "lalaport-toyosu",
+      "reason": "城東から湾岸へ、工場の跡地をたどれる。"
+    }
+  ],
+  "questions": [
+    "時計塔が街の目印だったころ、人びとは何のために時間を見上げただろう。",
+    "工場が消えた街で、ものづくりの記憶はどこに残っているだろう。"
+  ],
+  "article": "spots/olinas-kinshicho",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

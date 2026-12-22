@@ -1,0 +1,452 @@
+[
+  {
+    "id": "gsi-tiles",
+    "title": "地理院タイル（年代別の空中写真・標準地図・全国最新写真）",
+    "publisher": "国土地理院",
+    "url": "https://maps.gsi.go.jp/development/ichiran.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": "国土地理院コンテンツ利用規約",
+    "type": "public"
+  },
+  {
+    "id": "kawasaki-100",
+    "title": "【株式会社東芝】日本初・世界初――。『東芝』の技術が川崎市から未来を拓く",
+    "publisher": "川崎市",
+    "url": "https://www.city.kawasaki.jp/170/cmsfiles/contents/0000179/179981/actions/actions-7175/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "kawasaki-lecture",
+    "title": "かわさき産業ミュージアム地域史講座 〜川崎の産業と川崎駅周辺の市街地の変遷〜（PDF）",
+    "publisher": "川崎市",
+    "url": "https://www.city.kawasaki.jp/kawasaki/cmsfiles/contents/0000104/104736/1kougiroku.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "kawasaki-heritage",
+    "title": "第3章 川崎市の歴史文化の特徴（PDF）",
+    "publisher": "川崎市教育委員会",
+    "url": "https://www.city.kawasaki.jp/880/cmsfiles/contents/0000167/167269/bunkazai-keikaku_03.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "kawasaki-chisou",
+    "title": "川崎駅周辺地域 神奈川県川崎市（PDF）",
+    "publisher": "内閣府 地方創生推進事務局",
+    "url": "https://www.chisou.go.jp/tiiki/toshisaisei/jireisyu/pdf/kawasakiekisyuuhen_jirei.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "lazona-wikipedia",
+    "title": "Lazona Kawasaki Plaza",
+    "publisher": "Wikipedia（英語版）",
+    "url": "https://en.wikipedia.org/wiki/Lazona_Kawasaki_Plaza",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  },
+  {
+    "id": "garden-place",
+    "title": "恵比寿ガーデンプレイスについて",
+    "publisher": "恵比寿ガーデンプレイス",
+    "url": "https://gardenplace.jp/about/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "nippon-ebisu",
+    "title": "恵比寿（JY21）: 「ビール」の商品名に由来する全国でも珍しい駅名",
+    "publisher": "nippon.com",
+    "url": "https://www.nippon.com/ja/japan-topics/c13308/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "nomu-ebisu",
+    "title": "恵比寿 - 地域・街情報サイト【街から】",
+    "publisher": "野村不動産ソリューションズ ノムコム",
+    "url": "https://www.nomu.com/machikara/213/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "nikkenren-ebisu",
+    "title": "BCS賞受賞作品・恵比寿ガーデンプレイス（ACe 2013年10月号、PDF）",
+    "publisher": "日本建設業連合会",
+    "url": "https://www.nikkenren.com/publication/ACe/ce/ace1310/pdf/ACe1310_50-54.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "smtrc-kanda",
+    "title": "このまちアーカイブス 神田 1：近世までの歴史",
+    "publisher": "三井住友トラスト不動産",
+    "url": "https://smtrc.jp/town-archives/city/kanda/index.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "udx",
+    "title": "秋葉原UDXについて",
+    "publisher": "秋葉原UDX",
+    "url": "https://udx.jp/about/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "chiyoda-ichiba",
+    "title": "神田青果市場発祥の地",
+    "publisher": "千代田区観光協会",
+    "url": "https://visit-chiyoda.tokyo/app/spot/detail/77",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "market-chronology",
+    "title": "市場年表（PDF）",
+    "publisher": "東京都中央卸売市場",
+    "url": "https://www.shijou.metro.tokyo.lg.jp/documents/d/shijou/shijouchronology",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "trafficnews-shiodome",
+    "title": "日本初の鉄道はなぜ「新橋」からだったか 初代新橋駅に汐留の地が選ばれた理由",
+    "publisher": "乗りものニュース",
+    "url": "https://trafficnews.jp/post/124214/2",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "ejrcf-shimbashi",
+    "title": "旧新橋停車場",
+    "publisher": "東日本鉄道文化財団",
+    "url": "https://www.ejrcf.or.jp/shinbashi/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "museum"
+  },
+  {
+    "id": "jreast-heritage",
+    "title": "史跡「旧新橋停車場跡及び高輪築堤跡」保存活用計画書",
+    "publisher": "東日本旅客鉄道",
+    "url": "https://www.jreast.co.jp/takanawachikutei/pdf/hozonkatsuyou_keikakusho02.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "shiodome-station-wikipedia",
+    "title": "汐留駅 (国鉄)",
+    "publisher": "Wikipedia（日本語版）",
+    "url": "https://ja.wikipedia.org/wiki/汐留駅_(国鉄)",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  },
+  {
+    "id": "shiodome-wikipedia",
+    "title": "汐留シオサイト",
+    "publisher": "Wikipedia（日本語版）",
+    "url": "https://ja.wikipedia.org/wiki/汐留シオサイト",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  },
+  {
+    "id": "nap-shimbashi",
+    "title": "汐留でおすすめ美術館・博物館3選",
+    "publisher": "なっぷ",
+    "url": "https://www.nap-camp.com/mag/79478",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "midtown-history",
+    "title": "歴史と開発",
+    "publisher": "東京ミッドタウン",
+    "url": "https://www.tokyo-midtown.com/jp/about/history/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "minato-hinokicho",
+    "title": "資料館だより 第61号「東京ミッドタウン前史 赤坂檜町の三万年」（PDF）",
+    "publisher": "港区立港郷土資料館",
+    "url": "https://www.minato-rekishi.com/pdf/shiryokandayori-061.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "museum"
+  },
+  {
+    "id": "midtown-wikipedia",
+    "title": "東京ミッドタウン",
+    "publisher": "Wikipedia（日本語版）",
+    "url": "https://ja.wikipedia.org/wiki/東京ミッドタウン",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  },
+  {
+    "id": "hinokicho-wikipedia",
+    "title": "檜町公園",
+    "publisher": "Wikipedia（日本語版）",
+    "url": "https://ja.wikipedia.org/wiki/檜町公園",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  },
+  {
+    "id": "waterworks-125",
+    "title": "東京近代水道125年史",
+    "publisher": "東京都水道局",
+    "url": "https://www.waterworks.metro.tokyo.lg.jp/documents/d/waterworks/125nenshi",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "ascii-yodobashi-1",
+    "title": "【連載／歴史散歩】新宿新都心となった淀橋浄水場",
+    "publisher": "ASCII.jp",
+    "url": "https://ascii.jp/elem/000/004/055/4055993/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "ascii-yodobashi-2",
+    "title": "【連載／歴史散歩】十二社、淀橋浄水場と玉川上水",
+    "publisher": "ASCII.jp",
+    "url": "https://ascii.jp/elem/000/004/060/4060354/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "shinjuku-city-history",
+    "title": "西新宿地区の再整備方針に関する資料（まちの成り立ち、PDF）",
+    "publisher": "新宿区",
+    "url": "https://www.city.shinjuku.lg.jp/content/000367327.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "smtrc-toyosu",
+    "title": "このまちアーカイブス 東京湾岸 6：豊洲の歴史",
+    "publisher": "三井住友トラスト不動産",
+    "url": "https://smtrc.jp/town-archives/city/tokyo-bay/p06.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "shashi-ihi",
+    "title": "IHIの社史（2002年の項）",
+    "publisher": "The社史",
+    "url": "https://the-shashi.com/tse/7013/decisions/2002-3/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "other"
+  },
+  {
+    "id": "lalaport-official",
+    "title": "ららぽーと豊洲について",
+    "publisher": "三井ショッピングパーク",
+    "url": "https://mitsui-shopping-park.com/lalaport/toyosu/facility/index.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "hilife-toyosu",
+    "title": "日本のSC 見聞記 第4回 アーバンドック ららぽーと豊洲（PDF）",
+    "publisher": "ハイライフ研究所",
+    "url": "https://www.hilife.or.jp/datafile2013/04.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "academic"
+  },
+  {
+    "id": "walker-toyosu",
+    "title": "アーバンドック ららぽーと豊洲の夜景",
+    "publisher": "ウォーカープラス",
+    "url": "https://www.walkerplus.com/spot/ar0313s308511/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "smtrc-honjo",
+    "title": "このまちアーカイブス 本所・向島 4：工業地としての発展",
+    "publisher": "三井住友トラスト不動産",
+    "url": "https://smtrc.jp/town-archives/city/honjo/p04.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "seiko-museum",
+    "title": "会社と製品の歴史 第一期：世界を追いかける（1881〜1920年代）",
+    "publisher": "セイコーミュージアム 銀座",
+    "url": "https://museum.seiko.co.jp/seiko_history/company/company_01/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "museum"
+  },
+  {
+    "id": "hilife-kinshicho",
+    "title": "都市（街）探訪シリーズ 第十回 錦糸町（PDF）",
+    "publisher": "ハイライフ研究所",
+    "url": "https://www.hilife.or.jp/datafile2015/tatsuzawa_tanbou10.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "academic"
+  },
+  {
+    "id": "olinas-wikipedia",
+    "title": "オリナス",
+    "publisher": "Wikipedia（日本語版）",
+    "url": "https://ja.wikipedia.org/wiki/オリナス",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  },
+  {
+    "id": "shibuya-wikipedia",
+    "title": "渋谷駅",
+    "publisher": "Wikipedia（日本語版）",
+    "url": "https://ja.wikipedia.org/wiki/渋谷駅",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  },
+  {
+    "id": "stream-official",
+    "title": "ABOUT",
+    "publisher": "渋谷ストリーム",
+    "url": "https://shibuyastream.jp/about/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "watch-stream",
+    "title": "渋谷駅周辺再開発・渋谷ストリームの概要に関する記事",
+    "publisher": "トラベル Watch",
+    "url": "https://travel.watch.impress.co.jp/docs/news/1026391.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "santatsu-stream",
+    "title": "粋な鉄道遺産！ 再生した渋谷川に沿って水辺と緑の小径を行く、東急東横線の線路跡ストリート",
+    "publisher": "さんたつ by 散歩の達人",
+    "url": "https://san-tatsu.jp/articles/127432/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "trafficnews-stream",
+    "title": "渋谷〜代官山に「廃駅」があった!? 東急東横線の地下化10年 地上時代の記録",
+    "publisher": "乗りものニュース",
+    "url": "https://trafficnews.jp/post/124808/3",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "tokyo-daiba",
+    "title": "台場公園マネジメントプラン（PDF）",
+    "publisher": "東京都建設局",
+    "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000059528.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "minato-daiba",
+    "title": "写真今昔物語 第7話",
+    "publisher": "港区",
+    "url": "https://www.city.minato.tokyo.jp/kouhou/kuse/koho/konjaku/konjaku07.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "odaiba-wikipedia",
+    "title": "お台場",
+    "publisher": "Wikipedia（日本語版）",
+    "url": "https://ja.wikipedia.org/wiki/お台場",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  }
+]

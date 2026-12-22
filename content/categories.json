@@ -1,0 +1,56 @@
+[
+  {
+    "id": "factory",
+    "slug": "factory",
+    "name": "工場跡",
+    "description": "ビール、電球、時計、船。都市の縁に建った工場は、街が広がるにつれて中心に取り込まれ、移転していった。広い一つの敷地が残ることが共通点だ。"
+  },
+  {
+    "id": "railway",
+    "slug": "railway",
+    "name": "駅・線路跡",
+    "description": "駅や貨物施設の跡は、細長かったり扇形だったりと、列車の動きの形をしている。地面に残る曲線が、見つける手がかりになる。"
+  },
+  {
+    "id": "market",
+    "slug": "market",
+    "name": "市場跡",
+    "description": "荷が船で来るか、列車で来るか、トラックで来るか。市場の場所は、物の運び方とともに動いてきた。"
+  },
+  {
+    "id": "military",
+    "slug": "military",
+    "name": "軍事施設跡",
+    "description": "砲台、兵営、演習場。閉ざされていた土地が、どのように開かれていったのかを読む。"
+  },
+  {
+    "id": "government",
+    "slug": "government",
+    "name": "官公庁跡",
+    "description": "役所や国の施設の移転は、都心にまとまった土地を生み、街をつくり変えるきっかけになった。"
+  },
+  {
+    "id": "waterworks",
+    "slug": "waterworks",
+    "name": "水道・都市インフラ跡",
+    "description": "水や電気を送る施設は、地形に合わせてつくられた。なくなったあとにも、高低差や道の形が残る。"
+  },
+  {
+    "id": "waterfront",
+    "slug": "waterfront",
+    "name": "港湾・埋立地",
+    "description": "海だった場所に、軍事、工業、物流、暮らしの役割が次々と載せられてきた。"
+  },
+  {
+    "id": "daimyo",
+    "slug": "daimyo",
+    "name": "大名屋敷跡",
+    "description": "明治維新で空いた大名屋敷の広い敷地は、駅や兵営、庁舎に使われ、東京の街の骨組みになった。"
+  },
+  {
+    "id": "redevelopment",
+    "slug": "redevelopment",
+    "name": "大規模再開発",
+    "description": "工場や駅、庁舎の跡地をまとめて街につくり変えた場所。何を残し、何を消したかに注目したい。"
+  }
+]

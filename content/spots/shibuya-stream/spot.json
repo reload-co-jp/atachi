@@ -1,0 +1,54 @@
+{
+  "id": "shibuya-stream",
+  "slug": "shibuya-stream",
+  "name": "旧東横線渋谷駅・高架線路跡地",
+  "currentName": "渋谷ストリーム",
+  "formerName": "東急東横線の地上渋谷駅",
+  "address": "東京都渋谷区渋谷3-21-3",
+  "latitude": 35.6575,
+  "longitude": 139.703,
+  "description": "渋谷川沿いに建つ超高層ビルと遊歩道。2013年まで、ここは東急東横線の地上駅のホームと線路だった。",
+  "hook": "床に埋まったレールをたどると、消えた終着駅のホームに出る。",
+  "extentNote": "旧駅のホームと、代官山方面へ続く高架線路の跡にあたる。施設の敷地には旧線路の外側の土地も含まれ、線路跡は川沿いの遊歩道と、隣の渋谷ブリッジへ続く。",
+  "access": ["渋谷駅の地下通路から直結（C2出口）"],
+  "currentUsage": "複合施設・遊歩道",
+  "formerUsages": ["鉄道駅", "線路"],
+  "turnedYear": 2013,
+  "regionId": "shinjuku-shibuya",
+  "categoryIds": ["railway", "redevelopment"],
+  "mainImage": "stream-square",
+  "comparison": {
+    "layerIds": ["1945", "1961", "1974", "1987"],
+    "zoom": 17,
+    "note": "川に沿って曲がる線路が見えます。1974年以降の写真では、ホームをおおう白い屋根もわかります。"
+  },
+  "historyIds": ["shibuya-stream-h1", "shibuya-stream-h2", "shibuya-stream-h3"],
+  "fieldPointIds": [
+    "shibuya-stream-p1",
+    "shibuya-stream-p2",
+    "shibuya-stream-p3",
+    "shibuya-stream-p4"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "yebisu-garden-place",
+      "reason": "川と線路をたどって、歩いて訪ねられる工場の跡地。"
+    },
+    {
+      "spotId": "shiodome",
+      "reason": "廃止された駅を、どう記憶に残すかを比べられる。"
+    },
+    {
+      "spotId": "akihabara-udx",
+      "reason": "駅前の土地が、時代の新しい産業の拠点になった。"
+    }
+  ],
+  "questions": [
+    "線路だったことを、足の裏で感じられる場所はどこだろう。",
+    "川と線路は、なぜ同じ曲がり方をしているのだろう。"
+  ],
+  "article": "spots/shibuya-stream",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "akihabara-udx-h1",
+    "spotId": "akihabara-udx",
+    "period": "江戸初期〜1923年",
+    "startYear": 1612,
+    "endYear": 1923,
+    "name": "神田多町の青物市場（移転前の市場）",
+    "usage": "市場",
+    "description": "秋葉原へ移る前、市場は神田多町・須田町の一帯にあった。1612年に多町界隈で開かれた野菜市に始まると言われる。",
+    "background": "1657年の明暦の大火のあと、分散していた市場が集められ、幕府の御用市場へ発展した。神田川沿いの河岸から荷が揚げられた。",
+    "turningPoint": "1923年の関東大震災で市場は全滅した。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["smtrc-kanda", "chiyoda-ichiba"]
+  },
+  {
+    "id": "akihabara-udx-h2",
+    "spotId": "akihabara-udx",
+    "period": "1928年〜1989年",
+    "startYear": 1928,
+    "endYear": 1989,
+    "name": "神田青果市場",
+    "usage": "市場",
+    "description": "1928年12月、東京市設の神田青果市場として秋葉原で開場。のちに東京市中央卸売市場の神田分場となった。",
+    "background": "震災復興の一環で、貨物駅のある秋葉原へ移転した。町なかの市場から、行政が計画して置いた市場へ変わった。",
+    "turningPoint": "取扱量の増加などを背景に、都が大井の埋立地に大田市場を建設し、機能を移した。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["market-chronology", "smtrc-kanda"]
+  },
+  {
+    "id": "akihabara-udx-h3",
+    "spotId": "akihabara-udx",
+    "period": "1989年〜2000年代初め",
+    "startYear": 1989,
+    "endYear": 2003,
+    "name": "市場跡地",
+    "usage": "駐車場・広場",
+    "description": "市場の機能が移ったあと、跡地は大規模な駐車場や若者の遊び場などに使われた。",
+    "background": "1989年の大田市場開場後も、移転に反対する一部の業者が残り、都との訴訟や明け渡しが1990年代まで続いた。",
+    "turningPoint": "秋葉原駅周辺の再開発事業が動き出した。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["udx", "market-chronology"]
+  },
+  {
+    "id": "akihabara-udx-h4",
+    "spotId": "akihabara-udx",
+    "period": "2006年〜現在",
+    "startYear": 2006,
+    "endYear": null,
+    "name": "秋葉原UDX",
+    "usage": "オフィスビル",
+    "description": "2006年1月に竣工した、地上22階の複合ビル。オフィス、飲食店、イベントホールなどが入る。",
+    "background": "「電気の街」の特徴を生かし、人の交流と情報技術の蓄積を結びつける拠点として計画された。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["udx"]
+  }
+]

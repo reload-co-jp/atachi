@@ -1,0 +1,81 @@
+[
+  {
+    "id": "shiodome-h1",
+    "spotId": "shiodome",
+    "period": "江戸初期〜1871年頃",
+    "startYear": 1603,
+    "endYear": 1871,
+    "name": "大名屋敷（龍野藩・仙台藩・会津藩など）",
+    "usage": "大名屋敷",
+    "description": "江戸の初めまで海辺だった一帯が埋め立てられ、龍野藩、仙台藩、会津藩などの屋敷が並んだ。",
+    "background": "「汐留」の名は、江戸城の堀に潮の干満が及ばないよう、海と堀を仕切る堰があったことに由来すると言われる。",
+    "turningPoint": "明治維新で屋敷が解体され、広い敷地が残った。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["trafficnews-shiodome", "shiodome-wikipedia"]
+  },
+  {
+    "id": "shiodome-h2",
+    "spotId": "shiodome",
+    "period": "1872年〜1914年",
+    "startYear": 1872,
+    "endYear": 1914,
+    "name": "新橋停車場（初代新橋駅）",
+    "usage": "鉄道駅",
+    "description": "1872年10月14日、新橋と横浜を結ぶ日本で最初の鉄道が開業。その始発駅となった。",
+    "background": "文明開化を象徴する東京の玄関口として、錦絵や雑誌にも描かれた。",
+    "turningPoint": "1914年に東京駅が開業し、始発駅の役割を終えた。",
+    "certainty": "confirmed",
+    "imageIds": ["shimbashi-1901"],
+    "sourceIds": ["ejrcf-shimbashi", "jreast-heritage", "trafficnews-shiodome"]
+  },
+  {
+    "id": "shiodome-h3",
+    "spotId": "shiodome",
+    "period": "1914年〜1986年",
+    "startYear": 1914,
+    "endYear": 1986,
+    "name": "汐留貨物駅",
+    "usage": "貨物駅",
+    "description": "旅客の扱いをやめ、「汐留駅」と名を変えて貨物専用の駅になった。烏森駅が、いまの新橋駅の名を継いだ。",
+    "background": "東京の物流を支える拠点として、扇形に広がる線路と荷さばき場が敷地を埋めた。1965年には鉄道創設の起点跡として国の史跡に指定された。",
+    "turningPoint": "トラック輸送の増加などで鉄道貨物の姿が変わり、1986年に廃止された。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["jreast-heritage", "shiodome-station-wikipedia", "gsi-tiles"]
+  },
+  {
+    "id": "shiodome-h4",
+    "spotId": "shiodome",
+    "period": "1986年〜1995年頃",
+    "startYear": 1986,
+    "endYear": 1995,
+    "name": "汐留貨物駅跡地",
+    "usage": "空き地・発掘調査",
+    "description": "広大な空き地となり、イベント会場などに使われた。1991年から行われた発掘で、駅と大名屋敷の遺構が見つかった。",
+    "background": "土地の売却が地価高騰をさらに招くとして先送りされ、バブル崩壊後まで空き地のまま残った。",
+    "turningPoint": "1995年頃から再開発の工事が始まった。",
+    "certainty": "supported",
+    "imageIds": ["turntable-1993"],
+    "sourceIds": [
+      "jreast-heritage",
+      "shiodome-station-wikipedia",
+      "shiodome-wikipedia"
+    ]
+  },
+  {
+    "id": "shiodome-h5",
+    "spotId": "shiodome",
+    "period": "2000年代〜現在",
+    "startYear": 2002,
+    "endYear": null,
+    "name": "汐留シオサイト",
+    "usage": "オフィス・複合施設",
+    "description": "2002年以降、超高層ビルが次々と完成した。2003年には、開業当時の姿を再現した旧新橋停車場が開館した。",
+    "background": "都市基盤を整えたうえで街区ごとに土地を売却し、オフィス、ホテル、住宅などが建てられた。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": ["shiodome-italia"],
+    "sourceIds": ["shiodome-wikipedia", "shiodome-station-wikipedia"]
+  }
+]

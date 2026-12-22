@@ -1,0 +1,58 @@
+{
+  "id": "akihabara-udx",
+  "slug": "akihabara-udx",
+  "name": "神田青果市場跡地",
+  "currentName": "秋葉原UDX",
+  "formerName": "神田青果市場",
+  "address": "東京都千代田区外神田4-14-1",
+  "latitude": 35.7003,
+  "longitude": 139.7726,
+  "description": "電気街とポップカルチャーの街の玄関口に建つ大型ビル。1928年から1989年まで、ここは東京の台所を支える青果市場だった。",
+  "hook": "電気街の駅前で、60年あまり、野菜と果物のせりが行われていた。",
+  "extentNote": "市場は現在の秋葉原UDXの場所を中心に広がっていた。市場跡地と旧国鉄の貨物施設の跡地は別の土地で、再開発ではその両方が使われた。",
+  "access": [
+    "JR秋葉原駅から徒歩2分",
+    "つくばエクスプレス秋葉原駅から徒歩3分",
+    "東京メトロ末広町駅から徒歩3分"
+  ],
+  "currentUsage": "オフィスビル",
+  "formerUsages": ["市場"],
+  "turnedYear": 1989,
+  "regionId": "toshin",
+  "categoryIds": ["market", "redevelopment"],
+  "mainImage": "akihabara-udx-2013",
+  "comparison": {
+    "layerIds": ["1936", "1945", "1974", "1987"],
+    "zoom": 17,
+    "note": "線路の西側に、細長い市場の建物が並んでいるのが見えます。東側は貨物駅の構内です。"
+  },
+  "historyIds": [
+    "akihabara-udx-h1",
+    "akihabara-udx-h2",
+    "akihabara-udx-h3",
+    "akihabara-udx-h4"
+  ],
+  "fieldPointIds": ["akihabara-udx-p1", "akihabara-udx-p2"],
+  "relatedSpots": [
+    {
+      "spotId": "shiodome",
+      "reason": "同じく貨物輸送の拠点だった土地。市場と貨物駅の関係を考える手がかりになる。"
+    },
+    {
+      "spotId": "lalaport-toyosu",
+      "reason": "豊洲は、のちに築地市場の移転先にもなった埋立地。"
+    },
+    {
+      "spotId": "shibuya-stream",
+      "reason": "駅のすぐ横の土地が、大型ビルに変わった例。"
+    }
+  ],
+  "questions": [
+    "市場が駅前にあったころ、朝の秋葉原はどんな音とにおいがしただろう。",
+    "いま同じ広さの市場を駅前につくろうとしたら、何が問題になるだろう。"
+  ],
+  "article": "spots/akihabara-udx",
+  "featured": true,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

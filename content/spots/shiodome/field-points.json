@@ -1,0 +1,58 @@
+[
+  {
+    "id": "shiodome-p1",
+    "spotId": "shiodome",
+    "name": "旧新橋停車場 鉄道歴史展示室",
+    "description": "発掘された駅舎の基礎の上に、開業当時の外観を再現した建物。展示室の入館は無料。",
+    "latitude": 35.665634,
+    "longitude": 139.761398,
+    "approximate": false,
+    "observationGuide": "復元された建物と、ガラス越しに見える本物の基礎石を区別して見よう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": ["shimbashi-restored"],
+    "sourceIds": ["ejrcf-shimbashi", "nap-shimbashi"]
+  },
+  {
+    "id": "shiodome-p2",
+    "spotId": "shiodome",
+    "name": "0哩標識とレール",
+    "description": "鉄道建設の測量で最初の杭が打たれた位置を示す標識。駅舎の裏手にある。",
+    "latitude": 35.6653,
+    "longitude": 139.761,
+    "approximate": true,
+    "observationGuide": "ここが日本の鉄道の距離の起点。レールの先が、どちらを向いているか確かめよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["shiodome-station-wikipedia"]
+  },
+  {
+    "id": "shiodome-p3",
+    "spotId": "shiodome",
+    "name": "仙台藩などの屋敷跡",
+    "description": "再開発前の発掘で、仙台藩上屋敷などの遺跡が見つかった。",
+    "latitude": 35.6635,
+    "longitude": 139.7605,
+    "approximate": true,
+    "observationGuide": "高層ビルの谷間を歩きながら、鉄道のさらに下に江戸の屋敷が重なっていたことを想像してみよう。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["jreast-heritage", "shiodome-wikipedia"]
+  },
+  {
+    "id": "shiodome-p4",
+    "spotId": "shiodome",
+    "name": "汐留川の流れ",
+    "description": "駅の北側を流れていた川。1950年代まで残り、いまは高速道路の下になっている。",
+    "latitude": 35.6668,
+    "longitude": 139.7612,
+    "approximate": true,
+    "observationGuide": "高架道路の曲がり方に注目。かつての川筋に沿っている。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["trafficnews-shiodome"]
+  }
+]

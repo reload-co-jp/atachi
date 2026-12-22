@@ -1,94 +1,85 @@
-# Next.js Static Site Template
+# atachi（アタチ）
 
-Next.js 16 + React 19 + TypeScript を使用した静的サイト生成のテンプレートリポジトリです。GitHub Pages へのデプロイが自動化されています。
+**あった地を、歩こう。** いまの街並みがかつてどんな土地だったのかを、歴史と地図でたどるメディアです。
 
-## 技術スタック
+公開先： https://atachi.reload.co.jp
 
-- **Next.js** 16 - App Router / Static Export
-- **React** 19
-- **TypeScript** 5
-- **ESLint** 9 - Flat Config
-- **Prettier** 3
+## 技術構成
 
-## このテンプレートの使い方
+- Next.js 16（App Router、静的書き出し）／ React 19 ／ TypeScript
+- Panda CSS（ビルド時に CSS を生成する CSS-in-JS）
+- JSON + MDX（データベースなし）。zod で形式を、`lib/integrity.ts` で参照関係を検証
+- Leaflet ＋ 国土地理院の地理院タイル（標準地図・年代別の空中写真）
 
-1. **「Use this template」ボタン**をクリックして新しいリポジトリを作成
-2. リポジトリをクローン
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-   cd YOUR_REPO
-   ```
-3. 依存関係をインストール
-   ```bash
-   pnpm install
-   ```
-4. 開発サーバーを起動
-   ```bash
-   pnpm dev
-   ```
+## 開発
 
-## セットアップ後にやること
-
-### 1. `next.config.js` の修正
-
-`basePath` をリポジトリ名に変更してください：
-
-```js
-basePath: process.env.NODE_ENV === "production" ? "/YOUR_REPO_NAME" : "",
+```bash
+pnpm install
+pnpm dev
 ```
 
-### 2. `app/layout.tsx` の修正
+| コマンド         | 内容                                          |
+| ---------------- | --------------------------------------------- |
+| `pnpm dev`       | 開発サーバー                                  |
+| `pnpm build`     | `out/` に静的サイトを書き出す（データも検証） |
+| `pnpm test`      | データの整合性と、検索・距離計算などのテスト  |
+| `pnpm typecheck` | 型チェック                                    |
+| `pnpm lint`      | ESLint                                        |
+| `pnpm format`    | Prettier                                      |
 
-メタデータとサイト情報を更新してください：
+`styled-system/` は Panda CSS の生成物で、`pnpm install` のときに作られます。`panda.config.ts` を変えたら `pnpm panda codegen` を実行してください。
 
-```tsx
-export const metadata: Metadata = {
-  title: "Your Site Title",
-  description: "Your site description",
-}
-```
-
-### 3. GitHub Pages の設定
-
-1. リポジトリの **Settings** → **Pages** へ移動
-2. **Source** を「GitHub Actions」に設定
-
-## ディレクトリ構成
+## ディレクトリ
 
 ```
-.
-├── app/
-│   ├── layout.tsx      # ルートレイアウト
-│   ├── page.tsx        # ホームページ
-│   └── reset.css       # CSSリセット
-├── .github/
-│   └── workflows/
-│       ├── lint.yml    # リント自動実行
-│       └── deploy.yml  # GitHub Pages 自動デプロイ
-├── next.config.js      # Next.js 設定
-├── tsconfig.json       # TypeScript 設定
-├── eslint.config.mjs   # ESLint 設定
-└── .prettierrc.json    # Prettier 設定
+app/          ページ
+components/   表示部品
+lib/          データの読み込み・検証・検索
+content/      掲載データ（下記）
+public/images 掲載写真
 ```
 
-## スクリプト
+## 跡地を追加する
 
-| コマンド         | 説明                                |
-| ---------------- | ----------------------------------- |
-| `pnpm dev`       | 開発サーバーを起動                  |
-| `pnpm build`     | 静的サイトをビルド（`/out` に出力） |
-| `pnpm lint`      | ESLint を実行                       |
-| `pnpm format`    | Prettier でコードをフォーマット     |
-| `pnpm typecheck` | TypeScript の型チェック             |
+`content/spots/<slug>/` に次の6ファイルを置くと、一覧・地図・地域・テーマ・サイトマップに自動で載ります。項目の定義は `lib/schema.ts` にあります。
 
-## 機能
+| ファイル                                     | 内容                                                                 |
+| -------------------------------------------- | -------------------------------------------------------------------- |
+| `spot.json`                                  | 基本情報、位置、分類、比較に使う空中写真、関連する跡地               |
+| `histories.json`                             | 土地の変遷。年代順に並べる                                           |
+| `field-points.json`                          | 現地の見どころ。`visible`（見られる）と `record`（資料のみ）を分ける |
+| `before.mdx` `location.mdx` `transition.mdx` | 本文「何があったのか」「なぜここに」「なぜ現在の姿に」               |
 
-- **静的サイト生成** - `next build` で `/out` に HTML を出力
-- **自動デプロイ** - main ブランチへの push で GitHub Pages に自動デプロイ
-- **自動リント** - push 時に ESLint / Prettier チェックを実行
-- **依存関係の自動更新** - Dependabot による週次チェック
-- **エディタ設定** - VS Code での自動フォーマット設定済み
+出典は `sources.json`、写真は `images.json`、地域・テーマ・コースは `regions.json`・`categories.json`・`routes.json` に登録します。
 
-## ライセンス
+本文では次の部品が使えます。
 
-ISC
+```mdx
+文章。<Cite ids="source-a source-b" />
+
+<Note level="hypothesis">
+
+断定できないこと。level は confirmed / supported / hypothesis / interpretation
+
+</Note>
+
+<Photo id="image-id" />
+```
+
+### 編集の決まり
+
+- 事実、複数資料の支持、有力な仮説、編集者の解釈を区別する。資料が食い違うときは、どう違うかを書く
+- 年代が確定できないときは `startYear` / `endYear` を `null` にし、`period` に幅のある表現を書く
+- 新旧の敷地が一致しないときは `extentNote` に範囲を書く
+- 現地で確認したら `checkedAt` に日付を入れる。確認していなければ `null` のままにする
+- 写真は再利用が認められたものだけを `public/images/` に置き、出典・撮影者・ライセンス・加工内容を記録する。外部の画像を直接読み込まない
+- `id` と `slug` は公開後に変えない
+
+## 公開
+
+`main` への push で GitHub Pages に配信されます。独自ドメインを使うため、初回だけ次の設定が必要です。
+
+1. リポジトリの Settings → Pages で、Source を「GitHub Actions」、Custom domain を `atachi.reload.co.jp` にする
+2. DNS に `atachi` の CNAME レコード（`reload-co-jp.github.io`）を追加する
+
+サイトは独自ドメインの直下に置く前提です。`https://reload-co-jp.github.io/atachi/` では CSS などを読み込めません。

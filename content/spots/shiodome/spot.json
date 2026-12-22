@@ -1,0 +1,58 @@
+{
+  "id": "shiodome",
+  "slug": "shiodome",
+  "name": "旧新橋駅・汐留貨物駅跡地",
+  "currentName": "汐留シオサイト",
+  "formerName": "初代新橋駅・汐留貨物駅",
+  "address": "東京都港区東新橋1丁目ほか",
+  "latitude": 35.6645,
+  "longitude": 139.7612,
+  "description": "超高層ビルが並ぶオフィス街。1872年に日本の鉄道が始まった場所であり、その後の72年間は、東京の物流を支える貨物駅だった。",
+  "hook": "日本で最初の鉄道の始発駅は、大名屋敷の跡に建ち、いまは超高層ビルの足元にある。",
+  "extentNote": "再開発の対象は約31haに及び、旧駅の構内と、その周辺の街区を含む。初代新橋駅の駅舎があったのは、そのうちの北端。",
+  "access": [
+    "都営大江戸線・ゆりかもめ汐留駅からすぐ",
+    "JR・東京メトロ新橋駅から徒歩5分ほど"
+  ],
+  "currentUsage": "オフィス・複合施設",
+  "formerUsages": ["鉄道駅", "貨物駅", "大名屋敷"],
+  "turnedYear": 1986,
+  "regionId": "toshin",
+  "categoryIds": ["railway", "daimyo", "waterfront", "redevelopment"],
+  "mainImage": "shimbashi-restored",
+  "comparison": {
+    "layerIds": ["1936", "1945", "1961", "1974", "1987"],
+    "zoom": 16,
+    "note": "1974〜78年までは、扇形に広がる線路と荷さばき場が見えます。1987〜90年に切り替えると、廃止後の広大な空き地が現れます。"
+  },
+  "historyIds": [
+    "shiodome-h1",
+    "shiodome-h2",
+    "shiodome-h3",
+    "shiodome-h4",
+    "shiodome-h5"
+  ],
+  "fieldPointIds": ["shiodome-p1", "shiodome-p2", "shiodome-p3", "shiodome-p4"],
+  "relatedSpots": [
+    {
+      "spotId": "shibuya-stream",
+      "reason": "同じ鉄道の跡地。線路の記憶の残し方を比べられる。"
+    },
+    {
+      "spotId": "tokyo-midtown",
+      "reason": "どちらも大名屋敷が国の施設に変わり、再開発された。"
+    },
+    {
+      "spotId": "akihabara-udx",
+      "reason": "貨物駅の隣に置かれた市場。都心の物流の跡地として対になる。"
+    }
+  ],
+  "questions": [
+    "海辺を埋めた土地が、なぜ「始まりの駅」に選ばれたのだろう。",
+    "復元された駅舎の大きさを見て、当時の旅の始まりを想像してみよう。"
+  ],
+  "article": "spots/shiodome",
+  "featured": true,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}
