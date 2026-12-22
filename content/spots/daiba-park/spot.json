@@ -1,0 +1,60 @@
+{
+  "id": "daiba-park",
+  "slug": "daiba-park",
+  "name": "品川台場 第三台場",
+  "currentName": "台場公園",
+  "formerName": "品川台場（第三台場）",
+  "address": "東京都港区台場1-10-1",
+  "latitude": 35.6334,
+  "longitude": 139.7719,
+  "description": "レインボーブリッジのたもとに浮かぶ四角い公園。1854年、黒船に備えて江戸幕府が海の上に築いた砲台だった。",
+  "hook": "「お台場」の名のもとになった砲台は、いまも海に四角い形を残している。",
+  "extentNote": "第三台場の島全体が公園になっている。当時築かれた六つの台場のうち、いま見られるのは第三台場と、立ち入れない第六台場だけ。",
+  "access": ["ゆりかもめお台場海浜公園駅から徒歩約15分"],
+  "currentUsage": "公園・国の史跡",
+  "formerUsages": ["砲台"],
+  "turnedYear": 1926,
+  "regionId": "wangan",
+  "categoryIds": ["military", "waterfront"],
+  "mainImage": "daiba-aerial",
+  "comparison": {
+    "layerIds": ["1936", "1945", "1961", "1974", "1987"],
+    "zoom": 15,
+    "note": "周囲が海から埋立地へ変わっていくのに、四角い台場の形だけは変わりません。1974〜78年には、近くの水面に貯木場の材木が見えます。"
+  },
+  "historyIds": [
+    "daiba-park-h1",
+    "daiba-park-h2",
+    "daiba-park-h3",
+    "daiba-park-h4"
+  ],
+  "fieldPointIds": [
+    "daiba-park-p1",
+    "daiba-park-p2",
+    "daiba-park-p3",
+    "daiba-park-p4",
+    "daiba-park-p5"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "tokyo-midtown",
+      "reason": "国を守る施設だった土地が、市民の憩いの場になった。"
+    },
+    {
+      "spotId": "lalaport-toyosu",
+      "reason": "東京湾の人工の土地を、続けて歩ける。"
+    },
+    {
+      "spotId": "shiodome",
+      "reason": "ペリー来航から20年足らずで、品川の海辺を鉄道が走った。"
+    }
+  ],
+  "questions": [
+    "ここに立つ兵士からは、江戸の町と黒船はどう見えただろう。",
+    "一度も戦いに使われなかった砲台を、残す意味は何だろう。"
+  ],
+  "article": "spots/daiba-park",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

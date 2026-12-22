@@ -1,0 +1,58 @@
+{
+  "id": "yebisu-garden-place",
+  "slug": "yebisu-garden-place",
+  "name": "サッポロビール恵比寿工場跡地",
+  "currentName": "恵比寿ガーデンプレイス",
+  "formerName": "ヱビスビールの醸造場",
+  "address": "東京都渋谷区恵比寿4丁目・目黒区三田1丁目",
+  "latitude": 35.6423,
+  "longitude": 139.7135,
+  "description": "オフィス、美術館、住宅が集まる複合都市。1889年から約100年間、ここではビールがつくられていた。「恵比寿」という地名そのものが、このビールに由来する。",
+  "hook": "地名がビールの名前になったのではない。ビールの名前が、駅と町の名前になった。",
+  "extentNote": "移転前の工場は10.3ha。現在の恵比寿ガーデンプレイスは、渋谷区と目黒区にまたがるその跡地を再開発したもの。",
+  "access": ["JR恵比寿駅東口から動く通路「恵比寿スカイウォーク」で約5分"],
+  "currentUsage": "複合施設",
+  "formerUsages": ["工場"],
+  "turnedYear": 1988,
+  "regionId": "shinjuku-shibuya",
+  "categoryIds": ["factory", "redevelopment"],
+  "mainImage": "garden-place-square",
+  "comparison": {
+    "layerIds": ["1936", "1945", "1961", "1974", "1987"],
+    "zoom": 16,
+    "note": "山手線の線路に沿って工場の敷地が広がっています。大きな四角い池のような部分も、いまは街の下です。"
+  },
+  "historyIds": [
+    "yebisu-garden-place-h1",
+    "yebisu-garden-place-h2",
+    "yebisu-garden-place-h3"
+  ],
+  "fieldPointIds": [
+    "yebisu-garden-place-p1",
+    "yebisu-garden-place-p2",
+    "yebisu-garden-place-p3",
+    "yebisu-garden-place-p4"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "shibuya-stream",
+      "reason": "恵比寿と渋谷川でつながる、鉄道の跡地。歩いて訪ねられる。"
+    },
+    {
+      "spotId": "nishi-shinjuku",
+      "reason": "どちらも玉川上水から分けた水に支えられていた。"
+    },
+    {
+      "spotId": "olinas-kinshicho",
+      "reason": "同じ明治20年代に始まり、商品名が街の記憶に残った工場。"
+    }
+  ],
+  "questions": [
+    "地名より先に商品名があった町は、ほかにもあるだろうか。",
+    "水のよさで選ばれた土地で、いま水の流れを感じられる場所はあるだろうか。"
+  ],
+  "article": "spots/yebisu-garden-place",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

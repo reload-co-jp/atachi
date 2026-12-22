@@ -1,0 +1,62 @@
+[
+  {
+    "id": "nishi-shinjuku-h1",
+    "spotId": "nishi-shinjuku",
+    "period": "1892年以前",
+    "startYear": null,
+    "endYear": 1892,
+    "name": "淀橋町の農地・林",
+    "usage": "農地・林",
+    "description": "東京の市街地の西の外れにあたる台地。玉川上水が近くを流れていた。",
+    "background": "1885年に新宿駅が開業していたが、駅の西側は市街地の外だった。敷地の以前の細かな土地利用は、今回の資料では確認できていない。",
+    "turningPoint": "1891年に浄水場の場所を淀橋とすることが可決され、1893年に起工式が行われた。",
+    "certainty": "interpretation",
+    "imageIds": [],
+    "sourceIds": ["waterworks-125"]
+  },
+  {
+    "id": "nishi-shinjuku-h2",
+    "spotId": "nishi-shinjuku",
+    "period": "1898年〜1965年",
+    "startYear": 1898,
+    "endYear": 1965,
+    "name": "淀橋浄水場",
+    "usage": "浄水場",
+    "description": "1898年12月に、神田・日本橋方面へ給水を始めた東京の近代水道の出発点。玉川上水の水をろ過し、鉄管で市内に送った。",
+    "background": "木の樋で運ぶ江戸以来の上水は汚れやすく、1886年のコレラの大流行が近代水道の整備を急がせた。",
+    "turningPoint": "新宿の発展とともに移転を求める声が高まり、機能を東村山浄水場へ移して1965年3月31日に閉鎖された。",
+    "certainty": "confirmed",
+    "imageIds": ["yodobashi-1960"],
+    "sourceIds": ["waterworks-125", "ascii-yodobashi-1"]
+  },
+  {
+    "id": "nishi-shinjuku-h3",
+    "spotId": "nishi-shinjuku",
+    "period": "1960年〜1970年代",
+    "startYear": 1960,
+    "endYear": 1979,
+    "name": "新宿副都心の造成",
+    "usage": "造成地・建設地",
+    "description": "新宿副都心建設公社が、道路と街区の整備を進めた。1971年6月に京王プラザホテルが開業し、その後、超高層ビルが続いた。",
+    "background": "地面と池の底の高低差を埋めきらず、上下二層の道路として生かした。1970年代の空中写真では、空き地の中に数棟だけビルが立つ。",
+    "turningPoint": "超高層ビルの建設が進み、街区が埋まっていった。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["shinjuku-city-history", "ascii-yodobashi-1", "gsi-tiles"]
+  },
+  {
+    "id": "nishi-shinjuku-h4",
+    "spotId": "nishi-shinjuku",
+    "period": "1980年代〜現在",
+    "startYear": 1980,
+    "endYear": null,
+    "name": "新宿副都心",
+    "usage": "超高層ビル街",
+    "description": "オフィス、ホテル、都庁舎が集まる日本有数の超高層ビル街となった。",
+    "background": "歩道や広場の一部に、浄水場の設備や碑が残されている。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["shinjuku-city-history", "ascii-yodobashi-2"]
+  }
+]

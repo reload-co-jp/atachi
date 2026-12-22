@@ -1,8 +1,8 @@
 /** @type {import('next').NextConfig} */
 
 const nextConfig = {
+  // 独自ドメインの直下で配信するため basePath は設定しない
   output: "export",
-  basePath: process.env.NODE_ENV === "production" ? "/page" : "",
   trailingSlash: true,
   images: {
     unoptimized: true,

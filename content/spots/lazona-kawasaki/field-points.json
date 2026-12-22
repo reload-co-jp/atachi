@@ -1,0 +1,58 @@
+[
+  {
+    "id": "lazona-kawasaki-p1",
+    "spotId": "lazona-kawasaki",
+    "name": "「東芝ブラウン管発祥の地」の記念碑",
+    "description": "施設内に置かれた、ここが東芝の開発拠点だったことを伝える碑。",
+    "latitude": 35.5329,
+    "longitude": 139.6957,
+    "approximate": true,
+    "observationGuide": "商業施設の中で、工場の記憶を言葉で伝える数少ない場所。どんな製品名が刻まれているかを確かめてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["kawasaki-100"]
+  },
+  {
+    "id": "lazona-kawasaki-p2",
+    "spotId": "lazona-kawasaki",
+    "name": "工場時代から残る桜",
+    "description": "明治期から工場の歴史を見守ってきたと紹介される桜の木。",
+    "latitude": 35.5331,
+    "longitude": 139.6962,
+    "approximate": true,
+    "observationGuide": "まわりの若い植栽と、幹の太さや枝ぶりを見比べてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["kawasaki-100"]
+  },
+  {
+    "id": "lazona-kawasaki-p3",
+    "spotId": "lazona-kawasaki",
+    "name": "出雲大社から分祀された神社",
+    "description": "工場の守り神として、島根の出雲大社から分祀された社。",
+    "latitude": 35.5333,
+    "longitude": 139.6955,
+    "approximate": true,
+    "observationGuide": "工場がなくなったあとも、社が残されたことに注目したい。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["kawasaki-100"]
+  },
+  {
+    "id": "lazona-kawasaki-p4",
+    "spotId": "lazona-kawasaki",
+    "name": "駅の線路と工場の境",
+    "description": "工場は駅の裏手で鉄道に接続し、その便を利用していた。",
+    "latitude": 35.5321,
+    "longitude": 139.6968,
+    "approximate": true,
+    "observationGuide": "駅の通路から線路と施設の近さを確かめ、ここに貨車が出入りする様子を想像してみよう。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["kawasaki-lecture", "gsi-tiles"]
+  }
+]

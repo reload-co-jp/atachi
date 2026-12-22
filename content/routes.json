@@ -1,0 +1,37 @@
+[
+  {
+    "id": "tokyo-bay-made-land",
+    "slug": "tokyo-bay-made-land",
+    "name": "海の上につくられた街を行く",
+    "regionLabel": "汐留・台場・豊洲",
+    "description": "江戸の埋立地に始まった鉄道駅、幕末の砲台、昭和の造船所。ゆりかもめで移動しながら、東京が海へ広がっていった順番をたどる。",
+    "spotIds": ["shiodome", "daiba-park", "lalaport-toyosu"],
+    "legs": [
+      "新橋駅または汐留駅から歩き始める。旧新橋停車場を見てから、街区を南へ抜ける。",
+      "汐留駅からゆりかもめに乗り、お台場海浜公園駅へ。砂浜に沿って約1km歩くと台場公園に着く。",
+      "お台場海浜公園駅へ戻り、ゆりかもめで豊洲駅へ。駅から約5分歩く。"
+    ],
+    "transport": "walk-and-rail",
+    "durationMinutes": 180,
+    "distanceMeters": 3300,
+    "measureNote": "歩く距離のみの概算です（直線距離の1.3倍で計算）。所要時間には、ゆりかもめでの移動と見学の時間を含みます。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "shibuya-river-rail",
+    "slug": "shibuya-river-rail",
+    "name": "ビールの駅から、消えた終着駅へ",
+    "regionLabel": "恵比寿・渋谷",
+    "description": "工場が生んだ恵比寿の街から、渋谷川と旧東横線の跡に沿って渋谷へ。貨物、水、電車が形づくった谷を歩く。",
+    "spotIds": ["yebisu-garden-place", "shibuya-stream"],
+    "legs": [
+      "恵比寿駅東口から、動く通路「恵比寿スカイウォーク」で約5分。",
+      "恵比寿駅を抜けて渋谷川に出る。川に沿って北へ進み、渋谷ブリッジから渋谷リバーストリートに入る。"
+    ],
+    "transport": "walk",
+    "durationMinutes": 90,
+    "distanceMeters": 2500,
+    "measureNote": "距離は概算です（直線距離の1.3倍で計算）。所要時間には見学の時間を含みます。",
+    "difficulty": "easy"
+  }
+]

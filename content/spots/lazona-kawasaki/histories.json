@@ -1,0 +1,47 @@
+[
+  {
+    "id": "lazona-kawasaki-h1",
+    "spotId": "lazona-kawasaki",
+    "period": "1908年頃〜1939年",
+    "startYear": 1908,
+    "endYear": 1939,
+    "name": "東京電気 川崎工場",
+    "usage": "電球などの工場",
+    "description": "東芝の前身の一つである東京電気が、川崎駅の西口側に工場を構えた。初期の主力は電球の製造だった。",
+    "background": "川崎では日露戦争後、町ぐるみで工場を呼び込む機運が高まっていた。川崎市の記念事業サイトは工場の開設を1908年とする一方、市の講座資料は東京電気の進出を大正初期と説明しており、記述に幅がある。",
+    "turningPoint": "東京電気と芝浦製作所の合併により、東京芝浦電気（のちの東芝）の工場となる。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["kawasaki-100", "kawasaki-lecture", "kawasaki-heritage"]
+  },
+  {
+    "id": "lazona-kawasaki-h2",
+    "spotId": "lazona-kawasaki",
+    "period": "1939年〜2000年",
+    "startYear": 1939,
+    "endYear": 2000,
+    "name": "東芝 堀川町工場",
+    "usage": "電気製品の開発・製造",
+    "description": "のちに「堀川町工場」と呼ばれ、開業以来約100年にわたって東芝の開発・製造拠点の役割を果たした。",
+    "background": "川崎の中心的な工場の一つとして、駅の西側の広い一角を占め続けた。戦後の空中写真にも、線路沿いに工場の建物が並ぶ様子が写っている。",
+    "turningPoint": "2000年に工場が閉鎖された。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["kawasaki-100", "kawasaki-lecture", "gsi-tiles"]
+  },
+  {
+    "id": "lazona-kawasaki-h3",
+    "spotId": "lazona-kawasaki",
+    "period": "2006年〜現在",
+    "startYear": 2006,
+    "endYear": null,
+    "name": "ラゾーナ川崎プラザ",
+    "usage": "商業施設",
+    "description": "2006年9月28日に開業した大型商業施設。駅の通路と直結し、中央に大きな広場をもつ。",
+    "background": "川崎市は駅周辺の都市イメージを変えることを目標に、民間の再開発と、駅前広場や通路の整備を連動させた。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": ["lazona-east"],
+    "sourceIds": ["lazona-wikipedia", "kawasaki-chisou"]
+  }
+]

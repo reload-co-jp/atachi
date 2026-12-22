@@ -1,0 +1,58 @@
+{
+  "id": "lazona-kawasaki",
+  "slug": "lazona-kawasaki",
+  "name": "東芝堀川町工場跡地",
+  "currentName": "ラゾーナ川崎プラザ",
+  "formerName": "東芝堀川町工場",
+  "address": "神奈川県川崎市幸区堀川町72-1",
+  "latitude": 35.5325,
+  "longitude": 139.6957,
+  "description": "川崎駅西口に直結する大型商業施設。ここには明治の末から2000年まで、電球やブラウン管をつくる東芝の工場があった。",
+  "hook": "買い物客でにぎわう広場は、約100年間、一般の人が入れない工場の中だった。",
+  "extentNote": "旧工場の敷地は、現在の商業施設のほか、周囲の住宅やオフィスにも及ぶ。空中写真でも、工場は商業施設の北側まで広がっている。",
+  "access": ["JR川崎駅の北口通路・中央通路から直結", "京急川崎駅から徒歩"],
+  "currentUsage": "商業施設",
+  "formerUsages": ["工場"],
+  "turnedYear": 2000,
+  "regionId": "kawasaki",
+  "categoryIds": ["factory", "redevelopment"],
+  "mainImage": "lazona-plaza",
+  "comparison": {
+    "layerIds": ["1945", "1961", "1974", "1987"],
+    "zoom": 16,
+    "note": "線路に接して、建物が密集した工場の敷地が見えます。年代を切り替えても、敷地の輪郭と線路との位置関係はほとんど変わりません。"
+  },
+  "historyIds": [
+    "lazona-kawasaki-h1",
+    "lazona-kawasaki-h2",
+    "lazona-kawasaki-h3"
+  ],
+  "fieldPointIds": [
+    "lazona-kawasaki-p1",
+    "lazona-kawasaki-p2",
+    "lazona-kawasaki-p3",
+    "lazona-kawasaki-p4"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "lalaport-toyosu",
+      "reason": "同じ大工場の跡地が、同じ2006年に商業施設として開業した。"
+    },
+    {
+      "spotId": "olinas-kinshicho",
+      "reason": "都市の駅近くで長く操業した工場が、商業施設に変わった例。"
+    },
+    {
+      "spotId": "yebisu-garden-place",
+      "reason": "駅と貨物輸送に結びついた工場の跡地。"
+    }
+  ],
+  "questions": [
+    "駅のすぐ横にこれほど広い一つの敷地が残っていたのは、なぜだろう。",
+    "工場で働く人の流れと、いまの買い物客の流れは、どこが似ていて、どこが違うだろう。"
+  ],
+  "article": "spots/lazona-kawasaki",
+  "featured": true,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

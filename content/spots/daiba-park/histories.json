@@ -1,0 +1,62 @@
+[
+  {
+    "id": "daiba-park-h1",
+    "spotId": "daiba-park",
+    "period": "1853年以前",
+    "startYear": null,
+    "endYear": 1853,
+    "name": "品川沖の浅い海",
+    "usage": "海",
+    "description": "品川の沖合の海だった。",
+    "background": "台場ができる前、ここに陸地はなかった。",
+    "turningPoint": "1853年、ペリーの艦隊が来航した。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["odaiba-wikipedia"]
+  },
+  {
+    "id": "daiba-park-h2",
+    "spotId": "daiba-park",
+    "period": "1853年〜1868年",
+    "startYear": 1853,
+    "endYear": 1868,
+    "name": "品川台場 第三台場",
+    "usage": "砲台",
+    "description": "1853年8月に着工し、およそ1年3か月で六つの台場が完成した。第三台場は、忍藩などが守りについた。",
+    "background": "西洋の築城術を取り入れ、江川英龍の指揮で築かれた。土は御殿山や八ツ山を切り崩して運んだ。",
+    "turningPoint": "翌1854年に日米和親条約が結ばれ、実戦で使われることなく明治を迎えた。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["tokyo-daiba", "odaiba-wikipedia"]
+  },
+  {
+    "id": "daiba-park-h3",
+    "spotId": "daiba-park",
+    "period": "1868年〜1926年",
+    "startYear": 1868,
+    "endYear": 1926,
+    "name": "使われなくなった台場",
+    "usage": "遺構",
+    "description": "軍事施設としての役割を終え、1915年に東京市へ払い下げられた。",
+    "background": "1924年には保存に向けた動きが始まり、砲台の遺構を公園として残すことになった。",
+    "turningPoint": "1926年10月、国の史跡に指定された。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["tokyo-daiba", "odaiba-wikipedia"]
+  },
+  {
+    "id": "daiba-park-h4",
+    "spotId": "daiba-park",
+    "period": "1928年〜現在",
+    "startYear": 1928,
+    "endYear": null,
+    "name": "台場公園",
+    "usage": "公園",
+    "description": "1928年7月に開園。石垣と土塁、陣屋の礎石、火薬庫の跡などが見られる。",
+    "background": "戦時中は防空の陣地とされて土塁の形が一部変わり、戦後に石垣が修復された。1960年代の埋立てで、事実上陸続きになった。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": ["daiba-inside", "daiba-ruins"],
+    "sourceIds": ["tokyo-daiba", "minato-daiba"]
+  }
+]

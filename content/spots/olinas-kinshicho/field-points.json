@@ -1,0 +1,30 @@
+[
+  {
+    "id": "olinas-kinshicho-p1",
+    "spotId": "olinas-kinshicho",
+    "name": "オリナスの外周",
+    "description": "工場があった街区。南側は、当時も今も錦糸公園に接している。",
+    "latitude": 35.7002,
+    "longitude": 139.8149,
+    "approximate": false,
+    "observationGuide": "一周歩いて、工場がどれほど広かったかを歩数で確かめてみよう。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["smtrc-honjo", "gsi-tiles"]
+  },
+  {
+    "id": "olinas-kinshicho-p2",
+    "spotId": "olinas-kinshicho",
+    "name": "錦糸公園",
+    "description": "工場の南側に接していた公園。空中写真で場所を比べるときの目印になる。",
+    "latitude": 35.698021,
+    "longitude": 139.815079,
+    "approximate": false,
+    "observationGuide": "公園の中央から北を見よう。1930年からしばらくは、この方向に時計塔が立っていた。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["smtrc-honjo", "gsi-tiles"]
+  }
+]

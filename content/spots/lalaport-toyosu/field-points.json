@@ -1,0 +1,44 @@
+[
+  {
+    "id": "lalaport-toyosu-p1",
+    "spotId": "lalaport-toyosu",
+    "name": "ドックの跡",
+    "description": "船の建造や修理に使われたドックの形が、海に向かって開いた入り江として残る。水上バスの乗り場にもなっている。",
+    "latitude": 35.6553,
+    "longitude": 139.7912,
+    "approximate": true,
+    "observationGuide": "入り江の幅と奥行きに注目。ここに一隻の船が入っていたと考えて、端から端まで歩いてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["hilife-toyosu", "gsi-tiles"]
+  },
+  {
+    "id": "lalaport-toyosu-p2",
+    "spotId": "lalaport-toyosu",
+    "name": "水辺のクレーン",
+    "description": "水辺に立つクレーン。夜にはライトアップされる。",
+    "latitude": 35.655,
+    "longitude": 139.7918,
+    "approximate": true,
+    "observationGuide": "腕の向きと高さを見よう。何を、どこからどこへ動かすためのものだったのだろう。いつ、何に使われたものかは、現地の案内で確かめたい。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["walker-toyosu"]
+  },
+  {
+    "id": "lalaport-toyosu-p3",
+    "spotId": "lalaport-toyosu",
+    "name": "春海橋のたもと",
+    "description": "施設の北側の水辺。造船所と都心を隔てていた水面を見渡せる。",
+    "latitude": 35.6573,
+    "longitude": 139.7905,
+    "approximate": true,
+    "observationGuide": "水面の広さから、大きな船が出入りしたころの様子を想像してみよう。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": ["toyosu-panorama"],
+    "sourceIds": ["smtrc-toyosu"]
+  }
+]

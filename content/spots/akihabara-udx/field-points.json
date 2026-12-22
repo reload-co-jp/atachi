@@ -1,0 +1,30 @@
+[
+  {
+    "id": "akihabara-udx-p1",
+    "spotId": "akihabara-udx",
+    "name": "秋葉原UDXと中央通りのあいだの街区",
+    "description": "市場があった場所。1930年代の空中写真では、線路と平行に細長い建物が並ぶ。",
+    "latitude": 35.7003,
+    "longitude": 139.7726,
+    "approximate": false,
+    "observationGuide": "建物の長さと線路の向きを見比べよう。現在の大きな敷地の形に、市場の輪郭が重なる。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["udx", "gsi-tiles"]
+  },
+  {
+    "id": "akihabara-udx-p2",
+    "spotId": "akihabara-udx",
+    "name": "神田青果市場発祥之地の碑",
+    "description": "秋葉原へ移る前の市場があった、神田多町・須田町に立つ碑。",
+    "latitude": 35.69558,
+    "longitude": 139.76855,
+    "approximate": false,
+    "observationGuide": "秋葉原から歩いて10分ほど。市場が川を越えて動いた距離を、足で確かめてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": ["kanda-monument"],
+    "sourceIds": ["chiyoda-ichiba"]
+  }
+]

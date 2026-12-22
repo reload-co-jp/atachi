@@ -1,0 +1,58 @@
+[
+  {
+    "id": "tokyo-midtown-p1",
+    "spotId": "tokyo-midtown",
+    "name": "毛利家屋敷の石を使った擁壁",
+    "description": "屋敷跡から出た石組溝の石が、敷地内の擁壁として再利用されている。",
+    "latitude": 35.6665,
+    "longitude": 139.7318,
+    "approximate": true,
+    "observationGuide": "新しい石と、角が丸くなったり色が変わったりした石を見分けてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["midtown-history"]
+  },
+  {
+    "id": "tokyo-midtown-p2",
+    "spotId": "tokyo-midtown",
+    "name": "防衛庁時代から受け継いだ樹木",
+    "description": "敷地にあった約140本の木を、工事中に一度移し、開業時に植え直した。",
+    "latitude": 35.6668,
+    "longitude": 139.731,
+    "approximate": true,
+    "observationGuide": "開業時に植えられた木と比べ、幹の太い木を探してみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["midtown-history"]
+  },
+  {
+    "id": "tokyo-midtown-p3",
+    "spotId": "tokyo-midtown",
+    "name": "檜町公園",
+    "description": "毛利家の庭園「清水園」があったとされる場所の公園。いまの園内は、隣の再開発に合わせて整え直されたもの。",
+    "latitude": 35.66682,
+    "longitude": 139.73263,
+    "approximate": false,
+    "observationGuide": "池のある場所と、東京ミッドタウンの建物がある場所の高さを比べてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": ["hinokicho-park"],
+    "sourceIds": ["hinokicho-wikipedia"]
+  },
+  {
+    "id": "tokyo-midtown-p4",
+    "spotId": "tokyo-midtown",
+    "name": "3万年前の地層",
+    "description": "再開発前の発掘で、約3万年前の旧石器時代のナイフ形石器が見つかった。地層そのものは建設で失われた。",
+    "latitude": 35.6658,
+    "longitude": 139.7313,
+    "approximate": true,
+    "observationGuide": "足元にあった3万年分の地層が、記録としてだけ残っていることを思い浮かべたい。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["minato-hinokicho"]
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "nishi-shinjuku-p1",
+    "spotId": "nishi-shinjuku",
+    "name": "「淀橋浄水場趾」の碑",
+    "description": "新宿エルタワーの裏手に立つ碑。かつての正門の位置にあたる。",
+    "latitude": 35.6925,
+    "longitude": 139.6968,
+    "approximate": true,
+    "observationGuide": "駅のすぐそばに正門があったことに注目。ここから西へ、敷地が続いていた。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["ascii-yodobashi-2"]
+  },
+  {
+    "id": "nishi-shinjuku-p2",
+    "spotId": "nishi-shinjuku",
+    "name": "蝶型弁",
+    "description": "直径1mの水道管に使われたバルブ。1937年製で、新宿住友ビルの三角広場付近に置かれている。",
+    "latitude": 35.6918,
+    "longitude": 139.6927,
+    "approximate": true,
+    "observationGuide": "人の背丈と比べ、街へ送られた水の量を想像してみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["ascii-yodobashi-2"]
+  },
+  {
+    "id": "nishi-shinjuku-p3",
+    "spotId": "nishi-shinjuku",
+    "name": "二層になった道路",
+    "description": "南北の道と東西の道が、上下に立体交差している。低い側の地面が池の底の高さにあたると説明される。",
+    "latitude": 35.6907,
+    "longitude": 139.6932,
+    "approximate": true,
+    "observationGuide": "橋の上と下の両方を歩き、ビルの入口がどちらの高さにあるか確かめよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["ascii-yodobashi-1"]
+  },
+  {
+    "id": "nishi-shinjuku-p4",
+    "spotId": "nishi-shinjuku",
+    "name": "新宿中央公園の六角堂と富士見台",
+    "description": "浄水場を見渡す高台に建てられた、あずまや。区の地域文化財になっている。",
+    "latitude": 35.6911,
+    "longitude": 139.6877,
+    "approximate": true,
+    "observationGuide": "建物が建つ前、ここから見下ろした水面の広さを思い描いてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": ["shinjuku-rokkakudo"],
+    "sourceIds": ["ascii-yodobashi-2"]
+  }
+]

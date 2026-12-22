@@ -1,0 +1,72 @@
+[
+  {
+    "id": "daiba-park-p1",
+    "spotId": "daiba-park",
+    "name": "海から立ち上がる石垣",
+    "description": "高さ5〜7mの石垣が、一辺約160mの四角い島を囲む。",
+    "latitude": 35.6337,
+    "longitude": 139.7726,
+    "approximate": true,
+    "observationGuide": "場所によって石の積み方や色が違わないか、見比べてみよう。1953年の台風で崩れた南側の一部は、翌年に修復されている。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": ["daiba-wall"],
+    "sourceIds": ["tokyo-daiba"]
+  },
+  {
+    "id": "daiba-park-p2",
+    "spotId": "daiba-park",
+    "name": "土塁に囲まれた内側",
+    "description": "外周が高く、中央がくぼんでいる。海からの砲撃から人や建物を守るための形。",
+    "latitude": 35.6334,
+    "longitude": 139.7719,
+    "approximate": true,
+    "observationGuide": "土塁の上と、くぼ地の底の両方に立ち、見えるものの違いを確かめよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": ["daiba-inside"],
+    "sourceIds": ["tokyo-daiba"]
+  },
+  {
+    "id": "daiba-park-p3",
+    "spotId": "daiba-park",
+    "name": "陣屋の礎石",
+    "description": "守りについた人びとが寝起きした建物の跡。",
+    "latitude": 35.6333,
+    "longitude": 139.7718,
+    "approximate": true,
+    "observationGuide": "礎石の並びから、建物の広さを想像しよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["tokyo-daiba"]
+  },
+  {
+    "id": "daiba-park-p4",
+    "spotId": "daiba-park",
+    "name": "二つの砲台",
+    "description": "海に向いて置かれた大砲の台。1933年に復元されたコンクリート製で、幕末のものではない。",
+    "latitude": 35.6331,
+    "longitude": 139.7716,
+    "approximate": true,
+    "observationGuide": "本物の遺構と、後からつくられたものを見分けることも、跡地を歩く楽しみの一つ。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["tokyo-daiba"]
+  },
+  {
+    "id": "daiba-park-p5",
+    "spotId": "daiba-park",
+    "name": "船着場の跡（立入禁止）",
+    "description": "北側にある、かつての船着場。安全のため近づくことはできない。",
+    "latitude": 35.634,
+    "longitude": 139.7718,
+    "approximate": true,
+    "observationGuide": "公園の外から眺めるだけにしよう。陸とつながる前は、ここが唯一の入口だった。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["tokyo-daiba"]
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "yebisu-garden-place-h1",
+    "spotId": "yebisu-garden-place",
+    "period": "1889年以前",
+    "startYear": null,
+    "endYear": 1889,
+    "name": "三田・下渋谷の農村",
+    "usage": "農地",
+    "description": "明治の中頃まで、恵比寿から渋谷のあたりはのどかな田園地帯だった。",
+    "background": "「恵比寿」という地名はまだなく、玉川上水から分かれた三田用水が、農地や水車を潤していた。",
+    "turningPoint": "日本麦酒醸造が工場用地を取得し、醸造場を建てた。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["garden-place", "nippon-ebisu"]
+  },
+  {
+    "id": "yebisu-garden-place-h2",
+    "spotId": "yebisu-garden-place",
+    "period": "1889年〜1988年",
+    "startYear": 1889,
+    "endYear": 1988,
+    "name": "ヱビスビール醸造場（サッポロビール恵比寿工場）",
+    "usage": "ビール工場",
+    "description": "1889年に醸造場が完成し、翌1890年に「恵比壽麦酒」が発売された。1901年にはビールを積み出す貨物駅が開業した。",
+    "background": "貨物駅は1906年に旅客駅にもなり、1928年には「恵比寿」が町の地名に採用された。工場が駅を生み、駅が町の名を広めた。",
+    "turningPoint": "周辺の都市化が進み、1985年に工場の閉鎖と再開発を決定。1988年に千葉県船橋市へ移転した。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["garden-place", "nippon-ebisu", "nomu-ebisu"]
+  },
+  {
+    "id": "yebisu-garden-place-h3",
+    "spotId": "yebisu-garden-place",
+    "period": "1994年〜現在",
+    "startYear": 1994,
+    "endYear": null,
+    "name": "恵比寿ガーデンプレイス",
+    "usage": "複合施設",
+    "description": "1991年に着工し、1994年10月に開業した。オフィス、商業施設、住宅、ホテル、美術館などからなる。",
+    "background": "敷地の約6割をオープンスペースとし、統一した欧風の街並みをつくった。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["garden-place", "nomu-ebisu", "nikkenren-ebisu"]
+  }
+]

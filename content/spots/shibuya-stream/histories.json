@@ -1,0 +1,47 @@
+[
+  {
+    "id": "shibuya-stream-h1",
+    "spotId": "shibuya-stream",
+    "period": "1927年〜1964年",
+    "startYear": 1927,
+    "endYear": 1964,
+    "name": "東京横浜電鉄 渋谷駅",
+    "usage": "鉄道駅",
+    "description": "1927年8月28日、東横線の渋谷駅が高架駅として開業。はじめは一つのホームに2本の線路だった。",
+    "background": "東京と横浜を結ぶ私鉄の起点として、省線（いまのJR）の駅の東側に置かれた。",
+    "turningPoint": "乗客の増加に対応するため、駅の大改良が行われた。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["shibuya-wikipedia"]
+  },
+  {
+    "id": "shibuya-stream-h2",
+    "spotId": "shibuya-stream",
+    "period": "1964年〜2013年",
+    "startYear": 1964,
+    "endYear": 2013,
+    "name": "東急東横線 地上渋谷駅",
+    "usage": "鉄道駅",
+    "description": "4面4線の頭端式ホームとなり、かまぼこ形の屋根と、丸い窓のような模様が並ぶ壁で親しまれた。",
+    "background": "電車が行き止まりの線路に入り、人があふれるように降りる、終着駅らしい駅だった。",
+    "turningPoint": "2013年3月、地下鉄副都心線との直通運転に合わせて線路と駅が地下へ移った。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["shibuya-wikipedia", "trafficnews-stream"]
+  },
+  {
+    "id": "shibuya-stream-h3",
+    "spotId": "shibuya-stream",
+    "period": "2018年〜現在",
+    "startYear": 2018,
+    "endYear": null,
+    "name": "渋谷ストリーム",
+    "usage": "複合施設・遊歩道",
+    "description": "2018年9月13日に開業。旧駅の屋根や壁を思わせる意匠と、線路跡の遊歩道が設けられた。",
+    "background": "渋谷駅周辺の再開発の一つとして、流れの乏しくなっていた渋谷川の再生と一緒に進められた。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": ["stream-line"],
+    "sourceIds": ["stream-official", "watch-stream"]
+  }
+]

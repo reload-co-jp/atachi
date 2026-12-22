@@ -1,0 +1,51 @@
+[
+  {
+    "id": "tokyo",
+    "slug": "tokyo",
+    "name": "東京都",
+    "description": "江戸の町と、その外側に広がった農村、海を埋めた土地。東京の跡地は、この三つの重なりから読むことができる。",
+    "parentRegionId": null
+  },
+  {
+    "id": "kanagawa",
+    "slug": "kanagawa",
+    "name": "神奈川県",
+    "description": "東京と港のあいだで工業が育った県。鉄道と海運に結びついた跡地が多い。",
+    "parentRegionId": null
+  },
+  {
+    "id": "toshin",
+    "slug": "toshin",
+    "name": "都心（千代田・港）",
+    "description": "大名屋敷の広い敷地が、明治以降に駅や軍、官庁の用地となった地域。大きな区画が、そのまま次の時代へ引き継がれてきた。",
+    "parentRegionId": "tokyo"
+  },
+  {
+    "id": "shinjuku-shibuya",
+    "slug": "shinjuku-shibuya",
+    "name": "新宿・渋谷・恵比寿",
+    "description": "かつては市街地の西の外れ。玉川上水の水と台地の広さが、浄水場や工場を呼び寄せた。",
+    "parentRegionId": "tokyo"
+  },
+  {
+    "id": "joto",
+    "slug": "joto",
+    "name": "城東（墨田・江東北部）",
+    "description": "運河が縦横に走り、明治から工場が集まった地域。震災と戦災を経て、いまは工場の跡地が街の核になっている。",
+    "parentRegionId": "tokyo"
+  },
+  {
+    "id": "wangan",
+    "slug": "wangan",
+    "name": "東京湾岸",
+    "description": "幕末の砲台から昭和の造船所まで、必要に応じて海の上につくられてきた土地。",
+    "parentRegionId": "tokyo"
+  },
+  {
+    "id": "kawasaki",
+    "slug": "kawasaki",
+    "name": "川崎",
+    "description": "多摩川と鉄道に恵まれ、明治の末から工場を迎え入れた街。駅前の大工場が、街の新しい中心に変わった。",
+    "parentRegionId": "kanagawa"
+  }
+]

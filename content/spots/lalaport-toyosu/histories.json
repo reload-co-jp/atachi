@@ -1,0 +1,47 @@
+[
+  {
+    "id": "lalaport-toyosu-h1",
+    "spotId": "lalaport-toyosu",
+    "period": "大正後期〜1930年代",
+    "startYear": 1923,
+    "endYear": 1938,
+    "name": "埋立地「5号地」",
+    "usage": "埋立地",
+    "description": "海が埋め立てられて「5号地」と呼ばれる土地ができ、1937年に「豊洲」と名づけられた。",
+    "background": "1930年代の空中写真には、まだ建物の少ない平らな土地が写る。",
+    "turningPoint": "1939年、東京石川島造船所が新工場を建てた。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["smtrc-toyosu", "gsi-tiles"]
+  },
+  {
+    "id": "lalaport-toyosu-h2",
+    "spotId": "lalaport-toyosu",
+    "period": "1939年〜2002年頃",
+    "startYear": 1939,
+    "endYear": 2002,
+    "name": "東京石川島造船所（のちの石川島播磨重工業）の工場",
+    "usage": "造船所",
+    "description": "東京石川島造船所が豊洲に新工場を構えた。のちに東京第一工場と呼ばれた。",
+    "background": "会社は1945年に石川島重工業、1960年に石川島播磨重工業、2007年にIHIと名を変える。戦後の空中写真には、ドックに入る船が写っている。",
+    "turningPoint": "工場が閉鎖され、豊洲での操業を終えた。終了の時期は資料により2001年と2002年に分かれる。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["smtrc-toyosu", "shashi-ihi", "gsi-tiles"]
+  },
+  {
+    "id": "lalaport-toyosu-h3",
+    "spotId": "lalaport-toyosu",
+    "period": "2006年〜現在",
+    "startYear": 2006,
+    "endYear": null,
+    "name": "アーバンドック ららぽーと豊洲",
+    "usage": "商業施設",
+    "description": "2006年10月5日に開業。造船ドックの跡を海辺の広場として生かした。",
+    "background": "同じ年に「まちびらき」が行われ、ゆりかもめの豊洲駅も開業した。工場の街は、住宅とオフィスの街になった。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": ["lalaport-interior"],
+    "sourceIds": ["lalaport-official", "smtrc-toyosu"]
+  }
+]

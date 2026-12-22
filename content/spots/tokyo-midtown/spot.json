@@ -1,0 +1,64 @@
+{
+  "id": "tokyo-midtown",
+  "slug": "tokyo-midtown",
+  "name": "旧防衛庁本庁檜町庁舎跡地",
+  "currentName": "東京ミッドタウン",
+  "formerName": "防衛庁の本庁舎",
+  "address": "東京都港区赤坂9-7-1",
+  "latitude": 35.6658,
+  "longitude": 139.7313,
+  "description": "美術館、ホテル、広い芝生をもつ六本木の複合施設。江戸時代の毛利家の屋敷から、陸軍、米軍、防衛庁へと、400年近く一般には閉ざされていた土地だった。",
+  "hook": "だれもが芝生に寝ころべるこの場所は、400年近く、関係者しか入れない土地だった。",
+  "extentNote": "旧防衛庁本庁檜町庁舎の跡地に建つ。隣の区立檜町公園と合わせて再開発された。江戸時代の毛利家屋敷は、公園を含む一帯に広がっていた。",
+  "access": [
+    "都営大江戸線・東京メトロ日比谷線六本木駅から直結",
+    "東京メトロ千代田線乃木坂駅から徒歩3〜4分"
+  ],
+  "currentUsage": "複合施設",
+  "formerUsages": ["官公庁", "軍事施設", "大名屋敷"],
+  "turnedYear": 2000,
+  "regionId": "toshin",
+  "categoryIds": ["military", "government", "daimyo", "redevelopment"],
+  "mainImage": "midtown-tower",
+  "comparison": {
+    "layerIds": ["1936", "1945", "1961", "1974", "1987"],
+    "zoom": 16,
+    "note": "1936〜42年頃は練兵場を囲む兵舎、1961〜69年以降は規則正しく並ぶ庁舎が見えます。敷地の輪郭は、どの時代もほとんど同じです。"
+  },
+  "historyIds": [
+    "tokyo-midtown-h1",
+    "tokyo-midtown-h2",
+    "tokyo-midtown-h3",
+    "tokyo-midtown-h4",
+    "tokyo-midtown-h5",
+    "tokyo-midtown-h6"
+  ],
+  "fieldPointIds": [
+    "tokyo-midtown-p1",
+    "tokyo-midtown-p2",
+    "tokyo-midtown-p3",
+    "tokyo-midtown-p4"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "daiba-park",
+      "reason": "どちらも国の守りを担った土地が、市民に開かれた公園や街になった。"
+    },
+    {
+      "spotId": "shiodome",
+      "reason": "大名屋敷が国の施設となり、2000年代に再開発された。"
+    },
+    {
+      "spotId": "nishi-shinjuku",
+      "reason": "都心に残った広い公共用地が、超高層の街になった例。"
+    }
+  ],
+  "questions": [
+    "400年間、敷地がほとんど分割されなかったのはなぜだろう。",
+    "「閉ざされた土地」の気配は、道路や塀、地形のどこかに残っていないだろうか。"
+  ],
+  "article": "spots/tokyo-midtown",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

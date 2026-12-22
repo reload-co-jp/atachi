@@ -1,0 +1,62 @@
+[
+  {
+    "id": "olinas-kinshicho-h1",
+    "spotId": "olinas-kinshicho",
+    "period": "1893年以前",
+    "startYear": null,
+    "endYear": 1893,
+    "name": "本所柳島町",
+    "usage": "市街地の外縁",
+    "description": "江戸の東の外縁にあたり、縦横に走る運河で日本橋や浅草とつながっていた。",
+    "background": "運河沿いは材木などの物流で栄えた。工場になる前のこの区画が何だったかは、確かな資料を確認できていない。",
+    "turningPoint": "服部時計店の工場、精工舎が石原町の仮工場から移ってきた。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["hilife-kinshicho", "smtrc-honjo"]
+  },
+  {
+    "id": "olinas-kinshicho-h2",
+    "spotId": "olinas-kinshicho",
+    "period": "1893年〜1923年",
+    "startYear": 1893,
+    "endYear": 1923,
+    "name": "精工舎 柳島工場",
+    "usage": "時計工場",
+    "description": "1892年に石原町で始まった精工舎が、翌年に柳島町へ移転。掛時計から始め、懐中時計や腕時計へと製品を広げた。",
+    "background": "部品から完成品までを一貫してつくり、欧米を視察して新しい機械を取り入れた。",
+    "turningPoint": "1923年の関東大震災で工場が全焼した。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["smtrc-honjo", "seiko-museum"]
+  },
+  {
+    "id": "olinas-kinshicho-h3",
+    "spotId": "olinas-kinshicho",
+    "period": "1920年代〜1997年",
+    "startYear": 1924,
+    "endYear": 1997,
+    "name": "復興した精工舎の工場",
+    "usage": "時計工場",
+    "description": "震災後、隣の土地も得て工場を広げた。1930年に時計塔をもつ事務所棟ができ、地域の目印になった。",
+    "background": "戦時中は兵器の生産も担わされた。1996年に事業が分割された。",
+    "turningPoint": "1997年に工場が閉鎖され、2002年に建物が解体された。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["smtrc-honjo", "seiko-museum"]
+  },
+  {
+    "id": "olinas-kinshicho-h4",
+    "spotId": "olinas-kinshicho",
+    "period": "2006年〜現在",
+    "startYear": 2006,
+    "endYear": null,
+    "name": "オリナス錦糸町",
+    "usage": "複合施設",
+    "description": "2006年に開業。商業施設、オフィス棟、高層住宅からなる。",
+    "background": "錦糸公園に隣り合う工場の跡地に、高層住宅を含む街区がつくられた。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": ["olinas-front"],
+    "sourceIds": ["smtrc-honjo", "olinas-wikipedia"]
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "id": "lalaport-toyosu",
+  "slug": "lalaport-toyosu",
+  "name": "東京石川島造船所 豊洲工場跡地",
+  "currentName": "アーバンドック ららぽーと豊洲",
+  "formerName": "石川島播磨重工業の造船所",
+  "address": "東京都江東区豊洲2-4-9",
+  "latitude": 35.6563,
+  "longitude": 139.7925,
+  "description": "海に面した大型商業施設。戦前から60年あまり、ここでは船がつくられていた。海へ開いた入り江は、船を出し入れしたドックの跡。",
+  "hook": "買い物帰りに眺める入り江は、船が生まれた場所。",
+  "extentNote": "造船所は、現在の商業施設より広い一帯を占めていた。跡地は「豊洲二丁目」の再開発地区として、住宅、オフィス、公園などにもなっている。",
+  "access": ["東京メトロ有楽町線・ゆりかもめ豊洲駅から徒歩約5分"],
+  "currentUsage": "商業施設",
+  "formerUsages": ["造船所", "工場"],
+  "turnedYear": 2002,
+  "regionId": "wangan",
+  "categoryIds": ["factory", "waterfront", "redevelopment"],
+  "mainImage": "lalaport-exterior",
+  "comparison": {
+    "layerIds": ["1936", "1945", "1961", "1974", "1987"],
+    "zoom": 16,
+    "note": "1936〜42年頃はまだ建物の少ない埋立地。1945〜50年に切り替えると、二本のドックと船が現れます。ドックの切れ込みは、現在の写真にも残っています。"
+  },
+  "historyIds": [
+    "lalaport-toyosu-h1",
+    "lalaport-toyosu-h2",
+    "lalaport-toyosu-h3"
+  ],
+  "fieldPointIds": [
+    "lalaport-toyosu-p1",
+    "lalaport-toyosu-p2",
+    "lalaport-toyosu-p3"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "daiba-park",
+      "reason": "同じ東京湾の、人がつくった土地。陸の広がり方を見比べられる。"
+    },
+    {
+      "spotId": "lazona-kawasaki",
+      "reason": "同じ2006年に、大工場の跡地から商業施設になった。"
+    },
+    {
+      "spotId": "olinas-kinshicho",
+      "reason": "東京の東側で、工場の街が暮らしの街へ変わった。"
+    }
+  ],
+  "questions": [
+    "海だった場所は、いま立っている地面のどこから始まるのだろう。",
+    "船をつくるために必要だった「水際」は、いまの街にとってどんな価値があるだろう。"
+  ],
+  "article": "spots/lalaport-toyosu",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

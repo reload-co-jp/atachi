@@ -1,0 +1,58 @@
+[
+  {
+    "id": "yebisu-garden-place-p1",
+    "spotId": "yebisu-garden-place",
+    "name": "恵比寿神社（サッポロビール本社脇）",
+    "description": "1893年に、日本麦酒醸造が兵庫の西宮神社から勧請して建てた社。",
+    "latitude": 35.6427,
+    "longitude": 139.7147,
+    "approximate": true,
+    "observationGuide": "駅の西側にも恵比寿神社がある。名の由来が違う二つの社を、歩いて比べてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["nippon-ebisu"]
+  },
+  {
+    "id": "yebisu-garden-place-p2",
+    "spotId": "yebisu-garden-place",
+    "name": "YEBISU BREWERY TOKYO",
+    "description": "2024年4月に開業した醸造施設。36年ぶりに、この地で醸造が再開された。",
+    "latitude": 35.64308,
+    "longitude": 139.71454,
+    "approximate": false,
+    "observationGuide": "展示コーナーで、かつての恵比寿の風景写真を見てから外へ出ると、広場の見え方が変わる。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["nippon-ebisu"]
+  },
+  {
+    "id": "yebisu-garden-place-p3",
+    "spotId": "yebisu-garden-place",
+    "name": "恵比寿駅",
+    "description": "ビールを出荷する貨物専用駅として、1901年に始まった駅。",
+    "latitude": 35.6467,
+    "longitude": 139.7101,
+    "approximate": true,
+    "observationGuide": "駅から施設まで続く通路は、工場と駅の近さそのもの。線路との位置関係を見ながら歩こう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["nippon-ebisu"]
+  },
+  {
+    "id": "yebisu-garden-place-p4",
+    "spotId": "yebisu-garden-place",
+    "name": "三田用水の流れ",
+    "description": "工場の立地を支えた用水。1975年に流れが完全に止まり、暗渠化も進んだため、遺構は少ない。",
+    "latitude": 35.6405,
+    "longitude": 139.7125,
+    "approximate": true,
+    "observationGuide": "水は高いところを選んで引かれた。目黒区三田1丁目には「三田用水跡」の記念碑がある。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["nippon-ebisu"]
+  }
+]

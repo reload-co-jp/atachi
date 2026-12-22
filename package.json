@@ -1,10 +1,11 @@
 {
-  "name": "page",
+  "name": "atachi",
   "version": "1.0.0",
-  "description": "",
+  "description": "あった地を、歩こう。跡地の歴史を読み、現地を歩くためのメディア",
   "main": "index.js",
   "type": "module",
   "scripts": {
+    "prepare": "panda codegen --silent",
     "dev": "next dev",
     "lint": "eslint",
     "build": "next build",
@@ -19,16 +20,22 @@
   "license": "ISC",
   "packageManager": "pnpm@12.30.1",
   "dependencies": {
+    "leaflet": "^1.9.4",
     "next": "^16.5.3",
+    "next-mdx-remote": "^6.0.0",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/compat": "^2.1.1",
     "@eslint/js": "^10.0.1",
+    "@pandacss/dev": "^2.8.0",
+    "@pandacss/preset-base": "^2.8.0",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
+    "@types/leaflet": "^1.9.23",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@vitejs/plugin-react": "^6.3.1",
@@ -41,5 +48,6 @@
     "prettier": "^3.10.3",
     "typescript-eslint": "^8.77.0",
     "vitest": "^5.1.2"
-  }
+  },
+  "private": true
 }

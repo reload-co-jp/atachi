@@ -1,0 +1,59 @@
+{
+  "id": "nishi-shinjuku",
+  "slug": "nishi-shinjuku",
+  "name": "淀橋浄水場跡地",
+  "currentName": "西新宿の超高層ビル街",
+  "formerName": "淀橋浄水場",
+  "address": "東京都新宿区西新宿2丁目ほか",
+  "latitude": 35.6912,
+  "longitude": 139.6935,
+  "description": "都庁をはじめ超高層ビルが集まる新宿副都心。1898年から1965年まで、ここには東京に水を送る巨大な浄水場があった。",
+  "hook": "ビルの足元で道が上下に重なるのは、そこが水をためる池の底だったから。",
+  "extentNote": "浄水場は約34万平方メートル。現在の西新宿2丁目を中心とする超高層ビル街と、新宿中央公園の一部にあたる。正確な境界は確認できていない。",
+  "access": ["都営大江戸線都庁前駅からすぐ", "JR新宿駅西口から徒歩約10分"],
+  "currentUsage": "超高層ビル街",
+  "formerUsages": ["浄水場"],
+  "turnedYear": 1965,
+  "regionId": "shinjuku-shibuya",
+  "categoryIds": ["waterworks", "redevelopment"],
+  "mainImage": null,
+  "comparison": {
+    "layerIds": ["1945", "1936", "1961", "1974"],
+    "zoom": 16,
+    "note": "四角い沈殿池とろ過池が、格子状に並んでいます。現在の写真と重ねると、道路の碁盤の目が池の区画とよく似た並びをしていることがわかります。"
+  },
+  "historyIds": [
+    "nishi-shinjuku-h1",
+    "nishi-shinjuku-h2",
+    "nishi-shinjuku-h3",
+    "nishi-shinjuku-h4"
+  ],
+  "fieldPointIds": [
+    "nishi-shinjuku-p1",
+    "nishi-shinjuku-p2",
+    "nishi-shinjuku-p3",
+    "nishi-shinjuku-p4"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "yebisu-garden-place",
+      "reason": "玉川上水から分かれた水が、街の産業を支えた。"
+    },
+    {
+      "spotId": "tokyo-midtown",
+      "reason": "広い公共用地が、超高層の街に変わった。"
+    },
+    {
+      "spotId": "shiodome",
+      "reason": "国や都の大きな施設が移転し、オフィス街が生まれた。"
+    }
+  ],
+  "questions": [
+    "ビルの1階だと思って入った階は、本当に1階だろうか。",
+    "水をきれいにする施設が、街の真ん中から郊外へ移っていったのはなぜだろう。"
+  ],
+  "article": "spots/nishi-shinjuku",
+  "featured": true,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

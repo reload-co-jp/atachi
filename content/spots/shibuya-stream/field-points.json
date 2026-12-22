@@ -1,0 +1,58 @@
+[
+  {
+    "id": "shibuya-stream-p1",
+    "spotId": "shibuya-stream",
+    "name": "国道246号をまたぐ通路",
+    "description": "かつての高架橋の一部を再利用した通路。かまぼこ形の屋根と壁の意匠が再現されている。",
+    "latitude": 35.6581,
+    "longitude": 139.7024,
+    "approximate": true,
+    "observationGuide": "再利用された構造物と、新しくつくった屋根を見分けてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["santatsu-stream", "trafficnews-stream"]
+  },
+  {
+    "id": "shibuya-stream-p2",
+    "spotId": "shibuya-stream",
+    "name": "床のレール",
+    "description": "2階の通路の床に、線路の位置を示すレールが埋め込まれている。一部は実際に使われたもの。",
+    "latitude": 35.6576,
+    "longitude": 139.7029,
+    "approximate": true,
+    "observationGuide": "どの方向へ延びているか、立ち止まって線の先を見よう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": ["stream-line"],
+    "sourceIds": ["santatsu-stream"]
+  },
+  {
+    "id": "shibuya-stream-p3",
+    "spotId": "shibuya-stream",
+    "name": "渋谷川と壁泉",
+    "description": "再生水を流し、水辺の景色をよみがえらせた区間。",
+    "latitude": 35.6569,
+    "longitude": 139.7033,
+    "approximate": true,
+    "observationGuide": "川の曲がり方と、遊歩道の曲がり方を比べよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["santatsu-stream"]
+  },
+  {
+    "id": "shibuya-stream-p4",
+    "spotId": "shibuya-stream",
+    "name": "渋谷リバーストリートの柱番号",
+    "description": "川沿いの約600mの遊歩道に、高架橋の柱の番号などが残されている。",
+    "latitude": 35.6552,
+    "longitude": 139.7049,
+    "approximate": true,
+    "observationGuide": "番号を順にたどると、電車の進んだ方向がわかる。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["santatsu-stream", "trafficnews-stream"]
+  }
+]
