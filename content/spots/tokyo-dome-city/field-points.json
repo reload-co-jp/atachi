@@ -1,0 +1,58 @@
+[
+  {
+    "id": "tokyo-dome-city-p1",
+    "spotId": "tokyo-dome-city",
+    "name": "小石川後楽園",
+    "description": "水戸徳川家の庭園。工廠の時代を越えて残り、1938年に公園として公開された。",
+    "latitude": 35.70536,
+    "longitude": 139.74915,
+    "approximate": false,
+    "observationGuide": "園内から見えるドームの屋根を探してみよう。屋敷、工廠、球場の時代が一つの視界に重なる。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["korakuen-plan", "smtrc-korakuen"]
+  },
+  {
+    "id": "tokyo-dome-city-p2",
+    "spotId": "tokyo-dome-city",
+    "name": "神田上水跡",
+    "description": "庭園の池を満たした上水の跡。園内に残る。",
+    "latitude": 35.706,
+    "longitude": 139.7485,
+    "approximate": true,
+    "observationGuide": "この水が、屋敷の庭と兵器工場の両方を支えた。流れの向きをたどってみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["smtrc-korakuen"]
+  },
+  {
+    "id": "tokyo-dome-city-p3",
+    "spotId": "tokyo-dome-city",
+    "name": "東京ドーム",
+    "description": "1988年に開場。かつて競輪場があった場所にあたる。",
+    "latitude": 35.70557,
+    "longitude": 139.75197,
+    "approximate": false,
+    "observationGuide": "旧後楽園球場はドームの南東側にあった。空中写真で二つの楕円の位置を確かめよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["smtrc-korakuen-leisure", "gsi-tiles"]
+  },
+  {
+    "id": "tokyo-dome-city-p4",
+    "spotId": "tokyo-dome-city",
+    "name": "東京砲兵工廠の正門",
+    "description": "水道橋の駅に近い側にあった正門。いまは東京ドームシティの一部になっている。",
+    "latitude": 35.7035,
+    "longitude": 139.753,
+    "approximate": true,
+    "observationGuide": "線路の向こうの駿河台の高さを確かめよう。明治の写真には、高台から工廠を見下ろしたものがある。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["smtrc-korakuen"]
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "id": "tokyo-dome-city",
+  "slug": "tokyo-dome-city",
+  "name": "東京砲兵工廠跡地",
+  "currentName": "東京ドームシティ",
+  "formerName": "東京砲兵工廠（陸軍の兵器工場）",
+  "address": "東京都文京区後楽1丁目",
+  "latitude": 35.7056,
+  "longitude": 139.7519,
+  "description": "野球場や遊園地、ホテルが集まる街。水戸徳川家の屋敷だった土地に、明治から昭和の初めまで陸軍の兵器工場があった。",
+  "hook": "歓声の響くドームの場所で、かつては陸軍の兵器がつくられていた。",
+  "extentNote": "砲兵工廠は水戸徳川家の上屋敷跡に置かれ、いまの東京ドームシティと小石川後楽園を含む一帯に広がっていた。庭園だけは工場にされずに残された。",
+  "access": [
+    "JR・都営三田線水道橋駅から徒歩",
+    "東京メトロ丸ノ内線・南北線後楽園駅から徒歩"
+  ],
+  "currentUsage": "スポーツ・娯楽施設",
+  "formerUsages": ["大名屋敷", "兵器工場", "野球場・競輪場"],
+  "turnedYear": 1935,
+  "regionId": "bunkyo",
+  "categoryIds": ["military", "factory", "daimyo"],
+  "comparison": {
+    "layerIds": ["1936", "1945", "1961", "1974", "1987"],
+    "zoom": 16,
+    "note": "1936〜42年頃は、工場がなくなった空き地が庭園の森を囲んでいます。1961〜69年には球場と競輪場が並び、1987〜90年には競輪場のあった場所に白い屋根のドームが現れます。"
+  },
+  "mainImage": null,
+  "historyIds": [
+    "tokyo-dome-city-h1",
+    "tokyo-dome-city-h2",
+    "tokyo-dome-city-h3",
+    "tokyo-dome-city-h4"
+  ],
+  "fieldPointIds": [
+    "tokyo-dome-city-p1",
+    "tokyo-dome-city-p2",
+    "tokyo-dome-city-p3",
+    "tokyo-dome-city-p4"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "tokyo-midtown",
+      "reason": "大名屋敷が陸軍の用地になり、のちに人の集まる街になった例。"
+    },
+    {
+      "spotId": "yebisu-garden-place",
+      "reason": "用水の得られる場所に工場が置かれ、跡地が街の名所になった。"
+    },
+    {
+      "spotId": "shiodome",
+      "reason": "大名屋敷の広い敷地が、明治の国の施設に引き継がれた例。"
+    }
+  ],
+  "questions": [
+    "工場は消え、庭園は残った。何を残すかは、だれがどのように決めたのだろう。",
+    "ドームと庭園のあいだを歩くと、音や気温、地面の高さはどう変わるだろう。"
+  ],
+  "article": "spots/tokyo-dome-city",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

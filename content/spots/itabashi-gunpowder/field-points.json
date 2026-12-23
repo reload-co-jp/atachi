@@ -1,0 +1,44 @@
+[
+  {
+    "id": "itabashi-gunpowder-p1",
+    "spotId": "itabashi-gunpowder",
+    "name": "加賀公園の築山",
+    "description": "下屋敷の庭園にあった築山。火薬の発射試験の的としても使われた。",
+    "latitude": 35.752884,
+    "longitude": 139.719839,
+    "approximate": false,
+    "observationGuide": "山の斜面と、弾が飛んできた側の土地を見比べよう。庭と試験場が同じ場所に重なっている。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["itabashi-pamphlet", "itabashi-timeline"]
+  },
+  {
+    "id": "itabashi-gunpowder-p2",
+    "spotId": "itabashi-gunpowder",
+    "name": "圧磨機圧輪記念碑",
+    "description": "黒色火薬をつくる機械の、実物の石の輪を使った記念碑。加賀西公園にある。",
+    "latitude": 35.753555,
+    "longitude": 139.716333,
+    "approximate": false,
+    "observationGuide": "幕末にベルギーから買い入れた機械で、1906年まで使われた。輪の大きさを自分の体と比べてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["itabashi-pamphlet"]
+  },
+  {
+    "id": "itabashi-gunpowder-p3",
+    "spotId": "itabashi-gunpowder",
+    "name": "史跡公園の予定地",
+    "description": "火薬研究所の試験室や、発射場の基礎が残る区域。",
+    "latitude": 35.7535,
+    "longitude": 139.7193,
+    "approximate": true,
+    "observationGuide": "公開の範囲は工事や時期によって変わる。外から見えるれんがの建物を探し、区の案内を確認しよう。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["itabashi-historic-park", "itabashi-pamphlet"]
+  }
+]

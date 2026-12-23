@@ -14,6 +14,20 @@
     "parentRegionId": null
   },
   {
+    "id": "saitama",
+    "slug": "saitama",
+    "name": "埼玉県",
+    "description": "東京から北へ向かう街道と鉄道が通る県。線路の分かれ目に、鉄道の大きな施設が置かれた。",
+    "parentRegionId": null
+  },
+  {
+    "id": "chiba",
+    "slug": "chiba",
+    "name": "千葉県",
+    "description": "東京の東に広がる台地と海辺の県。江戸時代の牧場や農地が、軍の施設や新しい街に変わった。",
+    "parentRegionId": null
+  },
+  {
     "id": "toshin",
     "slug": "toshin",
     "name": "都心（千代田・港）",
@@ -21,10 +35,38 @@
     "parentRegionId": "tokyo"
   },
   {
+    "id": "bunkyo",
+    "slug": "bunkyo",
+    "name": "文京",
+    "description": "台地と谷が入り組む、江戸の武家地。大名屋敷の庭園と広い敷地が、公園や工場、学校に引き継がれた。",
+    "parentRegionId": "tokyo"
+  },
+  {
     "id": "shinjuku-shibuya",
     "slug": "shinjuku-shibuya",
     "name": "新宿・渋谷・恵比寿",
     "description": "かつては市街地の西の外れ。玉川上水の水と台地の広さが、浄水場や工場を呼び寄せた。",
+    "parentRegionId": "tokyo"
+  },
+  {
+    "id": "ikebukuro",
+    "slug": "ikebukuro",
+    "name": "池袋",
+    "description": "明治の農村に監獄や学校が置かれ、鉄道が集まって副都心に育った地域。郊外だったころの広い敷地が、街の核に変わった。",
+    "parentRegionId": "tokyo"
+  },
+  {
+    "id": "nakano",
+    "slug": "nakano",
+    "name": "中野",
+    "description": "江戸時代は将軍家の鷹場。鉄道の駅が開くと、広い土地に陸軍の施設が集まった。",
+    "parentRegionId": "tokyo"
+  },
+  {
+    "id": "nerima-itabashi",
+    "slug": "nerima-itabashi",
+    "name": "練馬・板橋",
+    "description": "川沿いの大名屋敷と、台地の上の農村だった地域。広い土地が、軍の工場や飛行場に使われた。",
     "parentRegionId": "tokyo"
   },
   {
@@ -42,10 +84,38 @@
     "parentRegionId": "tokyo"
   },
   {
+    "id": "tama",
+    "slug": "tama",
+    "name": "多摩",
+    "description": "武蔵野台地の平らな土地が続く、東京の西部。飛行場と、飛行機をつくる工場が集まった。",
+    "parentRegionId": "tokyo"
+  },
+  {
     "id": "kawasaki",
     "slug": "kawasaki",
     "name": "川崎",
     "description": "多摩川と鉄道に恵まれ、明治の末から工場を迎え入れた街。駅前の大工場が、街の新しい中心に変わった。",
     "parentRegionId": "kanagawa"
+  },
+  {
+    "id": "yokohama",
+    "slug": "yokohama",
+    "name": "横浜",
+    "description": "開港をきっかけに、桟橋やドック、貨物線が海辺に集まった街。港の働きが沖へ移ったあとの土地が、新しい都心になった。",
+    "parentRegionId": "kanagawa"
+  },
+  {
+    "id": "omiya",
+    "slug": "omiya",
+    "name": "大宮・さいたま新都心",
+    "description": "鉄道の分岐点として育った街。貨車を組み替えた広い線路の跡が、新しい都心に変わった。",
+    "parentRegionId": "saitama"
+  },
+  {
+    "id": "kashiwa",
+    "slug": "kashiwa",
+    "name": "柏",
+    "description": "江戸時代の牧場が、明治に開墾された土地。飛行場と通信基地の跡に、大学と研究所の街が育った。",
+    "parentRegionId": "chiba"
   }
 ]

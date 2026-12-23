@@ -1,0 +1,62 @@
+{
+  "id": "tokyo-skytree-town",
+  "slug": "tokyo-skytree-town",
+  "name": "業平橋駅貨物ヤード跡地",
+  "currentName": "東京スカイツリータウン",
+  "formerName": "業平橋駅の貨物ヤード",
+  "address": "東京都墨田区押上1-1-2",
+  "latitude": 35.7101,
+  "longitude": 139.8107,
+  "description": "高さ634mの電波塔と商業施設の街。ここは、列車と船が荷を受け渡した東武鉄道の貨物ヤードだった。",
+  "hook": "世界一高い電波塔の足元には、かつて船が入る「港」をもった貨物駅があった。",
+  "extentNote": "東武鉄道の用地を中心とする約3.69haが、東京スカイツリータウンになった。貨物ヤードの線路は東の押上側へも広がっていた。周辺を含む土地区画整理事業の範囲は約6.4haに及ぶ。",
+  "access": [
+    "東武スカイツリーラインとうきょうスカイツリー駅からすぐ",
+    "東京メトロ半蔵門線・都営浅草線・京成線押上駅からすぐ"
+  ],
+  "currentUsage": "電波塔・複合施設",
+  "formerUsages": ["貨物駅", "船溜まり"],
+  "turnedYear": 1995,
+  "regionId": "joto",
+  "categoryIds": ["railway", "redevelopment"],
+  "comparison": {
+    "layerIds": ["1945", "1961", "1974", "1987"],
+    "zoom": 16,
+    "note": "1945〜50年の写真では、線路のあいだに細長い水面が見えます。1961〜69年には埋め立てられて建物が並び、線路の広がりだけが1987〜90年まで続きます。"
+  },
+  "mainImage": null,
+  "historyIds": [
+    "tokyo-skytree-town-h1",
+    "tokyo-skytree-town-h2",
+    "tokyo-skytree-town-h3",
+    "tokyo-skytree-town-h4"
+  ],
+  "fieldPointIds": [
+    "tokyo-skytree-town-p1",
+    "tokyo-skytree-town-p2",
+    "tokyo-skytree-town-p3",
+    "tokyo-skytree-town-p4"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "shiodome",
+      "reason": "鉄道の貨物施設の跡地が、高層の街になった例。"
+    },
+    {
+      "spotId": "akihabara-udx",
+      "reason": "鉄道と水運が結びついた物流の土地が、再開発で姿を変えた。"
+    },
+    {
+      "spotId": "olinas-kinshicho",
+      "reason": "同じ墨田区で、産業の土地が街の新しい核になった。"
+    }
+  ],
+  "questions": [
+    "川のすぐ脇に貨物駅が置かれたのは、なぜだろう。",
+    "駅の名前が3回変わったことから、街のどんな変化が読み取れるだろう。"
+  ],
+  "article": "spots/tokyo-skytree-town",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

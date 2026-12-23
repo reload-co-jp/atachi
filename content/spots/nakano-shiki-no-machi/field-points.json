@@ -1,0 +1,44 @@
+[
+  {
+    "id": "nakano-shiki-no-machi-p1",
+    "spotId": "nakano-shiki-no-machi",
+    "name": "中野四季の森公園",
+    "description": "警察大学校の跡地につくられた、街の中心の公園。",
+    "latitude": 35.707801,
+    "longitude": 139.661369,
+    "approximate": false,
+    "observationGuide": "芝生の広さと、駅前の路地の細かさを比べてみよう。敷地がまとまっていたことがわかる。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["smtrc-nakano", "nakano-column"]
+  },
+  {
+    "id": "nakano-shiki-no-machi-p2",
+    "spotId": "nakano-shiki-no-machi",
+    "name": "鉄道大隊の引き込み線",
+    "description": "中野駅から、いまの大学のキャンパスのあたりまで敷かれていた線路。残っていない。",
+    "latitude": 35.7071,
+    "longitude": 139.6605,
+    "approximate": true,
+    "observationGuide": "駅の線路から北西へ、線路がどう曲がっていたかを、古い空中写真と見比べよう。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["nakano-column", "gsi-tiles"]
+  },
+  {
+    "id": "nakano-shiki-no-machi-p3",
+    "spotId": "nakano-shiki-no-machi",
+    "name": "犬の像",
+    "description": "犬小屋があったことを示す像と説明板。中野区役所の前に置かれたと紹介されている。",
+    "latitude": 35.7075,
+    "longitude": 139.6637,
+    "approximate": true,
+    "observationGuide": "像がいまどこにあるかは、編集部では確認できていない。近くの旧町名「囲町」の名も手がかりになる。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["smtrc-nakano"]
+  }
+]

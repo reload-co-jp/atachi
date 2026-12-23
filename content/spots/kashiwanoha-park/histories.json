@@ -1,0 +1,62 @@
+[
+  {
+    "id": "kashiwanoha-park-h1",
+    "spotId": "kashiwanoha-park",
+    "period": "1938年〜1945年",
+    "startYear": 1938,
+    "endYear": 1945,
+    "name": "柏飛行場",
+    "usage": "陸軍飛行場",
+    "description": "首都を守る航空部隊の基地。1938年11月に完成し、立川から飛行第五戦隊が移ってきた。",
+    "background": "末期には、ロケット戦闘機「秋水」の基地にも指定されたが、柏の空を飛ぶことはなかった。",
+    "turningPoint": "終戦とともに役割を終えた。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["kashiwa-airfield", "kashiwa-return"]
+  },
+  {
+    "id": "kashiwanoha-park-h2",
+    "spotId": "kashiwanoha-park",
+    "period": "1945年〜1955年",
+    "startYear": 1945,
+    "endYear": 1955,
+    "name": "十余二の開拓地",
+    "usage": "開拓農地",
+    "description": "食糧を増やすための緊急開拓地となり、引揚者や旧軍人ら約140人が入植した。",
+    "background": "水の便がよくない土地で、陸稲や小麦、サツマイモ、落花生などを育てた。",
+    "turningPoint": "朝鮮戦争が始まると、米軍の通信所の用地とされた。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["kashiwa-return"]
+  },
+  {
+    "id": "kashiwanoha-park-h3",
+    "spotId": "kashiwanoha-park",
+    "period": "1955年〜1979年",
+    "startYear": 1955,
+    "endYear": 1979,
+    "name": "米軍柏通信所",
+    "usage": "米軍通信施設",
+    "description": "「キャンプ・トムリンソン」とも呼ばれた通信基地。当初は基地の中での農耕と居住が認められていた。",
+    "background": "1963年に基地拡充のための買収問題が起こり、多くの農民が土地を手放した。",
+    "turningPoint": "地元の返還運動を経て、1979年8月14日に全面返還された。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["kashiwa-return", "kashiwa-airfield"]
+  },
+  {
+    "id": "kashiwanoha-park-h4",
+    "spotId": "kashiwanoha-park",
+    "period": "1979年〜現在",
+    "startYear": 1979,
+    "endYear": null,
+    "name": "柏の葉地区",
+    "usage": "公園・研究学園地区",
+    "description": "公園や学校、国の研究所などが置かれた。つくばエクスプレスの開通後、駅の周りの開発も進んだ。",
+    "background": "跡地は国の留保地、国の利用地、地元の利用地に三分割する方式がとられた。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["kashiwa-return", "kashiwa-airfield"]
+  }
+]

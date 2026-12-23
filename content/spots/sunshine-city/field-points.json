@@ -1,0 +1,58 @@
+[
+  {
+    "id": "sunshine-city-p1",
+    "spotId": "sunshine-city",
+    "name": "「永久平和を願って」の碑",
+    "description": "刑場の跡地に設けられた碑。1980年に公園とともに完成した。",
+    "latitude": 35.73,
+    "longitude": 139.7189,
+    "approximate": true,
+    "observationGuide": "公園の中央ではなく、隅に置かれている。裏面の文も読み、表の言葉と比べてみよう。献花に訪れる人の妨げにならないようにしたい。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["sociologos-sugamo"]
+  },
+  {
+    "id": "sunshine-city-p2",
+    "spotId": "sunshine-city",
+    "name": "東池袋中央公園",
+    "description": "木々に囲まれた約6,200平方メートルの公園。拘置所の跡地の一部にあたる。",
+    "latitude": 35.73012,
+    "longitude": 139.71871,
+    "approximate": false,
+    "observationGuide": "公園とサンシャインシティが、もとは一つの敷地だったことを思いながら、境目を歩いてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["sociologos-sugamo"]
+  },
+  {
+    "id": "sunshine-city-p3",
+    "spotId": "sunshine-city",
+    "name": "サンシャイン60",
+    "description": "1978年に完成した地上60階のビル。高さ239.7mは当時アジア一だった。",
+    "latitude": 35.7294,
+    "longitude": 139.7183,
+    "approximate": true,
+    "observationGuide": "足元から見上げ、同じ場所に低い棟が並んでいた空中写真と見比べてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["smtrc-ikebukuro", "gsi-tiles"]
+  },
+  {
+    "id": "sunshine-city-p4",
+    "spotId": "sunshine-city",
+    "name": "拘置所の棟が並んでいた場所",
+    "description": "細長い建物が平行に並んでいた一帯。建物は残っていない。",
+    "latitude": 35.729,
+    "longitude": 139.7187,
+    "approximate": true,
+    "observationGuide": "空中写真で棟の向きを確かめ、いまの建物や道路の向きと比べてみよう。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["gsi-tiles"]
+  }
+]

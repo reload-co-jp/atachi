@@ -1,0 +1,44 @@
+[
+  {
+    "id": "kashiwanoha-park-p1",
+    "spotId": "kashiwanoha-park",
+    "name": "県立柏の葉公園",
+    "description": "通信所の跡地につくられた、競技場や池のある公園。",
+    "latitude": 35.897,
+    "longitude": 139.93805,
+    "approximate": false,
+    "observationGuide": "周りの道の向きを地図で確かめよう。1960年代の畑の区切りと比べると、変化がわかる。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["kashiwa-return", "gsi-tiles"]
+  },
+  {
+    "id": "kashiwanoha-park-p2",
+    "spotId": "kashiwanoha-park",
+    "name": "柏の葉キャンパス駅",
+    "description": "つくばエクスプレスの駅。周辺で新しい街づくりが進む。",
+    "latitude": 35.893448,
+    "longitude": 139.952532,
+    "approximate": false,
+    "observationGuide": "駅から公園まで歩いて、街の建物の新しさがどう変わるかを見てみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["kashiwa-return"]
+  },
+  {
+    "id": "kashiwanoha-park-p3",
+    "spotId": "kashiwanoha-park",
+    "name": "柏飛行場の滑走路",
+    "description": "飛行場の北側にあった滑走路。南側には本部や兵舎が並んでいた。",
+    "latitude": 35.9,
+    "longitude": 139.936,
+    "approximate": true,
+    "observationGuide": "空中写真を手がかりに、飛行場の広がりを想像してみよう。位置はおおよそのもの。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["kashiwa-airfield"]
+  }
+]

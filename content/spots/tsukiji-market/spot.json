@@ -1,0 +1,62 @@
+{
+  "id": "tsukiji-market",
+  "slug": "tsukiji-market",
+  "name": "築地市場跡地",
+  "currentName": "築地地区まちづくり事業の区域",
+  "formerName": "築地市場",
+  "address": "東京都中央区築地5丁目",
+  "latitude": 35.6615,
+  "longitude": 139.7705,
+  "description": "隅田川に面した約23haの再開発予定地。2018年まで、東京の食を支える市場があった。その前は海軍の用地、さらに前は大名の庭園だった。",
+  "hook": "市場の建物が描いた大きな弧。その外側を、かつて貨物列車の線路が回っていた。",
+  "extentNote": "市場の敷地は約23ha。隣の築地場外の商店街は市場の敷地の外にあり、移転後も営業を続けている。浴恩園や海軍の施設は、市場の敷地とその周辺に広がっていた。",
+  "access": [
+    "都営大江戸線築地市場駅から徒歩",
+    "東京メトロ日比谷線築地駅から徒歩"
+  ],
+  "currentUsage": "再開発区域",
+  "formerUsages": ["大名屋敷", "海軍用地", "中央卸売市場"],
+  "turnedYear": 2018,
+  "regionId": "wangan",
+  "categoryIds": ["market", "daimyo", "military", "redevelopment"],
+  "comparison": {
+    "layerIds": ["1936", "1945", "1961", "1974", "1987"],
+    "zoom": 16,
+    "note": "川岸に沿って弧を描く建物が、どの年代にもはっきり見えます。現在の写真では建物が取り払われ、広い更地になっています。"
+  },
+  "mainImage": null,
+  "historyIds": [
+    "tsukiji-market-h1",
+    "tsukiji-market-h2",
+    "tsukiji-market-h3",
+    "tsukiji-market-h4"
+  ],
+  "fieldPointIds": [
+    "tsukiji-market-p1",
+    "tsukiji-market-p2",
+    "tsukiji-market-p3",
+    "tsukiji-market-p4"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "akihabara-udx",
+      "reason": "同じ中央卸売市場の跡地。青果を扱った神田市場があった。"
+    },
+    {
+      "spotId": "shiodome",
+      "reason": "市場へ向かう貨物線は、汐留駅から延びていた。"
+    },
+    {
+      "spotId": "daiba-park",
+      "reason": "江戸から東京へ、海辺の土地の役割が移り変わった例。"
+    }
+  ],
+  "questions": [
+    "荷を運ぶ手段が船、列車、トラックと変わるたび、市場の使い方はどう変わっただろう。",
+    "次にできる街に、市場の記憶をどう残せるだろう。"
+  ],
+  "article": "spots/tsukiji-market",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

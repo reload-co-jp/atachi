@@ -1,0 +1,58 @@
+[
+  {
+    "id": "tokyo-skytree-town-p1",
+    "spotId": "tokyo-skytree-town",
+    "name": "北十間川",
+    "description": "貨物駅の船渠とつながっていた川。いまは水辺の遊歩道が整えられている。",
+    "latitude": 35.7093,
+    "longitude": 139.8105,
+    "approximate": true,
+    "observationGuide": "川と塔の近さを確かめながら、艀が貨物駅へ入っていく様子を想像してみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["trafficnews-narihira", "ur-oshinari"]
+  },
+  {
+    "id": "tokyo-skytree-town-p2",
+    "spotId": "tokyo-skytree-town",
+    "name": "おしなり公園の石碑",
+    "description": "ここが浅草駅だった時代を伝える、数少ない手がかり。",
+    "latitude": 35.70969,
+    "longitude": 139.81201,
+    "approximate": false,
+    "observationGuide": "いまの浅草駅との距離を地図で確かめ、なぜ川の手前のここが「浅草」を名乗ったのか考えてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["santatsu-skytree"]
+  },
+  {
+    "id": "tokyo-skytree-town-p3",
+    "spotId": "tokyo-skytree-town",
+    "name": "とうきょうスカイツリー駅",
+    "description": "吾妻橋、浅草、業平橋と名を変えてきた駅。2012年に現在の名になった。",
+    "latitude": 35.71068,
+    "longitude": 139.811,
+    "approximate": false,
+    "observationGuide": "駅のまわりで「業平」の名を探してみよう。橋や町の名として残っている。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["santatsu-skytree"]
+  },
+  {
+    "id": "tokyo-skytree-town-p4",
+    "spotId": "tokyo-skytree-town",
+    "name": "埋め立てられた船渠",
+    "description": "線路のあいだに入り込んでいた細長い水面。1950年代後半に埋め立てられた。",
+    "latitude": 35.7099,
+    "longitude": 139.8101,
+    "approximate": true,
+    "observationGuide": "1945〜50年の空中写真で水面の位置を確かめてから、いまの足元を見てみよう。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["trafficnews-narihira", "gsi-tiles"]
+  }
+]

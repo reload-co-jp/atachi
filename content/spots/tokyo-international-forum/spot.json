@@ -1,0 +1,56 @@
+{
+  "id": "tokyo-international-forum",
+  "slug": "tokyo-international-forum",
+  "name": "東京都庁舎跡地",
+  "currentName": "東京国際フォーラム",
+  "formerName": "東京都庁舎（丸の内）",
+  "address": "東京都千代田区丸の内3丁目",
+  "latitude": 35.67679,
+  "longitude": 139.76354,
+  "description": "有楽町駅の隣にある、ガラスの大きな建物と広場。1991年まで約1世紀にわたり、東京府と東京都の庁舎があった。",
+  "hook": "新宿に移る前、都庁は有楽町の駅前にあった。",
+  "extentNote": "庁舎の敷地がいまの建物の敷地とどこまで一致するかは、確認できていない。",
+  "access": ["JR・東京メトロ有楽町線有楽町駅から徒歩", "JR東京駅から徒歩"],
+  "currentUsage": "文化・国際会議施設",
+  "formerUsages": ["府庁舎", "都庁舎"],
+  "turnedYear": 1991,
+  "regionId": "toshin",
+  "categoryIds": ["government"],
+  "comparison": {
+    "layerIds": ["1936", "1945", "1961", "1974", "1979", "1987"],
+    "zoom": 16,
+    "note": "線路の西側に注目してください。現在の写真では、線路のカーブに沿って先のとがったガラス棟と、並んだ四角いホールが見えます。"
+  },
+  "mainImage": null,
+  "historyIds": [
+    "tokyo-international-forum-h1",
+    "tokyo-international-forum-h2"
+  ],
+  "fieldPointIds": [
+    "tokyo-international-forum-p1",
+    "tokyo-international-forum-p2",
+    "tokyo-international-forum-p3"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "nishi-shinjuku",
+      "reason": "都庁が移った先。浄水場の跡地に生まれた街。"
+    },
+    {
+      "spotId": "hibiya-park",
+      "reason": "歩いて行ける距離にある、近代の公共空間の始まり。"
+    },
+    {
+      "spotId": "saitama-shintoshin",
+      "reason": "官庁の移転が街を変えた、もう一つの例。"
+    }
+  ],
+  "questions": [
+    "役所の建つ場所は、街の中心をどれほど動かすだろう。",
+    "庁舎の跡地に、だれでも通り抜けられる広場がある。そのことにどんな意味があるだろう。"
+  ],
+  "article": "spots/tokyo-international-forum",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

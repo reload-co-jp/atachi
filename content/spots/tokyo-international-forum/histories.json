@@ -1,0 +1,32 @@
+[
+  {
+    "id": "tokyo-international-forum-h1",
+    "spotId": "tokyo-international-forum",
+    "period": "1894年〜1991年",
+    "startYear": 1894,
+    "endYear": 1991,
+    "name": "東京府庁舎・東京都庁舎",
+    "usage": "行政庁舎",
+    "description": "1894年に東京府の2代目の庁舎が開庁し、以後およそ1世紀、東京の行政を担う庁舎が置かれた。",
+    "background": "初代の府庁舎は幸橋門内の大名屋敷を転用したもので、別の場所にあった。",
+    "turningPoint": "1991年に都庁が新宿へ移転した。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["forum-panel", "archives-fucho"]
+  },
+  {
+    "id": "tokyo-international-forum-h2",
+    "spotId": "tokyo-international-forum",
+    "period": "1997年〜現在",
+    "startYear": 1997,
+    "endYear": null,
+    "name": "東京国際フォーラム",
+    "usage": "文化・国際会議施設",
+    "description": "1997年1月、「コンベンション＆アートセンター」として旧都庁舎跡地に開館した。",
+    "background": "国際会議や展示会、コンサートなどに使われている。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["forum-20th"]
+  }
+]

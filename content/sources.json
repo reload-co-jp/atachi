@@ -448,5 +448,625 @@
     "accessedAt": "2026-12-22",
     "license": "CC BY-SA 4.0",
     "type": "other"
+  },
+  {
+    "id": "smtrc-ikebukuro",
+    "title": "このまちアーカイブス 池袋 「巣鴨プリズン」から「サンシャインシティ」へ",
+    "publisher": "三井住友トラスト不動産",
+    "url": "https://smtrc.jp/town-archives/city/ikebukuro/p09.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "sociologos-sugamo",
+    "title": "都市において「記憶の場」はいかにして存続するのか ——旧東京拘置所跡地開発を事例に——（PDF）",
+    "publisher": "荻堂志野（『ソシオロゴス』48号）",
+    "url": "https://www.l.u-tokyo.ac.jp/~slogos/archive/48/48_ogido.pdf",
+    "publishedAt": "2024",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "academic"
+  },
+  {
+    "id": "mof-ikebukuro",
+    "title": "路線価でひもとく街の歴史 第53回 東京都豊島区（巣鴨・大塚・池袋）",
+    "publisher": "財務省（広報誌「ファイナンス」）",
+    "url": "https://www.mof.go.jp/public_relations/finance/202407/202407m.html",
+    "publishedAt": "2024-07",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "trafficnews-narihira",
+    "title": "実はむかし駅でした「スカイツリー」「国技館」「ヨドバシAkiba」 もう一つの共通点とは？ 埋もれた「港」の痕跡",
+    "publisher": "乗りものニュース",
+    "url": "https://trafficnews.jp/post/519902/3",
+    "publishedAt": "2025-02-14",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "santatsu-skytree",
+    "title": "とうきょうスカイツリー駅、実は「浅草駅」だった時代も！ その歴史を歩いて探る",
+    "publisher": "さんたつ by 散歩の達人",
+    "url": "https://san-tatsu.jp/articles/124626/",
+    "publishedAt": "2021-09-13",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "tobu-skytree",
+    "title": "東京スカイツリータウン事業",
+    "publisher": "東武鉄道",
+    "url": "https://www.tobu.co.jp/corporation/dev/narihirabashi",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "ur-oshinari",
+    "title": "押上・業平橋駅周辺地区 東京スカイツリーのまちづくり（PDF）",
+    "publisher": "UR都市機構",
+    "url": "https://www.ur-net.go.jp/toshisaisei/comp/lrmhph000000c9d3-att/oshinari01.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "jsce-dock",
+    "title": "旧横浜船渠（株）第1号ドック・第2号ドック ─ドックからひもとく横浜港近代化の歴史に迫る─（PDF）",
+    "publisher": "土木学会（土木学会誌 Vol.104 No.9）",
+    "url": "https://jsce.or.jp/journal/student/fushigi/201909.pdf",
+    "publishedAt": "2019-09",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "academic"
+  },
+  {
+    "id": "bunka-dock1",
+    "title": "旧横浜船渠株式会社第一号船渠（ドック）",
+    "publisher": "文化庁 文化遺産オンライン",
+    "url": "https://online.bunka.go.jp/heritages/detail/196350",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "yokohama-sketch1",
+    "title": "温故知新！西区てくてくスケッチ 第一回 旧横浜船渠第1号ドック",
+    "publisher": "横浜市西区",
+    "url": "https://www.city.yokohama.lg.jp/nishi/shokai/kanko/spot/tekuteku/tekutekusketch1.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "yokohama-sketch23",
+    "title": "温故知新！西区てくてくスケッチ 第二十三回 ドックヤードガーデン",
+    "publisher": "横浜市西区",
+    "url": "https://www.city.yokohama.lg.jp/nishi/shokai/kanko/spot/tekuteku/tekutekusketch23.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "mm21-vision",
+    "title": "みなとみらい地区 将来ビジョン（PDF）",
+    "publisher": "横浜市",
+    "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/toshiseibi/mm21/mmvision.files/0017_20261126.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "mm21-chronology",
+    "title": "講演会資料：みなとみらい21の歩みと市の動向・首長の変遷年表（PDF）",
+    "publisher": "横浜市",
+    "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/toshiseibi/design/ud50th.files/0069_20220304.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "smtrc-korakuen",
+    "title": "このまちアーカイブス 文京 戦前期までの「後楽園」",
+    "publisher": "三井住友トラスト不動産",
+    "url": "https://smtrc.jp/town-archives/city/bunkyo/p08.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "smtrc-korakuen-leisure",
+    "title": "このまちアーカイブス 文京 レジャー・スポーツエリアとなった後楽園",
+    "publisher": "三井住友トラスト不動産",
+    "url": "https://smtrc.jp/town-archives/city/bunkyo/p09.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "korakuen-plan",
+    "title": "東京都における文化財庭園の保存活用計画（小石川後楽園）（PDF）",
+    "publisher": "東京都建設局",
+    "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000029842.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "tokyo-dome-history",
+    "title": "東京ドームの歴史",
+    "publisher": "東京ドーム",
+    "url": "https://www.tokyo-dome.co.jp/dome/baseball/fan_information/history/1/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "tsukiji-maizou",
+    "title": "築地市場跡地に係る埋蔵文化財試掘調査委託（5築-3）業務報告書（PDF）",
+    "publisher": "東京都第一市街地整備事務所",
+    "url": "https://www.toshiseibi.metro.tokyo.lg.jp/documents/d/toshiseibi/pdf_bosai_toshi_saisei_data_maizou_bunkazai_houkoku_r05",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "tsukiji-kentou",
+    "title": "築地再開発検討会議 資料2 補足説明（PDF）",
+    "publisher": "東京都都市整備局",
+    "url": "https://www.toshiseibi.metro.tokyo.lg.jp/bosai/toshi_saisei/data/saisei0801_31.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "tsukiji-chiku",
+    "title": "築地四・五・六丁目地区に係る都市計画案の説明会 資料1（PDF）",
+    "publisher": "東京都都市整備局",
+    "url": "https://www.toshiseibi.metro.tokyo.lg.jp/documents/d/toshiseibi/2026-11-24-141658-443",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "trafficnews-tsukiji",
+    "title": "「銀座唯一の踏切」が物語る築地の歴史 特急貨物列車が行き交った東京市場線（1ページ）",
+    "publisher": "乗りものニュース",
+    "url": "https://trafficnews.jp/post/80509",
+    "publishedAt": "2018-06-10",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "trafficnews-tsukiji-end",
+    "title": "「銀座唯一の踏切」が物語る築地の歴史 特急貨物列車が行き交った東京市場線（3ページ）",
+    "publisher": "乗りものニュース",
+    "url": "https://trafficnews.jp/post/80509/3",
+    "publishedAt": "2018-06-10",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "omiya-yard-wikipedia",
+    "title": "大宮操車場",
+    "publisher": "Wikipedia（日本語版）",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%AE%AE%E6%93%8D%E8%BB%8A%E5%A0%B4",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  },
+  {
+    "id": "gendai-shintoshin",
+    "title": "5月5日 さいたま新都心が街びらき（2000年）",
+    "publisher": "現代ビジネス（講談社ブルーバックス編集部）",
+    "url": "https://gendai.media/articles/-/72244",
+    "publishedAt": "2020-05-05",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "saitama-shintoshin-city",
+    "title": "さいたま新都心 まちづくりの軌跡（PDF）",
+    "publisher": "さいたま市",
+    "url": "https://www.city.saitama.lg.jp/001/010/011/002/002/p085755_d/fil/p1-2.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "smtrc-yoyogi",
+    "title": "このまちアーカイブス 渋谷 「明治神宮」の鎮座と周辺の発展",
+    "publisher": "三井住友トラスト不動産",
+    "url": "https://smtrc.jp/town-archives/city/shibuya/p05.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "smtrc-nakano",
+    "title": "このまちアーカイブス 高円寺・中野 徳川将軍家ゆかりの地と陸軍用地",
+    "publisher": "三井住友トラスト不動産",
+    "url": "https://smtrc.jp/town-archives/city/koenji/p02.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "smtrc-hikarigaoka",
+    "title": "このまちアーカイブス 石神井 陸軍の飛行場から、新しい街へ",
+    "publisher": "三井住友トラスト不動産",
+    "url": "https://smtrc.jp/town-archives/city/shakujii/p06.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "smtrc-tachikawa-airfield",
+    "title": "このまちアーカイブス 立川 「立川飛行場」と飛行機産業",
+    "publisher": "三井住友トラスト不動産",
+    "url": "https://smtrc.jp/town-archives/city/tachikawa/p04.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "smtrc-tachikawa-return",
+    "title": "このまちアーカイブス 立川 基地跡地の利用",
+    "publisher": "三井住友トラスト不動産",
+    "url": "https://smtrc.jp/town-archives/city/tachikawa/p07.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "smtrc-hibiya",
+    "title": "このまちアーカイブス 日比谷・有楽町 「日比谷公園」の歴史",
+    "publisher": "三井住友トラスト不動産",
+    "url": "https://smtrc.jp/town-archives/city/hibiya/p02.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "yoyogi-plan",
+    "title": "代々木公園マネジメントプラン（PDF）",
+    "publisher": "東京都建設局",
+    "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000059543.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "kiba-plan",
+    "title": "木場公園マネジメントプラン（PDF）",
+    "publisher": "東京都建設局",
+    "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000059538.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "kiba-plan-2025",
+    "title": "木場公園マネジメントプラン（案）（PDF）",
+    "publisher": "東京都建設局",
+    "url": "https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/070205kbetsumpankiba",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "koto-kiba",
+    "title": "木場公園",
+    "publisher": "江東区",
+    "url": "https://www.city.koto.lg.jp/promotion/spot/kiba.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "nakano-column",
+    "title": "中野の歴史 近代編4 四季の森公園にあった軍事施設（PDF）",
+    "publisher": "中野区",
+    "url": "https://www.city.tokyo-nakano.lg.jp/kanko/shiru/rekishicolumn.files/33.pdf",
+    "publishedAt": "2016-12-02",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "nakano-evaluation",
+    "title": "都市再生整備計画 事後評価シート 警察大学校等跡地周辺地区（PDF）",
+    "publisher": "中野区",
+    "url": "https://www.city.tokyo-nakano.lg.jp/kusei/kousou/bunyabetsu/machizukuri/nakanoeki/nakano4/shikinotoshi/toshikeikaku.files/036.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "bunkacho-takanawa",
+    "title": "高輪築堤跡の史跡指定について（ぶんかるNews 003）",
+    "publisher": "文化庁",
+    "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "minato-takanawa",
+    "title": "概説 高輪築堤（PDF）",
+    "publisher": "港区教育委員会",
+    "url": "https://www.city.minato.tokyo.jp/documents/112106/20220610gaisetsutakanawachikuteigenkou.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "goodluck-takanawa",
+    "title": "TAKANAWA GATEWAY CITY",
+    "publisher": "GOOD LUCK TRIP",
+    "url": "https://www.gltjp.com/ja/directory/item/16923/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "forum-panel",
+    "title": "「土地の記憶 パネル展」を開催します",
+    "publisher": "東京国際フォーラム（共同通信PRワイヤー）",
+    "url": "https://kyodonewsprwire.jp/release/201502247938",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "forum-20th",
+    "title": "2017年、東京国際フォーラムは開館20周年を迎えます",
+    "publisher": "東京国際フォーラム（共同通信PRワイヤー）",
+    "url": "https://kyodonewsprwire.jp/release/201607012136",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "archives-fucho",
+    "title": "『東京府行政文書』にみる初代東京府庁舎開庁と大名屋敷の転用過程（PDF）",
+    "publisher": "東京都公文書館",
+    "url": "https://www.soumu.metro.tokyo.lg.jp/01soumu/archives/0609r_report08_01.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "soumu-nerima",
+    "title": "練馬区における戦災の状況（東京都）",
+    "publisher": "総務省",
+    "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/situation/state/kanto_18.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "nerima-chomei",
+    "title": "練馬の今昔 は行（光が丘ほか）",
+    "publisher": "練馬区",
+    "url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/nerimanokonjaku/chomei/choummei-h.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "nerima-kuho",
+    "title": "ねりま区報 2023年9月11日号 グラントハイツ返還から50年（PDF）",
+    "publisher": "練馬区",
+    "url": "https://www.city.nerima.tokyo.jp/kusei/koho/kuho/backnumber/2023/20230911.files/page6.pdf",
+    "publishedAt": "2023-09-11",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "showa-park-history",
+    "title": "国営昭和記念公園 公園のあらまし・良好な立地条件・経緯",
+    "publisher": "国土交通省関東地方整備局",
+    "url": "https://www.ktr.mlit.go.jp/showa/showa_00012.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "yokohama-renga-history",
+    "title": "赤レンガ倉庫の歴史（年表）",
+    "publisher": "横浜市",
+    "url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/taikan/asobu/spot/red-renga/rekishi/history.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "yokohama-renga-overview",
+    "title": "赤レンガ倉庫 事業概要",
+    "publisher": "横浜市",
+    "url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/taikan/asobu/spot/red-renga/gaiyo/overview.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "yokohama-renga-preservation",
+    "title": "赤レンガ倉庫の保存",
+    "publisher": "横浜市",
+    "url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/taikan/asobu/spot/red-renga/hozon/preservation.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "kashiwa-return",
+    "title": "かしわ・その時 第二回 米軍通信所が返還された日",
+    "publisher": "柏市",
+    "url": "https://www.city.kashiwa.lg.jp/bunka/about_kashiwa/culture/rekishi/rekishihakken/dai2kai.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "kashiwa-airfield",
+    "title": "柏飛行場跡地",
+    "publisher": "柏市",
+    "url": "https://www.city.kashiwa.lg.jp/bunka/about_kashiwa/culture/senseki/hikojo.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "tokyo-park-hibiya",
+    "title": "日比谷公園",
+    "publisher": "東京都公園協会",
+    "url": "https://www.tokyo-park.or.jp/park/hibiya/index.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "trafficnews-onagigawa",
+    "title": "東京の交差点「小名木川駅前」…駅どこ？（1ページ）",
+    "publisher": "乗りものニュース",
+    "url": "https://trafficnews.jp/post/113898",
+    "publishedAt": "2021-12-29",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "trafficnews-onagigawa-2",
+    "title": "東京の交差点「小名木川駅前」…駅どこ？（2ページ）",
+    "publisher": "乗りものニュース",
+    "url": "https://trafficnews.jp/post/113898/2",
+    "publishedAt": "2021-12-29",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "trafficnews-onagigawa-3",
+    "title": "東京の交差点「小名木川駅前」…駅どこ？（3ページ）",
+    "publisher": "乗りものニュース",
+    "url": "https://trafficnews.jp/post/113898/3",
+    "publishedAt": "2021-12-29",
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "onagigawa-assessment",
+    "title": "小名木川貨物駅跡地商業施設建築事業 環境影響評価書案の概要（PDF）",
+    "publisher": "東京都環境局",
+    "url": "https://www.kankyo1.metro.tokyo.lg.jp/archive/assessment/information/projects_list/pdf/229_an.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "ario-kitasuna-wikipedia",
+    "title": "アリオ北砂",
+    "publisher": "Wikipedia（日本語版）",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AA%E3%82%AA%E5%8C%97%E7%A0%82",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  },
+  {
+    "id": "itabashi-pamphlet",
+    "title": "国指定史跡「陸軍板橋火薬製造所跡」パンフレット（PDF）",
+    "publisher": "板橋区",
+    "url": "https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/023/606/shisekipanhu1.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "itabashi-timeline",
+    "title": "板橋火薬製造所跡 年表（PDF）",
+    "publisher": "板橋区",
+    "url": "https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/023/606/nenpyou.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "itabashi-historic-park",
+    "title": "板橋区史跡公園（仮称）",
+    "publisher": "板橋区",
+    "url": "https://www.city.itabashi.tokyo.jp/bunka/bunkazi/1021974/1023606.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "smtrc-kiba",
+    "title": "このまちアーカイブス 深川・城東 深川で発展した産業",
+    "publisher": "三井住友トラスト不動産",
+    "url": "https://smtrc.jp/town-archives/city/fukagawa/p05.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-22",
+    "license": null,
+    "type": "company"
   }
 ]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "itabashi-gunpowder-h1",
+    "spotId": "itabashi-gunpowder",
+    "period": "1679年〜1871年",
+    "startYear": 1679,
+    "endYear": 1871,
+    "name": "加賀藩下屋敷（平尾邸）",
+    "usage": "大名屋敷",
+    "description": "加賀前田家が幕府から土地を拝領し、下屋敷を置いた。最終的に約21万8千坪に広がった。",
+    "background": "幕末には、石神井川の水車を動力にして西洋流の大砲がつくられた。",
+    "turningPoint": "明治維新後、新政府に返上された。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["itabashi-timeline", "itabashi-pamphlet"]
+  },
+  {
+    "id": "itabashi-gunpowder-h2",
+    "spotId": "itabashi-gunpowder",
+    "period": "1876年〜1945年",
+    "startYear": 1876,
+    "endYear": 1945,
+    "name": "板橋火薬製造所",
+    "usage": "官営の火薬工場",
+    "description": "明治政府が初めて設けた近代的な火薬製造所。1903年には陸軍火薬研究所も置かれた。",
+    "background": "1905年には、日露戦争にともなう増産のため、敷地が大きく広げられた。",
+    "turningPoint": "終戦により稼働を終え、敷地と施設は接収された。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["itabashi-pamphlet", "itabashi-timeline"]
+  },
+  {
+    "id": "itabashi-gunpowder-h3",
+    "spotId": "itabashi-gunpowder",
+    "period": "1946年〜2017年",
+    "startYear": 1946,
+    "endYear": 2017,
+    "name": "野口研究所・理化学研究所板橋分所",
+    "usage": "研究所",
+    "description": "火薬製造所の建物に、二つの研究所が入った。理化学研究所では、仁科芳雄の研究室が宇宙線の観測などを行った。",
+    "background": "一帯には工場や学校も入り、1971年には敷地の東側に加賀公園が設けられた。",
+    "turningPoint": "2016年に理化学研究所の分所が閉じ、2017年に野口研究所が移転した。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["itabashi-timeline", "itabashi-pamphlet"]
+  },
+  {
+    "id": "itabashi-gunpowder-h4",
+    "spotId": "itabashi-gunpowder",
+    "period": "2017年〜現在",
+    "startYear": 2017,
+    "endYear": null,
+    "name": "国史跡 陸軍板橋火薬製造所跡",
+    "usage": "史跡",
+    "description": "2017年10月、遺構と建物を含めて国の史跡に指定された。",
+    "background": "板橋区は、史跡公園として公開するための準備を進めている。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["itabashi-pamphlet", "itabashi-historic-park"]
+  }
+]

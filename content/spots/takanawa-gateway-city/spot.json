@@ -1,0 +1,60 @@
+{
+  "id": "takanawa-gateway-city",
+  "slug": "takanawa-gateway-city",
+  "name": "品川車両基地跡地",
+  "currentName": "TAKANAWA GATEWAY CITY",
+  "formerName": "品川車両基地",
+  "address": "東京都港区高輪2丁目・港南2丁目ほか",
+  "latitude": 35.63471,
+  "longitude": 139.73819,
+  "description": "田町駅と品川駅のあいだに生まれた新しい街。車両基地を縮小した土地から、日本初の鉄道が海の上を走った堤が見つかった。",
+  "hook": "いまの線路ぎわは、明治の初めには海だった。",
+  "extentNote": "街になったのは車両基地のすべてではなく、縮小して生まれた部分。車両基地はいまも東側に残る。高輪築堤は、田町駅の北から品川駅の南まで続いていた。",
+  "access": [
+    "JR高輪ゲートウェイ駅からすぐ",
+    "都営浅草線・京急泉岳寺駅から徒歩"
+  ],
+  "currentUsage": "業務・商業・文化地区",
+  "formerUsages": ["海上の鉄道築堤", "鉄道車両基地"],
+  "turnedYear": 2019,
+  "regionId": "toshin",
+  "categoryIds": ["railway", "waterfront", "redevelopment"],
+  "comparison": {
+    "layerIds": ["1936", "1945", "1961", "1974", "1984", "1987"],
+    "zoom": 16,
+    "note": "1936〜42年頃は、線路の東側にまだ空き地が目立ちます。1945〜50年以降は、何十本もの線路が並びます。現在の写真では、西側の線路がなくなり、街の区域が生まれています。写真の撮影時期により、工事中の姿が写っています。"
+  },
+  "mainImage": null,
+  "historyIds": [
+    "takanawa-gateway-city-h1",
+    "takanawa-gateway-city-h2",
+    "takanawa-gateway-city-h3"
+  ],
+  "fieldPointIds": [
+    "takanawa-gateway-city-p1",
+    "takanawa-gateway-city-p2",
+    "takanawa-gateway-city-p3"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "shiodome",
+      "reason": "日本初の鉄道の起点、新橋停車場があった場所。"
+    },
+    {
+      "spotId": "saitama-shintoshin",
+      "reason": "広い線路の跡に新しい街をつくった例。"
+    },
+    {
+      "spotId": "minato-mirai",
+      "reason": "海を埋めた土地が産業に使われ、街になった例。"
+    }
+  ],
+  "questions": [
+    "一度埋もれた築堤は、なぜ100年近く残っていたのだろう。",
+    "遺跡の保存と新しい街づくりを、どうすれば両立できるだろう。"
+  ],
+  "article": "spots/takanawa-gateway-city",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

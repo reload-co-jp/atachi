@@ -1,0 +1,44 @@
+[
+  {
+    "id": "hibiya-park-p1",
+    "spotId": "hibiya-park",
+    "name": "心字池と石垣",
+    "description": "江戸城の濠の一部を残してつくられた池。東側に江戸時代初期の石垣が残る。",
+    "latitude": 35.675,
+    "longitude": 139.7577,
+    "approximate": true,
+    "observationGuide": "石垣に上がり、池の側と街の側の高さを比べてみよう。水面が濠だったころの姿が見えてくる。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["tokyo-park-hibiya", "smtrc-hibiya"]
+  },
+  {
+    "id": "hibiya-park-p2",
+    "spotId": "hibiya-park",
+    "name": "日比谷松本楼",
+    "description": "公園の開園とともに開業したレストラン。震災と火災を経て建て替えられた。",
+    "latitude": 35.6735,
+    "longitude": 139.7557,
+    "approximate": true,
+    "observationGuide": "建物は三代目にあたる。隣に立つ大きなイチョウも見てみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["smtrc-hibiya"]
+  },
+  {
+    "id": "hibiya-park-p3",
+    "spotId": "hibiya-park",
+    "name": "日比谷公会堂・市政会館",
+    "description": "安田家の寄付によって建てられた建物。公会堂は、東京のコンサートホールとして親しまれた。",
+    "latitude": 35.671482,
+    "longitude": 139.755469,
+    "approximate": false,
+    "observationGuide": "北側が公会堂、南側が市政会館。二つの役割を持つ一つの建物の形を確かめよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["smtrc-hibiya"]
+  }
+]

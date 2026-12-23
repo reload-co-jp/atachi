@@ -1,0 +1,47 @@
+[
+  {
+    "id": "kiba-park-h1",
+    "spotId": "kiba-park",
+    "period": "1703年〜1976年",
+    "startYear": 1703,
+    "endYear": 1976,
+    "name": "木場",
+    "usage": "材木業の町",
+    "description": "江戸から昭和にかけて、江戸・東京へ材木を供給した町。堀が縦横に通っていた。",
+    "background": "火災が広がるのを防ぐため、材木置場は市街地の外へ移された。材木商らが1701年から湿地を造成し、1703年に深川木場町が生まれた。",
+    "turningPoint": "1974年から1976年にかけて、材木業者が新木場へ移転した。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["koto-kiba", "kiba-plan", "smtrc-kiba"]
+  },
+  {
+    "id": "kiba-park-h2",
+    "spotId": "kiba-park",
+    "period": "1976年〜1992年",
+    "startYear": 1976,
+    "endYear": 1992,
+    "name": "防災拠点の計画地",
+    "usage": "公園予定地",
+    "description": "1969年、江東再開発構想の防災拠点の一つに位置づけられた。1978年に公園の計画が当初決定された。",
+    "background": "区域内は再開発で整地され、従来の施設や植物は残っていない。",
+    "turningPoint": "1992年6月1日に開園した。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["koto-kiba", "kiba-plan", "kiba-plan-2025"]
+  },
+  {
+    "id": "kiba-park-h3",
+    "spotId": "kiba-park",
+    "period": "1992年〜現在",
+    "startYear": 1992,
+    "endYear": null,
+    "name": "木場公園",
+    "usage": "都立公園",
+    "description": "「水と緑の森林公園」をテーマとする公園。約24haが開園している。",
+    "background": "南・中・北の三つの地区を、長さ250mの木場公園大橋が結ぶ。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["kiba-plan", "kiba-plan-2025"]
+  }
+]

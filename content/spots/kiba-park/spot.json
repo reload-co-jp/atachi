@@ -1,0 +1,52 @@
+{
+  "id": "kiba-park",
+  "slug": "kiba-park",
+  "name": "木場の材木業者移転跡地",
+  "currentName": "木場公園",
+  "formerName": "木場（材木の町）",
+  "address": "東京都江東区木場4・5丁目、平野4丁目、三好4丁目",
+  "latitude": 35.67587,
+  "longitude": 139.80892,
+  "description": "堀と材木の町だった木場につくられた都立公園。材木業者が新木場へ移ったあと、災害に備える公園として整備された。",
+  "hook": "公園の池では、丸太に乗る「角乗」の技がいまも受け継がれている。",
+  "extentNote": "公園は木場の町の一部にあたる。計画区域には材木業者の跡地のほか、工場や商店、住宅も混じっていた。",
+  "access": [
+    "東京メトロ東西線木場駅から徒歩",
+    "都営大江戸線・東京メトロ半蔵門線清澄白河駅から徒歩"
+  ],
+  "currentUsage": "都立公園",
+  "formerUsages": ["材木業の町"],
+  "turnedYear": 1976,
+  "regionId": "joto",
+  "categoryIds": ["market", "waterfront"],
+  "comparison": {
+    "layerIds": ["1945", "1961", "1974", "1979", "1984", "1987"],
+    "zoom": 16,
+    "note": "1961〜69年は、細い堀が町の中を通っています。1979〜83年には空き地が目立ち、1987〜90年には南北に長い公園の形が現れます。"
+  },
+  "mainImage": null,
+  "historyIds": ["kiba-park-h1", "kiba-park-h2", "kiba-park-h3"],
+  "fieldPointIds": ["kiba-park-p1", "kiba-park-p2", "kiba-park-p3"],
+  "relatedSpots": [
+    {
+      "spotId": "lalaport-toyosu",
+      "reason": "湾岸の産業が移転し、跡地が新しい街になった例。"
+    },
+    {
+      "spotId": "tsukiji-market",
+      "reason": "水辺の物流の拠点が、海寄りへ移転した例。"
+    },
+    {
+      "spotId": "ario-kitasuna",
+      "reason": "同じ江東区で、水運と結びついた土地の跡地。"
+    }
+  ],
+  "questions": [
+    "材木を水に浮かべて運んだ町で、堀が埋められると何が変わっただろう。",
+    "防災のための公園は、ふだんの日に何の役割を果たしているだろう。"
+  ],
+  "article": "spots/kiba-park",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

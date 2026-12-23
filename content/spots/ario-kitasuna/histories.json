@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ario-kitasuna-h1",
+    "spotId": "ario-kitasuna",
+    "period": "1929年〜2000年",
+    "startYear": 1929,
+    "endYear": 2000,
+    "name": "小名木川駅",
+    "usage": "貨物駅",
+    "description": "小名木川の水運と鉄道をつなぐ貨物駅。いくつもの荷扱いホームを備えていた。",
+    "background": "近くの汽車製造の工場とは引き込み線で結ばれ、0系新幹線などの新しい車両もここから送り出された。",
+    "turningPoint": "工場の閉鎖や、臨海部の貨物線の廃止で取扱量が減り、2000年に廃止された。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["trafficnews-onagigawa", "trafficnews-onagigawa-2"]
+  },
+  {
+    "id": "ario-kitasuna-h2",
+    "spotId": "ario-kitasuna",
+    "period": "2010年〜現在",
+    "startYear": 2010,
+    "endYear": null,
+    "name": "アリオ北砂",
+    "usage": "商業施設",
+    "description": "2010年6月に開業した大型ショッピングセンター。",
+    "background": "JR貨物が、商業施設と約2,150台の駐車場を建てる計画を立てていた。",
+    "turningPoint": null,
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["ario-kitasuna-wikipedia", "onagigawa-assessment"]
+  }
+]

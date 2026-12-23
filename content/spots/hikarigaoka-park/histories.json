@@ -1,0 +1,62 @@
+[
+  {
+    "id": "hikarigaoka-park-h1",
+    "spotId": "hikarigaoka-park",
+    "period": "〜1942年",
+    "startYear": null,
+    "endYear": 1942,
+    "name": "上練馬村などの農地",
+    "usage": "農地",
+    "description": "田畑の広がる農村だった。大根などが栽培されていた。",
+    "background": "練馬大根のたくあん漬けは、戦前の農家の暮らしを代表する風景だった。",
+    "turningPoint": "1942年に飛行場の建設が決まり、約80世帯が立ち退いた。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["soumu-nerima", "nerima-kuho", "smtrc-hikarigaoka"]
+  },
+  {
+    "id": "hikarigaoka-park-h2",
+    "spotId": "hikarigaoka-park",
+    "period": "1943年〜1945年",
+    "startYear": 1943,
+    "endYear": 1945,
+    "name": "成増飛行場",
+    "usage": "陸軍飛行場",
+    "description": "首都の防衛のためにつくられた飛行場。長さ1,800mの滑走路が南北に延びていた。",
+    "background": "1943年8月に工事が始まり、4か月で完成した。1944年からは特攻隊も出撃した。",
+    "turningPoint": "終戦とともに役割を終え、占領軍に接収された。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["smtrc-hikarigaoka", "nerima-kuho", "soumu-nerima"]
+  },
+  {
+    "id": "hikarigaoka-park-h3",
+    "spotId": "hikarigaoka-park",
+    "period": "1948年〜1973年",
+    "startYear": 1948,
+    "endYear": 1973,
+    "name": "グラントハイツ",
+    "usage": "米軍住宅地区",
+    "description": "米軍の家族が暮らす町。住宅のほか、学校、教会、劇場なども備えていた。",
+    "background": "建設の資材を運ぶため、上板橋駅から鉄道が引かれた。",
+    "turningPoint": "住民と区の返還運動を経て、1973年9月30日に全面返還された。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["nerima-chomei", "smtrc-hikarigaoka", "nerima-kuho"]
+  },
+  {
+    "id": "hikarigaoka-park-h4",
+    "spotId": "hikarigaoka-park",
+    "period": "1981年〜現在",
+    "startYear": 1981,
+    "endYear": null,
+    "name": "光が丘公園・光が丘団地",
+    "usage": "都立公園・住宅団地",
+    "description": "1981年に公園の一部が開園し、1983年に団地の入居が始まった。",
+    "background": "1992年に、23区で最大規模の団地が完成した。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["nerima-kuho", "smtrc-hikarigaoka"]
+  }
+]

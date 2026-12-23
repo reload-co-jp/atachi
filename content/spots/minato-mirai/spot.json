@@ -1,0 +1,52 @@
+{
+  "id": "minato-mirai",
+  "slug": "minato-mirai",
+  "name": "三菱重工業横浜造船所跡地",
+  "currentName": "みなとみらい21中央地区",
+  "formerName": "三菱重工業横浜造船所（旧横浜船渠）",
+  "address": "神奈川県横浜市西区みなとみらい2丁目ほか",
+  "latitude": 35.4548,
+  "longitude": 139.6317,
+  "description": "高層ビルと観覧車の見える横浜の港の街。明治の船渠に始まる造船所があり、二つの石造ドックがいまも残る。",
+  "hook": "帆船が浮かぶ水面と、ビルの谷間にある石段の広場。どちらも、船を直すためのドックだった。",
+  "extentNote": "造船所の跡地は、みなとみらい21地区186haの一部にあたる。地区全体には、新たな埋立地や、旧国鉄の貨物施設、ふ頭の跡も含まれる。この記事では、ドックの残るランドマークタワー周辺を中心に扱う。",
+  "access": [
+    "JR・横浜市営地下鉄桜木町駅から徒歩",
+    "みなとみらい線みなとみらい駅から徒歩"
+  ],
+  "currentUsage": "業務・商業地区",
+  "formerUsages": ["造船所", "船の修繕ドック"],
+  "turnedYear": 1983,
+  "regionId": "yokohama",
+  "categoryIds": ["factory", "waterfront", "redevelopment"],
+  "comparison": {
+    "layerIds": ["1945", "1961", "1974", "1987"],
+    "zoom": 16,
+    "note": "1974〜78年までは、海に突き出た船台やドックに船が並びます。1987〜90年には造船所が消え、海だった場所まで陸地になっています。右下の細長いドックだけは、どの年代にも見つかります。"
+  },
+  "mainImage": null,
+  "historyIds": ["minato-mirai-h1", "minato-mirai-h2", "minato-mirai-h3"],
+  "fieldPointIds": ["minato-mirai-p1", "minato-mirai-p2", "minato-mirai-p3"],
+  "relatedSpots": [
+    {
+      "spotId": "lalaport-toyosu",
+      "reason": "同じ造船所の跡地。ドックを残して街にした点も共通する。"
+    },
+    {
+      "spotId": "lazona-kawasaki",
+      "reason": "同じ神奈川県で、都市の中心に近い大工場が街に変わった。"
+    },
+    {
+      "spotId": "shiodome",
+      "reason": "港と鉄道に結びついた土地が、高層の街になった例。"
+    }
+  ],
+  "questions": [
+    "二つのドックは、一方は水を張り、もう一方は水を抜いて残された。それぞれ何が見えやすくなっただろう。",
+    "海岸線はどこまで動いただろう。昔の岸は、いまの道路や建物のどこにあたるだろう。"
+  ],
+  "article": "spots/minato-mirai",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}

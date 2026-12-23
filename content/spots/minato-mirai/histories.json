@@ -1,0 +1,47 @@
+[
+  {
+    "id": "minato-mirai-h1",
+    "spotId": "minato-mirai",
+    "period": "1891年〜1935年",
+    "startYear": 1891,
+    "endYear": 1935,
+    "name": "横浜船渠",
+    "usage": "船の修繕・造船",
+    "description": "横浜と東京の実業家が1891年に設立した会社。第2号ドックが1896年、第1号ドックが1898年に竣工し、1910年には第3号ドックも加わった。",
+    "background": "当初は船の修理と検査を行い、第一次世界大戦が終わったころから造船も手がけた。",
+    "turningPoint": "不況のなか、1935年に三菱重工業と合併した。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["jsce-dock", "bunka-dock1"]
+  },
+  {
+    "id": "minato-mirai-h2",
+    "spotId": "minato-mirai",
+    "period": "1935年〜1983年",
+    "startYear": 1935,
+    "endYear": 1983,
+    "name": "三菱重工業 横浜造船所",
+    "usage": "造船所",
+    "description": "三菱重工業の造船所となり、第二次世界大戦後も操業を続けた。",
+    "background": "関内と横浜駅という二つの都心のあいだを占めていたため、1965年に市が打ち出した都心部強化事業で、移転の対象となった。",
+    "turningPoint": "本牧と金沢の工場へ機能を移し、1983年に移転を終えた。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["jsce-dock", "mm21-vision", "mm21-chronology"]
+  },
+  {
+    "id": "minato-mirai-h3",
+    "spotId": "minato-mirai",
+    "period": "1983年〜現在",
+    "startYear": 1983,
+    "endYear": null,
+    "name": "みなとみらい21",
+    "usage": "業務・商業地区",
+    "description": "1983年に事業が始まり、埋立と土地区画整理が進められた。1989年の横浜博覧会を経て、1993年に横浜ランドマークタワーが開業した。",
+    "background": "第1号ドックは帆船日本丸の係留場所に、第2号ドックはイベント広場になった。土地区画整理事業は2011年に完了した。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["mm21-vision", "jsce-dock"]
+  }
+]

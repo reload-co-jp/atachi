@@ -1,0 +1,47 @@
+[
+  {
+    "id": "takanawa-gateway-city-h1",
+    "spotId": "takanawa-gateway-city",
+    "period": "1872年〜大正初期",
+    "startYear": 1872,
+    "endYear": 1914,
+    "name": "高輪築堤",
+    "usage": "海上の鉄道",
+    "description": "新橋・横浜間の鉄道を通すため、海の上に約2.7kmの堤が築かれた。のちに複線、3線へと広げられた。",
+    "background": "線路予定地の近くには旧薩摩藩邸や軍用地があり、海上を通すことになった。",
+    "turningPoint": "周りの海が埋め立てられ、堤は土の下に姿を消した。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["bunkacho-takanawa", "minato-takanawa"]
+  },
+  {
+    "id": "takanawa-gateway-city-h2",
+    "spotId": "takanawa-gateway-city",
+    "period": "1914年〜2019年",
+    "startYear": 1914,
+    "endYear": 2019,
+    "name": "品川車両基地",
+    "usage": "鉄道車両基地",
+    "description": "1914年に埋め立て工事が完了し、広い鉄道用地となった。",
+    "background": "2009年から、基地を縮小して土地を生み出す工事が始まった。",
+    "turningPoint": "2019年に京浜東北線の線路が東へ移され、開発の用地が生まれた。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["minato-takanawa", "bunkacho-takanawa", "gsi-tiles"]
+  },
+  {
+    "id": "takanawa-gateway-city-h3",
+    "spotId": "takanawa-gateway-city",
+    "period": "2020年〜現在",
+    "startYear": 2020,
+    "endYear": null,
+    "name": "TAKANAWA GATEWAY CITY",
+    "usage": "業務・商業・文化地区",
+    "description": "約9.5haの区域に、オフィスや商業施設、文化施設などが集まる。2026年春にグランドオープンした。",
+    "background": "2020年の発掘調査で確認された築堤の一部は、2021年に国の史跡に指定された。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["goodluck-takanawa", "minato-takanawa", "bunkacho-takanawa"]
+  }
+]

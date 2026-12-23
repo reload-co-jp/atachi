@@ -1,0 +1,49 @@
+{
+  "id": "ario-kitasuna",
+  "slug": "ario-kitasuna",
+  "name": "小名木川貨物駅跡地",
+  "currentName": "アリオ北砂",
+  "formerName": "小名木川駅",
+  "address": "東京都江東区北砂2丁目",
+  "latitude": 35.68258,
+  "longitude": 139.82572,
+  "description": "下町の大型ショッピングセンター。1929年から2000年まで、運河の水運と鉄道をつなぐ貨物駅があった。",
+  "hook": "駅がなくなっても、交差点の名は「小名木川駅前」のまま残っている。",
+  "extentNote": "再開発の計画地は約5.7ha。隣を通る越中島支線の線路は、いまも貨物列車が使っている。",
+  "access": ["都営新宿線西大島駅から徒歩"],
+  "currentUsage": "商業施設",
+  "formerUsages": ["貨物駅"],
+  "turnedYear": 2000,
+  "regionId": "joto",
+  "categoryIds": ["railway", "waterfront", "redevelopment"],
+  "comparison": {
+    "layerIds": ["1936", "1945", "1961", "1974", "1979", "1987"],
+    "zoom": 16,
+    "note": "小名木川の南側に、何本もの線路と細長いホームの屋根が見えます。現在の写真では、同じ場所に大きな商業施設が建っています。"
+  },
+  "mainImage": null,
+  "historyIds": ["ario-kitasuna-h1", "ario-kitasuna-h2"],
+  "fieldPointIds": ["ario-kitasuna-p1", "ario-kitasuna-p2", "ario-kitasuna-p3"],
+  "relatedSpots": [
+    {
+      "spotId": "tokyo-skytree-town",
+      "reason": "水運と鉄道をつなぐ貨物駅の跡地に生まれた街。"
+    },
+    {
+      "spotId": "shiodome",
+      "reason": "東京の物流を支えた、貨物駅の跡地。"
+    },
+    {
+      "spotId": "olinas-kinshicho",
+      "reason": "同じ城東で、産業の土地が商業の街になった例。"
+    }
+  ],
+  "questions": [
+    "使われなくなった駅の名が、交差点に残ったのはなぜだろう。",
+    "貨物の線路に旅客の電車を走らせる構想がある。実現したら、街はどう変わるだろう。"
+  ],
+  "article": "spots/ario-kitasuna",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+}
