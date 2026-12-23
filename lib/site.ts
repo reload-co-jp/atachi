@@ -36,3 +36,6 @@ export const formatDistance = (meters: number) =>
 
 /** Google Analytics 4 の測定 ID */
 export const GA_MEASUREMENT_ID = "G-R9X8L308JD"
+
+/** Google AdSense のサイト運営者 ID。public/ads.txt にも同じ ID を書く */
+export const ADSENSE_PUBLISHER_ID = "pub-6542845006087970"

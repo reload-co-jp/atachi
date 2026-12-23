@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next"
 import { Zen_Kaku_Gothic_New, Zen_Old_Mincho } from "next/font/google"
 import { css, cx } from "@/styled-system/css"
+import { GoogleAdsense } from "@/components/google-adsense"
 import { GoogleAnalytics } from "@/components/google-analytics"
 import { SiteFooter, SiteHeader } from "@/components/site-frame"
 import { SITE } from "@/lib/site"
@@ -55,6 +56,7 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => (
       <SiteHeader />
       <main id="main">{children}</main>
       <SiteFooter />
+      <GoogleAdsense />
       <GoogleAnalytics />
     </body>
   </html>
