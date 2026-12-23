@@ -1,0 +1,60 @@
+{
+  "id": "shimokita-senrogai",
+  "slug": "shimokita-senrogai",
+  "name": "小田急線の地上線路跡地",
+  "currentName": "下北線路街",
+  "formerName": "小田急小田原線の地上線路",
+  "address": "東京都世田谷区北沢2・3丁目、代田2丁目ほか",
+  "latitude": 35.6612,
+  "longitude": 139.6668,
+  "description": "東北沢から下北沢を経て世田谷代田まで、約1.7kmの線路跡。電車が地下に移り、店や宿、広場の並ぶ道になった。",
+  "hook": "街を二つに分けていた線路が、街をつなぐ道になった。",
+  "extentNote": "代々木上原と梅ヶ丘のあいだの地下化で生まれた線路跡のうち、三つの駅を結ぶ約1.7km。駅は同じ場所の地下に残っている。",
+  "access": [
+    "小田急線・京王井の頭線下北沢駅からすぐ",
+    "小田急線東北沢駅・世田谷代田駅からすぐ"
+  ],
+  "currentUsage": "商業施設・広場・住宅など",
+  "formerUsages": ["線路", "鉄道駅"],
+  "turnedYear": 2013,
+  "regionId": "setagaya",
+  "categoryIds": ["railway", "redevelopment"],
+  "mainImage": null,
+  "comparison": {
+    "layerIds": ["1945", "1961", "1979", "1987"],
+    "zoom": 16,
+    "note": "斜めに走る小田急線と、左右に走る井の頭線が、下北沢で交わっています。どの年代でも、小田急線が街を横切っているのがわかります。"
+  },
+  "historyIds": [
+    "shimokita-senrogai-h1",
+    "shimokita-senrogai-h2",
+    "shimokita-senrogai-h3"
+  ],
+  "fieldPointIds": [
+    "shimokita-senrogai-p1",
+    "shimokita-senrogai-p2",
+    "shimokita-senrogai-p3"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "shibuya-stream",
+      "reason": "同じ2013年3月に、線路が地下へ移った跡地。"
+    },
+    {
+      "spotId": "shiki-no-michi",
+      "reason": "線路の跡を、人の歩く道に変えた先例。"
+    },
+    {
+      "spotId": "kinuta-line",
+      "reason": "同じ世田谷区で、道路になった線路跡。"
+    }
+  ],
+  "questions": [
+    "踏切がなくなって、街の人の歩き方はどう変わっただろう。",
+    "高いビルではなく小さな建物を選んだことで、街に何が残っただろう。"
+  ],
+  "article": "spots/shimokita-senrogai",
+  "featured": false,
+  "addedAt": "2026-12-23",
+  "updatedAt": "2026-12-23"
+}

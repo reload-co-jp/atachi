@@ -1,0 +1,52 @@
+{
+  "id": "sanjikkenbori",
+  "slug": "sanjikkenbori",
+  "name": "三十間堀川の跡地",
+  "currentName": "銀座の街区（三原橋街角広場ほか）",
+  "formerName": "三十間堀川",
+  "address": "東京都中央区銀座1〜8丁目",
+  "latitude": 35.6702,
+  "longitude": 139.7663,
+  "description": "銀座の中央通りと昭和通りのあいだを流れていた堀。戦争の瓦礫で埋め立てられ、いまは細長い街区になっている。",
+  "hook": "銀座の「三原橋」交差点に、橋も川もない。川は、空襲の瓦礫の下にある。",
+  "extentNote": "堀は京橋川から分かれ、銀座1丁目から8丁目までを通って汐留川に合流していた。地図の点は、三原橋の南西側の代表点である。",
+  "access": [
+    "東京メトロ日比谷線・都営浅草線東銀座駅から徒歩",
+    "東京メトロ銀座駅から徒歩"
+  ],
+  "currentUsage": "商業地・広場",
+  "formerUsages": ["運河"],
+  "turnedYear": 1949,
+  "regionId": "ginza",
+  "categoryIds": ["river"],
+  "mainImage": null,
+  "comparison": {
+    "layerIds": ["1936", "1945", "1961", "1974", "1987"],
+    "zoom": 16,
+    "note": "1945〜50年の写真では、黒い水面の帯が街を斜めに横切っています。1961〜69年には建物の列に変わり、水面は見えません。"
+  },
+  "historyIds": ["sanjikkenbori-h1", "sanjikkenbori-h2", "sanjikkenbori-h3"],
+  "fieldPointIds": ["sanjikkenbori-p1", "sanjikkenbori-p2", "sanjikkenbori-p3"],
+  "relatedSpots": [
+    {
+      "spotId": "tokyo-kosoku-kk",
+      "reason": "銀座を囲んだ川の跡。埋めたあとに何を載せたかが違う。"
+    },
+    {
+      "spotId": "tsukiji-market",
+      "reason": "堀と隅田川の水運が支えた、近くの市場の跡地。"
+    },
+    {
+      "spotId": "shiodome",
+      "reason": "堀の水が流れ着いた、汐留川のほとりの跡地。"
+    }
+  ],
+  "questions": [
+    "橋の名だけが残る交差点は、ほかにどこにあるだろう。",
+    "瓦礫を川に埋めるほかに、方法はあっただろうか。"
+  ],
+  "article": "spots/sanjikkenbori",
+  "featured": false,
+  "addedAt": "2026-12-23",
+  "updatedAt": "2026-12-23"
+}

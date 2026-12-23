@@ -1,0 +1,58 @@
+[
+  {
+    "id": "minamisuna-ryokudo-p1",
+    "spotId": "minamisuna-ryokudo",
+    "name": "南砂緑道公園の大きなカーブ",
+    "description": "団地の北西の角を、緑道が丸く回り込む。",
+    "latitude": 35.6742,
+    "longitude": 139.8212,
+    "approximate": true,
+    "observationGuide": "直角の街区の中で、道だけが丸い。電車の速さを想像しながら歩いてみよう。工事中の区域には注意。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["gsi-tiles", "koto-minamisuna"]
+  },
+  {
+    "id": "minamisuna-ryokudo-p2",
+    "spotId": "minamisuna-ryokudo",
+    "name": "貨物線との交差",
+    "description": "越中島へ向かう貨物線が、緑道の上を越えていく。",
+    "latitude": 35.6731,
+    "longitude": 139.8249,
+    "approximate": true,
+    "observationGuide": "上は現役の鉄道、下は線路の跡。二つの線路の関係を見てみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["santatsu-sunamachi"]
+  },
+  {
+    "id": "minamisuna-ryokudo-p3",
+    "spotId": "minamisuna-ryokudo",
+    "name": "亀戸緑道公園",
+    "description": "竪川を渡っていた橋の跡の広場に、レールや車輪が置かれている。",
+    "latitude": 35.695598,
+    "longitude": 139.828318,
+    "approximate": true,
+    "observationGuide": "地面で交わるレールは、二つの系統が走ったことを表している。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["santatsu-sunamachi"]
+  },
+  {
+    "id": "minamisuna-ryokudo-p4",
+    "spotId": "minamisuna-ryokudo",
+    "name": "大島緑道公園",
+    "description": "亀戸と南砂のあいだにある、まっすぐな緑道。",
+    "latitude": 35.687818,
+    "longitude": 139.826938,
+    "approximate": true,
+    "observationGuide": "車の通れない細い道が続く。両側の家や店が、どちらを向いて建っているか見てみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["santatsu-sunamachi"]
+  }
+]

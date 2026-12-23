@@ -1,0 +1,47 @@
+[
+  {
+    "id": "shimokita-senrogai-h1",
+    "spotId": "shimokita-senrogai",
+    "period": "1927年〜2013年",
+    "startYear": 1927,
+    "endYear": 2013,
+    "name": "小田急小田原線の地上線路",
+    "usage": "鉄道",
+    "description": "1927年に下北沢駅などが開業。地上を走る線路が、住宅と商店の街を横切っていた。",
+    "background": "列車の本数が増え、駅の近くには「開かずの踏切」が生まれた。",
+    "turningPoint": "2013年3月23日、代々木上原と梅ヶ丘のあいだが地下化され、9か所の踏切がなくなった。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["shimokitazawa-wikipedia", "toyokeizai-shimokita"]
+  },
+  {
+    "id": "shimokita-senrogai-h2",
+    "spotId": "shimokita-senrogai",
+    "period": "2013年〜2019年",
+    "startYear": 2013,
+    "endYear": 2019,
+    "name": "線路跡地",
+    "usage": "工事・計画中の土地",
+    "description": "駅の工事や、線路を4本に増やす工事が地下で続いた。",
+    "background": "世田谷区は2015年に跡地の利用計画を定め、小田急電鉄は2019年に開発の概要を発表した。",
+    "turningPoint": "2019年9月に「下北線路街」の名が発表され、整備が本格的に進んだ。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["trafficnews-senrogai", "shimokitazawa-wikipedia"]
+  },
+  {
+    "id": "shimokita-senrogai-h3",
+    "spotId": "shimokita-senrogai",
+    "period": "2019年〜現在",
+    "startYear": 2019,
+    "endYear": null,
+    "name": "下北線路街",
+    "usage": "商業施設・広場・住宅など",
+    "description": "13のエリアからなる。温泉旅館、店舗、広場、学生寮などが順に開き、2022年5月28日に全面開業した。",
+    "background": "地域の人々を支える「支援型開発」を掲げる。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["odakyu-senrogai", "trafficnews-senrogai", "watch-senrogai"]
+  }
+]

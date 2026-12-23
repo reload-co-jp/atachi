@@ -1,0 +1,56 @@
+{
+  "id": "shiki-no-michi",
+  "slug": "shiki-no-michi",
+  "name": "都電13系統の専用軌道跡",
+  "currentName": "新宿遊歩道公園「四季の路」",
+  "formerName": "都電の専用軌道（13系統）",
+  "address": "東京都新宿区歌舞伎町1丁目",
+  "latitude": 35.6941,
+  "longitude": 139.7046,
+  "description": "靖国通りからゴールデン街の裏へ抜ける、木々に囲まれた小道。都電が大久保の車庫へ向かった線路の跡である。",
+  "hook": "歌舞伎町の碁盤の目を、一本だけ斜めに曲がって抜ける道がある。",
+  "extentNote": "公園になったのは、靖国通りから北へ延びる約260mの区間。線路はさらに東へ続き、その先は文化センター通りなどの道路になっている。",
+  "access": [
+    "各線新宿駅東口から徒歩5分ほど",
+    "東京メトロ・都営新宿線新宿三丁目駅から徒歩4分ほど"
+  ],
+  "currentUsage": "区立の遊歩道公園",
+  "formerUsages": ["路面電車の軌道"],
+  "turnedYear": 1970,
+  "regionId": "shinjuku-shibuya",
+  "categoryIds": ["tram"],
+  "mainImage": null,
+  "comparison": {
+    "layerIds": ["1945", "1961", "1974", "1987"],
+    "zoom": 17,
+    "note": "1945〜50年と1961〜69年の写真では、靖国通りから右上へ弧を描く線路の筋が見えます。現在の写真では、同じ弧が木々の列になっています。"
+  },
+  "historyIds": ["shiki-no-michi-h1", "shiki-no-michi-h2", "shiki-no-michi-h3"],
+  "fieldPointIds": [
+    "shiki-no-michi-p1",
+    "shiki-no-michi-p2",
+    "shiki-no-michi-p3"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "minamisuna-ryokudo",
+      "reason": "同じ都電の専用軌道跡。下町を長く縦断する。"
+    },
+    {
+      "spotId": "shibuya-stream",
+      "reason": "繁華街の線路跡を、人の歩く道に変えた例。"
+    },
+    {
+      "spotId": "nishi-shinjuku",
+      "reason": "新宿駅の反対側にある、浄水場の跡地。"
+    }
+  ],
+  "questions": [
+    "電車は、なぜ道路ではなく専用の線路を走っていたのだろう。",
+    "夜の街の真ん中に緑の道を残した人たちは、何を願ったのだろう。"
+  ],
+  "article": "spots/shiki-no-michi",
+  "featured": false,
+  "addedAt": "2026-12-23",
+  "updatedAt": "2026-12-23"
+}

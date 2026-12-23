@@ -117,5 +117,26 @@
     "name": "柏",
     "description": "江戸時代の牧場が、明治に開墾された土地。飛行場と通信基地の跡に、大学と研究所の街が育った。",
     "parentRegionId": "chiba"
+  },
+  {
+    "id": "ginza",
+    "slug": "ginza",
+    "name": "銀座・京橋",
+    "description": "堀と川に囲まれていた街。水面は戦後に埋められ、街区や高架道路に姿を変えた。",
+    "parentRegionId": "tokyo"
+  },
+  {
+    "id": "edogawa",
+    "slug": "edogawa",
+    "name": "江戸川",
+    "description": "川と水路が縦横に走る、水の豊かな低地。役目を終えた水路が、親水公園や緑道に生まれ変わった。",
+    "parentRegionId": "tokyo"
+  },
+  {
+    "id": "setagaya",
+    "slug": "setagaya",
+    "name": "世田谷",
+    "description": "畑の中に線路が延び、住宅地に育った街。消えた線路の跡が、道や広場になって残る。",
+    "parentRegionId": "tokyo"
   }
 ]

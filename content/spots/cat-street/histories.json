@@ -1,0 +1,51 @@
+[
+  {
+    "id": "cat-street-h1",
+    "spotId": "cat-street",
+    "period": "〜1964年頃",
+    "startYear": null,
+    "endYear": 1964,
+    "name": "渋谷川（穏田川）",
+    "usage": "河川",
+    "description": "渋谷駅より上流は、穏田川とも呼ばれた。葛飾北斎も、この川を浮世絵に描いている。",
+    "background": "穏田橋や宮下橋などの橋が架かり、その名はいまも親柱に残る。",
+    "turningPoint": "都市化が進み、1960年代に暗渠となって下水道へ転用された。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": [
+      "bunshun-shibuyagawa",
+      "bunshun-ankyo",
+      "cat-street-wikipedia"
+    ]
+  },
+  {
+    "id": "cat-street-h2",
+    "spotId": "cat-street",
+    "period": "1964年頃〜1990年代",
+    "startYear": 1964,
+    "endYear": 1994,
+    "name": "旧渋谷川遊歩道路",
+    "usage": "遊歩道",
+    "description": "ふたをした川の上の、車の通らない道。ほぼ全体が歩行者だけの空間だった。",
+    "background": "遊歩道は法律上の道路とみなされず、沿道の建て替えが難しいという問題があった。",
+    "turningPoint": "防災などの理由から、1994年に車道が設けられた。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["cat-street-wikipedia"]
+  },
+  {
+    "id": "cat-street-h3",
+    "spotId": "cat-street",
+    "period": "1990年代〜現在",
+    "startYear": 1994,
+    "endYear": null,
+    "name": "キャットストリート",
+    "usage": "区道・商店街",
+    "description": "洋服店や飲食店が集まり、「裏原宿」の中心となる通りの一つになった。",
+    "background": "名の由来には、猫の額のように狭いから、猫が多いから、など諸説がある。",
+    "turningPoint": null,
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["cat-street-wikipedia", "bunshun-shibuyagawa"]
+  }
+]

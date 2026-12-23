@@ -1,0 +1,44 @@
+[
+  {
+    "id": "sanjikkenbori-p1",
+    "spotId": "sanjikkenbori",
+    "name": "三原橋街角広場",
+    "description": "晴海通りの三原橋があった場所。地下街の上に建っていた2棟のビルの跡地が広場になった。",
+    "latitude": 35.67025,
+    "longitude": 139.766306,
+    "approximate": true,
+    "observationGuide": "晴海通りの路面に注目。橋があったあたりで、道がわずかに高くなっていないか確かめよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["smtrc-ginza", "sanjikkenbori-wikipedia"]
+  },
+  {
+    "id": "sanjikkenbori-p2",
+    "spotId": "sanjikkenbori",
+    "name": "水谷橋跡",
+    "description": "京橋川との分かれ目に近い橋の跡。近くの水谷橋公園に名が残る。",
+    "latitude": 35.674194,
+    "longitude": 139.769778,
+    "approximate": true,
+    "observationGuide": "ここから南西へ、堀の跡の細長い街区が続く。両側の道の間隔を見てみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["sanjikkenbori-wikipedia"]
+  },
+  {
+    "id": "sanjikkenbori-p3",
+    "spotId": "sanjikkenbori",
+    "name": "出雲橋跡",
+    "description": "銀座の南寄りに架かっていた橋。埋め立ての前後の写真が、中央区の資料に残る。",
+    "latitude": 35.667833,
+    "longitude": 139.763139,
+    "approximate": true,
+    "observationGuide": "区の公開する写真と、いまの通りの眺めを見比べてみよう。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["chuo-canals", "sanjikkenbori-wikipedia"]
+  }
+]

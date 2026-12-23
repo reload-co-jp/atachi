@@ -1,0 +1,57 @@
+{
+  "id": "tokyo-kosoku-kk",
+  "slug": "tokyo-kosoku-kk",
+  "name": "外堀川・京橋川・汐留川の跡地",
+  "currentName": "旧東京高速道路（KK線）",
+  "formerName": "外堀川・京橋川・汐留川",
+  "address": "東京都中央区銀座1〜8丁目の外周",
+  "latitude": 35.6723,
+  "longitude": 139.7628,
+  "description": "銀座を囲む川を埋めてつくられた、高架の自動車道。2025年に廃止され、人が歩く空間への再生が進んでいる。",
+  "hook": "川が道路になり、その道路も役目を終えた。銀座の縁は、二度目の跡地になった。",
+  "extentNote": "旧道路は約2kmで、銀座の西側を囲む。外堀川の埋立地のうち、京橋川との合流点より北側は、この道路の範囲に含まれない。",
+  "access": ["JR有楽町駅から徒歩", "東京メトロ銀座駅から徒歩"],
+  "currentUsage": "店舗の入る高架施設（上部は歩行者空間へ再生中）",
+  "formerUsages": ["堀・河川", "自動車専用の道路"],
+  "turnedYear": 1965,
+  "regionId": "ginza",
+  "categoryIds": ["river", "redevelopment"],
+  "mainImage": null,
+  "comparison": {
+    "layerIds": ["1936", "1945", "1961", "1974", "1987"],
+    "zoom": 16,
+    "note": "1945〜50年は、数寄屋橋のあたりで大きく曲がる水面が見えます。1961〜69年には、同じ曲線の上に高架道路が載っています。"
+  },
+  "historyIds": [
+    "tokyo-kosoku-kk-h1",
+    "tokyo-kosoku-kk-h2",
+    "tokyo-kosoku-kk-h3"
+  ],
+  "fieldPointIds": [
+    "tokyo-kosoku-kk-p1",
+    "tokyo-kosoku-kk-p2",
+    "tokyo-kosoku-kk-p3"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "sanjikkenbori",
+      "reason": "同じ銀座の堀の跡。こちらは建物の並ぶ街区になった。"
+    },
+    {
+      "spotId": "shibuya-stream",
+      "reason": "高架の線路跡を、人の歩く道に変えた先例。"
+    },
+    {
+      "spotId": "shiodome",
+      "reason": "汐留川の対岸にあった、日本最初の鉄道駅の跡地。"
+    }
+  ],
+  "questions": [
+    "川の形をした道路は、街をどのように区切ってきただろう。",
+    "車のいない高架の上から、銀座はどう見えるだろう。"
+  ],
+  "article": "spots/tokyo-kosoku-kk",
+  "featured": false,
+  "addedAt": "2026-12-23",
+  "updatedAt": "2026-12-23"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "cat-street",
+  "slug": "cat-street",
+  "name": "渋谷川（穏田川）の跡地",
+  "currentName": "キャットストリート（旧渋谷川遊歩道路）",
+  "formerName": "渋谷川（穏田川）",
+  "address": "東京都渋谷区神宮前3〜6丁目",
+  "latitude": 35.666,
+  "longitude": 139.7056,
+  "description": "原宿と渋谷を結ぶ、店の並ぶ裏通り。1960年代にふたをされた渋谷川の上につくられた道である。",
+  "hook": "この通りが気ままに曲がっているのは、川が曲がっていたからだ。",
+  "extentNote": "道は川筋のほぼ真上を通る。暗渠になった川は渋谷駅の方へ続き、駅の南側で再び地上に現れる。",
+  "access": ["東京メトロ明治神宮前駅から徒歩", "各線渋谷駅から徒歩"],
+  "currentUsage": "区道・遊歩道、商店街",
+  "formerUsages": ["河川"],
+  "turnedYear": 1964,
+  "regionId": "shinjuku-shibuya",
+  "categoryIds": ["river"],
+  "mainImage": null,
+  "comparison": {
+    "layerIds": ["1945", "1961", "1974", "1979", "1987"],
+    "zoom": 17,
+    "note": "1945〜50年は、黒い川筋がゆるく曲がりながら続いています。1979〜83年には、同じ曲線が明るい道に変わっています。"
+  },
+  "historyIds": ["cat-street-h1", "cat-street-h2", "cat-street-h3"],
+  "fieldPointIds": ["cat-street-p1", "cat-street-p2", "cat-street-p3"],
+  "relatedSpots": [
+    {
+      "spotId": "shibuya-stream",
+      "reason": "同じ渋谷川が、再び地上に現れる場所の跡地。"
+    },
+    {
+      "spotId": "yoyogi-park",
+      "reason": "川の西の台地にあった、米軍住宅の跡地。"
+    },
+    {
+      "spotId": "sanjikkenbori",
+      "reason": "川を瓦礫で埋めた銀座。ふたをした渋谷とは、消え方が違う。"
+    }
+  ],
+  "questions": [
+    "足の下で、いまも水は流れているのだろうか。",
+    "表通りよりも裏通りが好まれるのは、なぜだろう。"
+  ],
+  "article": "spots/cat-street",
+  "featured": false,
+  "addedAt": "2026-12-23",
+  "updatedAt": "2026-12-23"
+}

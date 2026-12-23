@@ -1,0 +1,44 @@
+[
+  {
+    "id": "odori-park-p1",
+    "spotId": "odori-park",
+    "name": "「橋の詩」のレリーフ",
+    "description": "運河に架かっていた10の橋の橋名板を組み込んだ陶板。1981年に、伊勢佐木長者町駅の連絡通路に設置された。",
+    "latitude": 35.441001,
+    "longitude": 139.632799,
+    "approximate": true,
+    "observationGuide": "橋の名を読み、地上に出てから、それぞれの橋がどの交差点にあたるか探してみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["yokohama-hashi", "yokohama-canals"]
+  },
+  {
+    "id": "odori-park-p2",
+    "spotId": "odori-park",
+    "name": "公園の西の端",
+    "description": "阪東橋駅の近くで公園は終わる。運河はここで、別の水路につながっていた。",
+    "latitude": 35.4379,
+    "longitude": 139.6255,
+    "approximate": true,
+    "observationGuide": "改修工事の区域に入らないよう気をつけ、細長い公園を端から見通してみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["yokohama-hashi", "yokohama-odori-renewal"]
+  },
+  {
+    "id": "odori-park-p3",
+    "spotId": "odori-park",
+    "name": "長島橋の跡",
+    "description": "新吉田川に架かっていた橋。二つの地下鉄駅の中間付近にあった。",
+    "latitude": 35.4395,
+    "longitude": 139.629,
+    "approximate": true,
+    "observationGuide": "市の公開する運河時代の写真と、いまの公園の眺めを見比べよう。",
+    "evidence": "record",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["yokohama-canals"]
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "cat-street-p1",
+    "spotId": "cat-street",
+    "name": "穏田橋の親柱",
+    "description": "表参道の南、神宮前5・6丁目に残る橋の親柱。",
+    "latitude": 35.666551,
+    "longitude": 139.706031,
+    "approximate": false,
+    "observationGuide": "親柱の向きから、川と道がどう交わっていたか考えてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["cat-street-wikipedia"]
+  },
+  {
+    "id": "cat-street-p2",
+    "spotId": "cat-street",
+    "name": "宮下橋の親柱",
+    "description": "明治通り側の入口の植え込みに、1本だけ残る親柱。",
+    "latitude": 35.663,
+    "longitude": 139.7022,
+    "approximate": true,
+    "observationGuide": "植え込みの中に隠れるように立つ。見落とさないように探そう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["bunshun-shibuyagawa"]
+  },
+  {
+    "id": "cat-street-p3",
+    "spotId": "cat-street",
+    "name": "曲がる道",
+    "description": "表参道から渋谷方面へ、道がゆるやかに曲がりながら下っていく。",
+    "latitude": 35.6652,
+    "longitude": 139.7045,
+    "approximate": true,
+    "observationGuide": "横道に入って振り返り、この通りが周りより低いことを確かめよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["gsi-tiles"]
+  }
+]

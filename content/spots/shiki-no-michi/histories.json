@@ -1,0 +1,47 @@
+[
+  {
+    "id": "shiki-no-michi-h1",
+    "spotId": "shiki-no-michi",
+    "period": "大正時代〜戦後",
+    "startYear": null,
+    "endYear": null,
+    "name": "都電の本線",
+    "usage": "路面電車の軌道",
+    "description": "大正時代に開通。新宿と飯田橋方面を結ぶ電車が、専用の線路を走った。",
+    "background": "道路の上ではなく、電車だけが通る専用軌道だった。",
+    "turningPoint": "戦後、明治通りを通る道路上の線路が開通し、本線の役目が移った。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["trafficnews-shiki"]
+  },
+  {
+    "id": "shiki-no-michi-h2",
+    "spotId": "shiki-no-michi",
+    "period": "戦後〜1970年",
+    "startYear": null,
+    "endYear": 1970,
+    "name": "車庫への回送線",
+    "usage": "路面電車の軌道",
+    "description": "大久保車庫へ出入りする電車のための線路として使われた。",
+    "background": "車庫は、いまの新宿文化センターの場所にあった。",
+    "turningPoint": "1970年3月、13系統（新宿駅前〜水天宮前）が廃止された。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["trafficnews-shiki", "shinjuku-shiki"]
+  },
+  {
+    "id": "shiki-no-michi-h3",
+    "spotId": "shiki-no-michi",
+    "period": "1974年〜現在",
+    "startYear": 1974,
+    "endYear": null,
+    "name": "新宿遊歩道公園「四季の路」",
+    "usage": "区立の遊歩道公園",
+    "description": "1974年6月24日に開園。すぐ横に新宿ゴールデン街がある。",
+    "background": "新宿区が東京都から線路敷を譲り受けた。ビルの谷間に、武蔵野の面影をしのばせる緑をつくることが目指された。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["shinjuku-shiki"]
+  }
+]

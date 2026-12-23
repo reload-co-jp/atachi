@@ -1,0 +1,44 @@
+[
+  {
+    "id": "tokyo-kosoku-kk-p1",
+    "spotId": "tokyo-kosoku-kk",
+    "name": "数寄屋橋公園",
+    "description": "数寄屋橋の跡のそばにある公園。橋は外堀川に架かっていた。",
+    "latitude": 35.672537,
+    "longitude": 139.762262,
+    "approximate": false,
+    "observationGuide": "晴海通りをまたぐ高架を見上げよう。その下が、かつての川の位置にあたる。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["chuo-canals"]
+  },
+  {
+    "id": "tokyo-kosoku-kk-p2",
+    "spotId": "tokyo-kosoku-kk",
+    "name": "京橋の親柱",
+    "description": "中央通りが京橋川を渡っていた場所。いまは高架の下に、三本の親柱が残る。",
+    "latitude": 35.6757,
+    "longitude": 139.7704,
+    "approximate": true,
+    "observationGuide": "親柱の並びから、橋の幅と川の向きを想像してみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["kk-arikata"]
+  },
+  {
+    "id": "tokyo-kosoku-kk-p3",
+    "spotId": "tokyo-kosoku-kk",
+    "name": "旧道路の曲線",
+    "description": "有楽町駅の近くで、高架が大きく曲がっている。",
+    "latitude": 35.6735,
+    "longitude": 139.7645,
+    "approximate": true,
+    "observationGuide": "高架の下の店に沿って歩き、カーブを足で確かめよう。上部は、催しなどで公開されるとき以外は立ち入れない。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["gsi-tiles", "kk-official"]
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "oyokogawa-park",
+  "slug": "oyokogawa-park",
+  "name": "大横川の跡地",
+  "currentName": "大横川親水公園",
+  "formerName": "大横川（北部）",
+  "address": "東京都墨田区吾妻橋3丁目、業平1丁目ほか",
+  "latitude": 35.7045,
+  "longitude": 139.8083,
+  "description": "東京スカイツリーの足元から南へ約1.8km続く、細長い公園。江戸時代に掘られた運河の北側を埋め立ててつくられた。",
+  "hook": "公園に架かる橋の下を、船ではなく、遊ぶ子どもたちがくぐっていく。",
+  "extentNote": "公園になったのは、北十間川の付近から竪川との合流点まで。その南側では、大横川がいまも川として流れている。",
+  "access": [
+    "東武スカイツリーラインとうきょうスカイツリー駅から徒歩",
+    "JR・東京メトロ錦糸町駅から徒歩"
+  ],
+  "currentUsage": "区立公園",
+  "formerUsages": ["運河"],
+  "turnedYear": 1993,
+  "regionId": "joto",
+  "categoryIds": ["river"],
+  "mainImage": null,
+  "comparison": {
+    "layerIds": ["1945", "1961", "1974", "1979", "1984", "1987"],
+    "zoom": 16,
+    "note": "1974〜78年まで、まっすぐな水面が見えます。1984〜86年には埋め立てが進み、1987〜90年には緑が現れ始めます。"
+  },
+  "historyIds": ["oyokogawa-park-h1", "oyokogawa-park-h2", "oyokogawa-park-h3"],
+  "fieldPointIds": [
+    "oyokogawa-park-p1",
+    "oyokogawa-park-p2",
+    "oyokogawa-park-p3"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "tokyo-skytree-town",
+      "reason": "川の北端のそばにあった、貨物ヤードの跡地。"
+    },
+    {
+      "spotId": "kiba-park",
+      "reason": "同じ運河の網が支えた、材木の町の跡地。"
+    },
+    {
+      "spotId": "furukawa-park",
+      "reason": "川を埋めきらず、水の流れを残した親水公園。"
+    }
+  ],
+  "questions": [
+    "川だったころ、両岸の人はどこで行き来していただろう。",
+    "水害を防ぐために川をなくすことと、残すこと。何が違うだろう。"
+  ],
+  "article": "spots/oyokogawa-park",
+  "featured": false,
+  "addedAt": "2026-12-23",
+  "updatedAt": "2026-12-23"
+}

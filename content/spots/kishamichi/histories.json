@@ -1,0 +1,47 @@
+[
+  {
+    "id": "kishamichi-h1",
+    "spotId": "kishamichi",
+    "period": "1911年〜1986年",
+    "startYear": 1911,
+    "endYear": 1986,
+    "name": "臨港線",
+    "usage": "貨物線",
+    "description": "初代横浜駅と新港埠頭を結んだ貨物線。海の上に土手を築き、鉄橋でつないだ。",
+    "background": "1920年からは、客船の出航日に東京からの旅客列車「ボートトレイン」も走った。",
+    "turningPoint": "貨物輸送が鉄道から自動車へ移り、1986年に廃止された。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["kanaloco-kisha", "kishamichi-wikipedia", "santatsu-kisha"]
+  },
+  {
+    "id": "kishamichi-h2",
+    "spotId": "kishamichi",
+    "period": "1989年",
+    "startYear": 1989,
+    "endYear": 1989,
+    "name": "横浜博覧会の会場路線",
+    "usage": "臨時の旅客線",
+    "description": "横浜博覧会の期間中、線路を使って旅客列車が走った。",
+    "background": "桜木町駅の近くと山下公園を結び、汽車道の区間も通った。",
+    "turningPoint": "博覧会の終了とともに、再び廃線となった。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["kishamichi-wikipedia", "santatsu-kisha"]
+  },
+  {
+    "id": "kishamichi-h3",
+    "spotId": "kishamichi",
+    "period": "1997年〜現在",
+    "startYear": 1997,
+    "endYear": null,
+    "name": "汽車道",
+    "usage": "遊歩道",
+    "description": "1997年に開通。線路と鉄橋を残し、板張りの道に整えた。",
+    "background": "名は公募で決まった。土木学会デザイン賞2001で最優秀賞を受けた。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["mlit-kisha", "kishamichi-wikipedia"]
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "id": "minamisuna-ryokudo",
+  "slug": "minamisuna-ryokudo",
+  "name": "都電砂町線の専用軌道跡",
+  "currentName": "南砂緑道公園・大島緑道公園・亀戸緑道公園",
+  "formerName": "都電砂町線（旧城東電気軌道）",
+  "address": "東京都江東区南砂2・3丁目、大島、亀戸",
+  "latitude": 35.6735,
+  "longitude": 139.8225,
+  "description": "亀戸から東陽町の近くまで、江東区を縦断する三つの緑道。1972年に廃止された路面電車の線路の跡である。",
+  "hook": "大きな団地の角を、緑道が丸く回り込む。電車が曲がったカーブの跡だ。",
+  "extentNote": "三つの緑道は、専用軌道だった区間にあたる。緑道と緑道のあいだは、大通りなどで途切れている。地図の点は南砂緑道公園の代表点である。",
+  "access": [
+    "東京メトロ東西線東陽町駅から徒歩（南砂緑道公園）",
+    "JR亀戸駅から徒歩（亀戸緑道公園）"
+  ],
+  "currentUsage": "緑道公園",
+  "formerUsages": ["路面電車の軌道"],
+  "turnedYear": 1972,
+  "regionId": "joto",
+  "categoryIds": ["tram"],
+  "mainImage": null,
+  "comparison": {
+    "layerIds": ["1945", "1961", "1974", "1984", "1987"],
+    "zoom": 16,
+    "note": "1945〜69年の写真では、工場の敷地を丸く回り込む線路の筋が見えます。1984〜86年には、同じ曲線が並木に変わっています。"
+  },
+  "historyIds": [
+    "minamisuna-ryokudo-h1",
+    "minamisuna-ryokudo-h2",
+    "minamisuna-ryokudo-h3"
+  ],
+  "fieldPointIds": [
+    "minamisuna-ryokudo-p1",
+    "minamisuna-ryokudo-p2",
+    "minamisuna-ryokudo-p3",
+    "minamisuna-ryokudo-p4"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "ario-kitasuna",
+      "reason": "線路のそばにあった、貨物駅の跡地。"
+    },
+    {
+      "spotId": "shiki-no-michi",
+      "reason": "同じ都電の専用軌道跡。新宿の街の中に残る。"
+    },
+    {
+      "spotId": "kinuta-line",
+      "reason": "道路に変わった、西の郊外の路面電車の跡。"
+    }
+  ],
+  "questions": [
+    "三つの緑道のあいだで、電車はどこを走っていただろう。",
+    "線路が緑道になった場所と、道路になった場所。何が分かれ目だったのだろう。"
+  ],
+  "article": "spots/minamisuna-ryokudo",
+  "featured": false,
+  "addedAt": "2026-12-23",
+  "updatedAt": "2026-12-23"
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "kinuta-line-h1",
+    "spotId": "kinuta-line",
+    "period": "1924年〜1969年",
+    "startYear": 1924,
+    "endYear": 1969,
+    "name": "砧線",
+    "usage": "砂利輸送・旅客の鉄道",
+    "description": "玉川（いまの二子玉川）と砧本村を結ぶ支線。多摩川の砂利を東京の中心へ運ぶことが主な目的だった。",
+    "background": "関東大震災の復興で、コンクリートに使う砂利の需要が高まっていた。やがて沿線の人口が増え、旅客が中心になった。",
+    "turningPoint": "1969年5月、首都高速道路と地下鉄の建設に伴い、渋谷へ向かう玉川線とともに廃止された。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": [
+      "setagaya-tamaden",
+      "trafficnews-kinuta",
+      "tamagawa-line-wikipedia"
+    ]
+  },
+  {
+    "id": "kinuta-line-h2",
+    "spotId": "kinuta-line",
+    "period": "1969年〜現在",
+    "startYear": 1969,
+    "endYear": null,
+    "name": "花みず木通り・砧線跡歩道",
+    "usage": "道路・歩道",
+    "description": "線路の跡は、一方通行の道路や、自転車と歩行者の道になった。駅跡の石碑や説明板がある。",
+    "background": "バスが砧線の役割を引き継ぎ、一部では線路の跡をなぞって走る。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": [
+      "setagaya-tamaden",
+      "trafficnews-kinuta",
+      "trafficnews-kinuta-2"
+    ]
+  }
+]

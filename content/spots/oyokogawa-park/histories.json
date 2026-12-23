@@ -1,0 +1,47 @@
+[
+  {
+    "id": "oyokogawa-park-h1",
+    "spotId": "oyokogawa-park",
+    "period": "江戸時代〜昭和後期",
+    "startYear": null,
+    "endYear": null,
+    "name": "大横川",
+    "usage": "運河",
+    "description": "江戸時代に、竪川や横十間川などとともに開削された掘割。舟運と排水を担った。",
+    "background": "格子の形に掘られた水路が、低い土地に街をつくる土台になった。",
+    "turningPoint": "地盤沈下で周囲が海面より低くなり、水害を防ぐ必要が高まった。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["sumida-park-plan", "oyokogawa-wikipedia"]
+  },
+  {
+    "id": "oyokogawa-park-h2",
+    "spotId": "oyokogawa-park",
+    "period": "1980年代〜1993年",
+    "startYear": 1980,
+    "endYear": 1993,
+    "name": "埋立てと公園の整備",
+    "usage": "工事中の土地",
+    "description": "川の北部をせき止めて埋め立て、区間ごとに公園へ変えていった。",
+    "background": "空中写真では、1979〜83年の水面が、1984〜86年には部分的に土へ変わっている。",
+    "turningPoint": "1993年4月1日に、親水公園として開園した。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["oyokogawa-wikipedia", "sumida-park-plan", "gsi-tiles"]
+  },
+  {
+    "id": "oyokogawa-park-h3",
+    "spotId": "oyokogawa-park",
+    "period": "1993年〜現在",
+    "startYear": 1993,
+    "endYear": null,
+    "name": "大横川親水公園",
+    "usage": "区立公園",
+    "description": "釣り場や水遊びの場、広場などが南北に並ぶ。長さ約1.8km。",
+    "background": "園内は五つのゾーンに分かれる。2026年4月には、パレットプラザゾーンに新しい遊び場ができた。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["oyokogawa-park-official", "oyokogawa-wikipedia"]
+  }
+]
