@@ -1,0 +1,44 @@
+[
+  {
+    "id": "shiki-no-michi-p1",
+    "spotId": "shiki-no-michi",
+    "name": "靖国通り側の入口",
+    "description": "新宿区役所前の交差点の脇から、小道が斜めに始まる。",
+    "latitude": 35.6934,
+    "longitude": 139.7038,
+    "approximate": true,
+    "observationGuide": "周りの道は碁盤の目。この道だけが斜めに入っていくことを確かめよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["trafficnews-shiki"]
+  },
+  {
+    "id": "shiki-no-michi-p2",
+    "spotId": "shiki-no-michi",
+    "name": "ゴールデン街の脇の曲線",
+    "description": "小道がゆるやかに右へ曲がる。すぐ横に、小さな飲食店が並ぶ。",
+    "latitude": 35.6944,
+    "longitude": 139.7044,
+    "approximate": true,
+    "observationGuide": "急に曲がれない電車の線路だからこそ、カーブが大きい。街角の直角の曲がり方と比べよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["trafficnews-shiki", "shinjuku-shiki"]
+  },
+  {
+    "id": "shiki-no-michi-p3",
+    "spotId": "shiki-no-michi",
+    "name": "新宿文化センター",
+    "description": "電車の車庫があった場所に建つ文化施設。",
+    "latitude": 35.695442,
+    "longitude": 139.709449,
+    "approximate": false,
+    "observationGuide": "四季の路から文化センター通りへ歩くと、線路の続きをたどれる。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["trafficnews-shiki"]
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "shimogawara-line-p1",
+    "spotId": "shimogawara-line",
+    "name": "下河原線広場公園",
+    "description": "駅名標と小さなホーム、レールのある公園。ただし、ここに駅はなかった。",
+    "latitude": 35.673557,
+    "longitude": 139.473879,
+    "approximate": false,
+    "observationGuide": "本物の跡と、記憶のためにつくられたものを区別しながら見てみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["santatsu-shimogawara"]
+  },
+  {
+    "id": "shimogawara-line-p2",
+    "spotId": "shimogawara-line",
+    "name": "南武線を越える橋",
+    "description": "緑道が南武線をまたぐ。越えた先に、長い下り坂が続く。",
+    "latitude": 35.6695,
+    "longitude": 139.4738,
+    "approximate": true,
+    "observationGuide": "台地から多摩川の低地へ下りる場所。急な坂の苦手な列車のために、長くゆるい坂がつくられた。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["shimogawara-shiori", "santatsu-shimogawara"]
+  },
+  {
+    "id": "shimogawara-line-p3",
+    "spotId": "shimogawara-line",
+    "name": "二つの駅への分かれ道",
+    "description": "本町にある、下河原駅と東京競馬場前駅への分岐点。",
+    "latitude": 35.6655,
+    "longitude": 139.4737,
+    "approximate": true,
+    "observationGuide": "左へ向かう道のカーブに注目。線路の形が、そのまま道の形になっている。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["santatsu-shimogawara", "shimogawara-shiori"]
+  },
+  {
+    "id": "shimogawara-line-p4",
+    "spotId": "shimogawara-line",
+    "name": "東京競馬場前駅の跡",
+    "description": "広い並木の遊歩道になった駅の跡。モニュメントが置かれている。",
+    "latitude": 35.6637,
+    "longitude": 139.4768,
+    "approximate": true,
+    "observationGuide": "道が急に広くなるところから先が駅だった。競馬の日の混雑を想像してみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["santatsu-shimogawara"]
+  }
+]

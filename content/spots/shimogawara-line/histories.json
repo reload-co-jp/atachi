@@ -1,0 +1,51 @@
+[
+  {
+    "id": "shimogawara-line-h1",
+    "spotId": "shimogawara-line",
+    "period": "1910年〜1920年",
+    "startYear": 1910,
+    "endYear": 1920,
+    "name": "東京砂利鉄道",
+    "usage": "砂利を運ぶ貨物線",
+    "description": "多摩川の砂利を、中央線の国分寺駅へ運ぶ民間の鉄道として開業した。",
+    "background": "砂利は、線路に敷く石や、コンクリートの材料として必要とされた。",
+    "turningPoint": "1914年の洪水で線路が流され、経営が行き詰まった。1920年に国が買い取った。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["trafficnews-shimogawara", "shimogawara-shiori"]
+  },
+  {
+    "id": "shimogawara-line-h2",
+    "spotId": "shimogawara-line",
+    "period": "1920年〜1976年",
+    "startYear": 1920,
+    "endYear": 1976,
+    "name": "国鉄下河原線",
+    "usage": "貨物線・旅客線",
+    "description": "国の鉄道となり、都心の工事に砂利を送った。1934年からは、東京競馬場へ向かう旅客列車も走った。",
+    "background": "沿線には工場や刑務所が建ち、引き込み線が分かれた。戦時中は工場へ通う人も運んだ。",
+    "turningPoint": "1973年に武蔵野線が開業して旅客輸送を終え、残った貨物線も1976年9月20日に廃止された。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": [
+      "trafficnews-shimogawara",
+      "trafficnews-shimogawara-2",
+      "shimogawara-shiori"
+    ]
+  },
+  {
+    "id": "shimogawara-line-h3",
+    "spotId": "shimogawara-line",
+    "period": "1980年前後〜現在",
+    "startYear": 1979,
+    "endYear": null,
+    "name": "下河原緑道",
+    "usage": "緑道",
+    "description": "府中市が跡地を買い取り、歩行者と自転車の専用道にした。長さは約4km。",
+    "background": "レールやホームを模した広場があり、線路の分かれ道もそのまま残る。",
+    "turningPoint": null,
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["trafficnews-shimogawara-2", "santatsu-shimogawara"]
+  }
+]

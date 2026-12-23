@@ -1,0 +1,44 @@
+[
+  {
+    "id": "kinuta-line-p1",
+    "spotId": "kinuta-line",
+    "name": "花みず木通りの入口側",
+    "description": "二子玉川駅の北にある、線路跡の道の始まり。途中に「砧線中耕地駅跡」の石標が立つ。",
+    "latitude": 35.6146,
+    "longitude": 139.6242,
+    "approximate": true,
+    "observationGuide": "道幅は約4mしかない。電車が通っていた幅を体で感じてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["trafficnews-kinuta"]
+  },
+  {
+    "id": "kinuta-line-p2",
+    "spotId": "kinuta-line",
+    "name": "吉沢橋",
+    "description": "野川を渡る橋。砧線の鉄道橋として架けられ、廃止後に道路の橋へ架け替えられた。",
+    "latitude": 35.617335,
+    "longitude": 139.619022,
+    "approximate": false,
+    "observationGuide": "歩道にある由来の説明板で、1961年の写真を見よう。同じ場所から、いまの眺めと比べたい。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["trafficnews-kinuta-2"]
+  },
+  {
+    "id": "kinuta-line-p3",
+    "spotId": "kinuta-line",
+    "name": "砧本村バス停",
+    "description": "砧線の終点だった場所。バスが折り返す広い敷地がある。",
+    "latitude": 35.618665,
+    "longitude": 139.608931,
+    "approximate": false,
+    "observationGuide": "住宅街の奥に、不自然に広い場所がある。終着駅だった名残を探してみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["trafficnews-kinuta-2"]
+  }
+]

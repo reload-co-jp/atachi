@@ -1,0 +1,44 @@
+[
+  {
+    "id": "oyokogawa-park-p1",
+    "spotId": "oyokogawa-park",
+    "name": "公園の北端",
+    "description": "北十間川に近い、公園の始まり。すぐ近くに東京スカイツリーが立つ。",
+    "latitude": 35.7098,
+    "longitude": 139.8085,
+    "approximate": true,
+    "observationGuide": "北十間川の水面と、公園の地面の高さを比べてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["oyokogawa-wikipedia"]
+  },
+  {
+    "id": "oyokogawa-park-p2",
+    "spotId": "oyokogawa-park",
+    "name": "紅葉橋",
+    "description": "公園をまたいで架かる橋の一つ。",
+    "latitude": 35.702464,
+    "longitude": 139.808287,
+    "approximate": false,
+    "observationGuide": "橋の上と下の両方を歩き、かつての水面がどのあたりだったか想像しよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["gsi-tiles"]
+  },
+  {
+    "id": "oyokogawa-park-p3",
+    "spotId": "oyokogawa-park",
+    "name": "法恩寺橋",
+    "description": "蔵前橋通りが公園をまたぐ橋。",
+    "latitude": 35.700834,
+    "longitude": 139.808415,
+    "approximate": false,
+    "observationGuide": "橋の両端で、通りの高さが変わる様子に注目。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["gsi-tiles"]
+  }
+]

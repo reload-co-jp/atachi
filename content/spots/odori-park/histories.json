@@ -1,0 +1,47 @@
+[
+  {
+    "id": "odori-park-h1",
+    "spotId": "odori-park",
+    "period": "1667年〜明治初期",
+    "startYear": 1667,
+    "endYear": 1872,
+    "name": "吉田新田",
+    "usage": "農地",
+    "description": "吉田勘兵衛が、1656年から1667年にかけて海を埋め立ててつくった新田。",
+    "background": "開港のあと、横浜の市街地が新田の側へ広がっていった。",
+    "turningPoint": "明治になり、新田の中に運河を通す計画が立てられた。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["yokohama-hashi"]
+  },
+  {
+    "id": "odori-park-h2",
+    "spotId": "odori-park",
+    "period": "1873年頃〜1973年",
+    "startYear": 1873,
+    "endYear": 1973,
+    "name": "吉田川・新吉田川",
+    "usage": "運河",
+    "description": "市街地の中心へ船で荷を運ぶ水路。未完成だった新吉田川は、1896年に完成した。",
+    "background": "関東大震災で護岸と橋に大きな被害を受けたが、復興工事で物揚場も整えられた。",
+    "turningPoint": "舟運の衰えと市営地下鉄の建設により、1973年までに吉田川は廃止された。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["yokohama-hashi", "yokohama-canals"]
+  },
+  {
+    "id": "odori-park-h3",
+    "spotId": "odori-park",
+    "period": "1978年〜現在",
+    "startYear": 1978,
+    "endYear": null,
+    "name": "大通り公園",
+    "usage": "都市公園",
+    "description": "1978年9月9日に開園。地下には市営地下鉄が通る。",
+    "background": "横浜市の六大事業のうち、都心部の「緑の軸線」として計画された。2028年の完成を目指し、改修が進んでいる。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["yokohama-hashi", "yokohama-odori-renewal"]
+  }
+]

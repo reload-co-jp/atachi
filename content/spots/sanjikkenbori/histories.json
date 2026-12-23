@@ -1,0 +1,47 @@
+[
+  {
+    "id": "sanjikkenbori-h1",
+    "spotId": "sanjikkenbori",
+    "period": "1612年〜1949年",
+    "startYear": 1612,
+    "endYear": 1949,
+    "name": "三十間堀川",
+    "usage": "運河",
+    "description": "江戸の舟入堀として、西国の大名に命じて開削された堀。両岸に荷揚げのための河岸が並んだ。",
+    "background": "幅が約30間（約55m）あったことが名の由来とされる。1828年に両岸の河岸地が広げられ、堀の幅は19間に狭まった。",
+    "turningPoint": "戦後、空襲による瓦礫の処分場所として、1948年に埋め立てが始まった。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["sanjikkenbori-wikipedia", "smtrc-ginza", "chuo-canals"]
+  },
+  {
+    "id": "sanjikkenbori-h2",
+    "spotId": "sanjikkenbori",
+    "period": "1949年頃〜2014年",
+    "startYear": 1949,
+    "endYear": 2014,
+    "name": "埋立地と三原橋地下街",
+    "usage": "商店・映画館",
+    "description": "埋立地に、露店から移った人たちの共同店舗などが建った。1952年には、かつての三原橋の下に地下街が開いた。",
+    "background": "東京都の露店整理で店を失う業者に、都有地だった埋立地の一部が提供された。",
+    "turningPoint": "地下街は2014年に閉鎖され、その後解体された。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["smtrc-ginza"]
+  },
+  {
+    "id": "sanjikkenbori-h3",
+    "spotId": "sanjikkenbori",
+    "period": "2014年〜現在",
+    "startYear": 2014,
+    "endYear": null,
+    "name": "銀座の街区・三原橋街角広場",
+    "usage": "商業地・広場",
+    "description": "堀の跡は細長い街区として残り、地下街の上のビルの跡地は広場になった。",
+    "background": "交差点の「三原橋」や公園の「水谷橋」など、橋の名が地名として残っている。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["smtrc-ginza", "sanjikkenbori-wikipedia"]
+  }
+]

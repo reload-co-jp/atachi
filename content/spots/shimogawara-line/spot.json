@@ -1,0 +1,58 @@
+{
+  "id": "shimogawara-line",
+  "slug": "shimogawara-line",
+  "name": "国鉄下河原線の跡地",
+  "currentName": "下河原緑道",
+  "formerName": "国鉄下河原線（旧東京砂利鉄道）",
+  "address": "東京都府中市宮西町・本町・南町ほか",
+  "latitude": 35.664,
+  "longitude": 139.4735,
+  "description": "府中の街を南北に貫く、歩行者と自転車の道。多摩川の砂利と、競馬場へ向かう人を運んだ鉄道の跡である。",
+  "hook": "緑道の途中に分かれ道がある。右は砂利の駅、左は競馬場の駅へ。",
+  "extentNote": "緑道は、北府中駅の南から下河原と東京競馬場前までの区間。それより北の線路は武蔵野線に転用され、いまも電車が走っている。",
+  "access": ["京王線府中駅から徒歩", "JR武蔵野線北府中駅から徒歩"],
+  "currentUsage": "緑道",
+  "formerUsages": ["貨物線", "旅客線"],
+  "turnedYear": 1976,
+  "regionId": "tama",
+  "categoryIds": ["railway"],
+  "mainImage": null,
+  "comparison": {
+    "layerIds": ["1961", "1974", "1979", "1984", "1987"],
+    "zoom": 15,
+    "note": "1961〜69年は、水田の中を南へまっすぐ下る線路が見えます。その後は周りが住宅地に変わりますが、細長い筋は残っています。"
+  },
+  "historyIds": [
+    "shimogawara-line-h1",
+    "shimogawara-line-h2",
+    "shimogawara-line-h3"
+  ],
+  "fieldPointIds": [
+    "shimogawara-line-p1",
+    "shimogawara-line-p2",
+    "shimogawara-line-p3",
+    "shimogawara-line-p4"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "kinuta-line",
+      "reason": "同じ多摩川の砂利を運んだ、世田谷の鉄道の跡。"
+    },
+    {
+      "spotId": "manseibashi",
+      "reason": "この線が運んだ砂利は、万世橋駅の建設にも使われたという。"
+    },
+    {
+      "spotId": "showa-kinen-park",
+      "reason": "同じ多摩にある、飛行場の跡地。"
+    }
+  ],
+  "questions": [
+    "川の砂利がなくなったとき、鉄道は何を運べばよかったのだろう。",
+    "街を貫く線路がなくなって、両側の街はつながっただろうか。"
+  ],
+  "article": "spots/shimogawara-line",
+  "featured": false,
+  "addedAt": "2026-12-23",
+  "updatedAt": "2026-12-23"
+}

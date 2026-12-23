@@ -1,0 +1,52 @@
+{
+  "id": "odori-park",
+  "slug": "odori-park",
+  "name": "吉田川・新吉田川の跡地",
+  "currentName": "大通り公園",
+  "formerName": "吉田川・新吉田川",
+  "address": "神奈川県横浜市中区・南区",
+  "latitude": 35.4405,
+  "longitude": 139.6315,
+  "description": "関内駅の近くから阪東橋駅まで約1.2km続く、帯のような公園。運河を埋め立て、下に地下鉄、上に公園をつくった。",
+  "hook": "公園の真下を地下鉄が走る。どちらも、一本の運河の跡に収まっている。",
+  "extentNote": "公園は、吉田川と新吉田川の跡にあたる。周りにあった派大岡川、日ノ出川、新富士見川も、いまは川の姿を残していない。",
+  "access": [
+    "JR・横浜市営地下鉄関内駅から徒歩",
+    "横浜市営地下鉄伊勢佐木長者町駅・阪東橋駅からすぐ"
+  ],
+  "currentUsage": "都市公園",
+  "formerUsages": ["運河"],
+  "turnedYear": 1973,
+  "regionId": "yokohama",
+  "categoryIds": ["river"],
+  "mainImage": null,
+  "comparison": {
+    "layerIds": ["1945", "1961", "1974", "1987"],
+    "zoom": 16,
+    "note": "1961〜69年は、橋で区切られた運河が続いています。1974〜78年は水面が消え、1987〜90年には木々の帯が現れます。"
+  },
+  "historyIds": ["odori-park-h1", "odori-park-h2", "odori-park-h3"],
+  "fieldPointIds": ["odori-park-p1", "odori-park-p2", "odori-park-p3"],
+  "relatedSpots": [
+    {
+      "spotId": "yokohama-red-brick",
+      "reason": "運河の荷が行き来した、港の倉庫。"
+    },
+    {
+      "spotId": "kishamichi",
+      "reason": "同じ横浜で、鉄道の跡を歩く道に変えた例。"
+    },
+    {
+      "spotId": "oyokogawa-park",
+      "reason": "運河を公園に変えた、東京の例。"
+    }
+  ],
+  "questions": [
+    "橋の名は、いまの街のどこに残っているだろう。",
+    "運河、地下鉄、公園。同じ細長い土地が、違う役に立つのはなぜだろう。"
+  ],
+  "article": "spots/odori-park",
+  "featured": false,
+  "addedAt": "2026-12-23",
+  "updatedAt": "2026-12-23"
+}

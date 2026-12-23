@@ -1,0 +1,44 @@
+[
+  {
+    "id": "furukawa-park-p1",
+    "spotId": "furukawa-park",
+    "name": "妙勝寺",
+    "description": "川沿いに建つ寺。『江戸名所図会』に、古川とともに描かれている。",
+    "latitude": 35.677159,
+    "longitude": 139.879694,
+    "approximate": false,
+    "observationGuide": "寺の前の流れの曲がり方に注目。船が通りにくかったという形が、そのまま残る。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["edogawa-furukawa"]
+  },
+  {
+    "id": "furukawa-park-p2",
+    "spotId": "furukawa-park",
+    "name": "二之江神社前",
+    "description": "神社のそばを、流れが曲がりながら通り過ぎる。",
+    "latitude": 35.675948,
+    "longitude": 139.879988,
+    "approximate": false,
+    "observationGuide": "水の幅と、両側の道の幅を合わせて見てみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["furukawa-wikipedia"]
+  },
+  {
+    "id": "furukawa-park-p3",
+    "spotId": "furukawa-park",
+    "name": "新川",
+    "description": "古川の南に掘られた、まっすぐな水路。いまも水面が残る。",
+    "latitude": 35.6735,
+    "longitude": 139.878,
+    "approximate": true,
+    "observationGuide": "曲がった古川と、まっすぐな新川。歩いて比べると、掘り直した理由がわかる。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["edogawa-furukawa", "gsi-tiles"]
+  }
+]

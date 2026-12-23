@@ -1,0 +1,58 @@
+[
+  {
+    "id": "manseibashi-p1",
+    "spotId": "manseibashi",
+    "name": "神田川沿いの赤レンガのアーチ",
+    "description": "駅の開業当時の姿をとどめる高架橋。川に面してデッキがある。",
+    "latitude": 35.6975,
+    "longitude": 139.7698,
+    "approximate": true,
+    "observationGuide": "向かいの岸や万世橋の上から、アーチの連なりを眺めよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["nippon-manseibashi", "trafficnews-manseibashi"]
+  },
+  {
+    "id": "manseibashi-p2",
+    "spotId": "manseibashi",
+    "name": "1912階段・1935階段",
+    "description": "駅で使われた二つの階段。名は、つくられた年を表す。",
+    "latitude": 35.6972,
+    "longitude": 139.7698,
+    "approximate": true,
+    "observationGuide": "二つの階段の石やタイルを見比べよう。23年のあいだに、つくり方がどう変わっただろう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["nippon-manseibashi", "manseibashi-wikipedia"]
+  },
+  {
+    "id": "manseibashi-p3",
+    "spotId": "manseibashi",
+    "name": "旧ホームのデッキ",
+    "description": "ガラス張りの展望デッキ。両側を中央線の電車が通る。",
+    "latitude": 35.6973,
+    "longitude": 139.7697,
+    "approximate": true,
+    "observationGuide": "電車が止まらない駅に立つ、不思議な感覚を味わおう。営業時間は事前に確かめたい。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["nippon-manseibashi", "trafficnews-manseibashi"]
+  },
+  {
+    "id": "manseibashi-p4",
+    "spotId": "manseibashi",
+    "name": "遺構サークル",
+    "description": "旧駅舎のレンガの基礎と、交通博物館のコンクリートの基礎を、ガラス越しに見られる場所。",
+    "latitude": 35.697,
+    "longitude": 139.7697,
+    "approximate": true,
+    "observationGuide": "高架橋の南側の通路にある。駅と博物館、二つの時代の基礎が重なる様子を見よう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["nippon-manseibashi"]
+  }
+]

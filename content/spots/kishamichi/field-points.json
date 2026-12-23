@@ -1,0 +1,58 @@
+[
+  {
+    "id": "kishamichi-p1",
+    "spotId": "kishamichi",
+    "name": "港一号橋梁",
+    "description": "桜木町側にある、アメリカ製のトラス橋。1907年に製造された。",
+    "latitude": 35.452621,
+    "longitude": 139.633242,
+    "approximate": false,
+    "observationGuide": "鉄骨の組み方を見上げよう。次の港二号橋梁と、同じ形をしている。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["santatsu-kisha", "kishamichi-wikipedia"]
+  },
+  {
+    "id": "kishamichi-p2",
+    "spotId": "kishamichi",
+    "name": "港二号橋梁",
+    "description": "二つの人工の島をつなぐ橋。港一号橋梁と同じ年に製造された。",
+    "latitude": 35.453119,
+    "longitude": 139.635557,
+    "approximate": false,
+    "observationGuide": "橋の前後で、線路がゆるやかに曲がり始める。レールの向きを目で追おう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["santatsu-kisha", "kishamichi-wikipedia"]
+  },
+  {
+    "id": "kishamichi-p3",
+    "spotId": "kishamichi",
+    "name": "港三号橋梁",
+    "description": "新港側の低い橋。ほかの場所で使われていた鉄橋を、整備のときに移したもの。",
+    "latitude": 35.453159,
+    "longitude": 139.63763,
+    "approximate": false,
+    "observationGuide": "ほかの二つより背が低い。よそから来た橋であることを、形の違いから確かめよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["mlit-kisha", "santatsu-kisha"]
+  },
+  {
+    "id": "kishamichi-p4",
+    "spotId": "kishamichi",
+    "name": "ナビオス横浜の開口部",
+    "description": "建物の真ん中が大きく開き、その向こうに赤レンガ倉庫が見える。",
+    "latitude": 35.4532,
+    "longitude": 139.6394,
+    "approximate": true,
+    "observationGuide": "線路の先の倉庫が見通せるように設計された。レールの延長線上に立って眺めよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["mlit-kisha", "kishamichi-wikipedia"]
+  }
+]

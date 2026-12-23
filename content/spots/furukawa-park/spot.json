@@ -1,0 +1,52 @@
+{
+  "id": "furukawa-park",
+  "slug": "furukawa-park",
+  "name": "古川（旧船堀川）の跡地",
+  "currentName": "古川親水公園",
+  "formerName": "古川（船堀川）",
+  "address": "東京都江戸川区江戸川6丁目ほか",
+  "latitude": 35.6758,
+  "longitude": 139.8785,
+  "description": "住宅地の中を小さな流れが曲がっていく、約1.2kmの公園。塩を運んだ川が汚れ、埋められかけ、日本で最初の親水公園になった。",
+  "hook": "埋めて売られるはずだった川が、「親水公園」という新しい言葉を生んだ。",
+  "extentNote": "公園の流れは、もとの川より幅が狭い。元の川筋に沿っているが、水は江戸川から引き入れている。",
+  "access": [
+    "都営新宿線一之江駅から徒歩10分ほど",
+    "都営バス「古川親水公園」から徒歩"
+  ],
+  "currentUsage": "区立公園",
+  "formerUsages": ["運河", "用水路・排水路"],
+  "turnedYear": 1973,
+  "regionId": "edogawa",
+  "categoryIds": ["river"],
+  "mainImage": null,
+  "comparison": {
+    "layerIds": ["1936", "1945", "1961", "1974", "1987"],
+    "zoom": 16,
+    "note": "1961〜69年までは、水田の中を曲がる古川と、その南をまっすぐ通る新川が並んで見えます。1974〜78年には周りが住宅地に変わり、川は細い緑の筋になっています。"
+  },
+  "historyIds": ["furukawa-park-h1", "furukawa-park-h2", "furukawa-park-h3"],
+  "fieldPointIds": ["furukawa-park-p1", "furukawa-park-p2", "furukawa-park-p3"],
+  "relatedSpots": [
+    {
+      "spotId": "oyokogawa-park",
+      "reason": "川を埋めて生まれた親水公園。古川のあとに続いた例。"
+    },
+    {
+      "spotId": "ario-kitasuna",
+      "reason": "塩の道の続き、小名木川のほとりの跡地。"
+    },
+    {
+      "spotId": "cat-street",
+      "reason": "同じころ、ふたをして道にする選択をした川。"
+    }
+  ],
+  "questions": [
+    "汚れた川を前に「残してほしい」と願った人は、何を見ていたのだろう。",
+    "まっすぐな新川と曲がった古川、歩いて楽しいのはどちらだろう。"
+  ],
+  "article": "spots/furukawa-park",
+  "featured": false,
+  "addedAt": "2026-12-23",
+  "updatedAt": "2026-12-23"
+}

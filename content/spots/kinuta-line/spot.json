@@ -1,0 +1,52 @@
+{
+  "id": "kinuta-line",
+  "slug": "kinuta-line",
+  "name": "玉電砧線の跡地",
+  "currentName": "花みず木通り・砧線跡歩道",
+  "formerName": "玉川電気鉄道砧線（のちの東急砧線）",
+  "address": "東京都世田谷区玉川3丁目〜鎌田2丁目",
+  "latitude": 35.617,
+  "longitude": 139.619,
+  "description": "二子玉川から砧本村まで約2.2kmの、線路跡の道。多摩川の砂利を都心へ運ぶために敷かれ、1969年に廃止された。",
+  "hook": "住宅街の一方通行を走る路線バス。その道は、もとは線路だった。",
+  "extentNote": "跡地の大部分は道路と歩道になった。中耕地駅の周辺から吉沢駅にかけては「砧線跡歩道」として整備されている。地図の点は吉沢橋の近くを示す。",
+  "access": [
+    "東急田園都市線・大井町線二子玉川駅から徒歩",
+    "東急バス「砧本村」下車"
+  ],
+  "currentUsage": "道路・歩道",
+  "formerUsages": ["路面電車の線路"],
+  "turnedYear": 1969,
+  "regionId": "setagaya",
+  "categoryIds": ["tram"],
+  "mainImage": null,
+  "comparison": {
+    "layerIds": ["1945", "1961", "1974", "1987"],
+    "zoom": 16,
+    "note": "1945〜50年は、田畑の中をゆるく曲がって川を渡る線路が見えます。1974〜78年には道路に変わり、周りは住宅で埋まっていきます。"
+  },
+  "historyIds": ["kinuta-line-h1", "kinuta-line-h2"],
+  "fieldPointIds": ["kinuta-line-p1", "kinuta-line-p2", "kinuta-line-p3"],
+  "relatedSpots": [
+    {
+      "spotId": "shimogawara-line",
+      "reason": "同じ多摩川の砂利を運んだ、府中の鉄道の跡。"
+    },
+    {
+      "spotId": "shiki-no-michi",
+      "reason": "路面電車の跡が、公園として残った例。"
+    },
+    {
+      "spotId": "shibuya-stream",
+      "reason": "玉電が走った先、渋谷にある線路跡。"
+    }
+  ],
+  "questions": [
+    "川の砂利が、なぜ鉄道を敷くほど必要とされたのだろう。",
+    "線路の跡を走るバスは、街にとって鉄道の代わりになれただろうか。"
+  ],
+  "article": "spots/kinuta-line",
+  "featured": false,
+  "addedAt": "2026-12-23",
+  "updatedAt": "2026-12-23"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "manseibashi",
+  "slug": "manseibashi",
+  "name": "万世橋駅の跡地",
+  "currentName": "マーチエキュート神田万世橋",
+  "formerName": "万世橋駅・交通博物館",
+  "address": "東京都千代田区神田須田町1丁目",
+  "latitude": 35.6973,
+  "longitude": 139.7698,
+  "description": "神田川に面した、赤レンガの高架橋。中央線の始発駅だった万世橋駅の跡が、店とデッキになっている。",
+  "hook": "かつてのホームに立つと、両側を中央線の電車が走り抜ける。",
+  "extentNote": "店舗は高架橋の中と、旧ホームの一部にある。駅舎と交通博物館があった南側の敷地には、オフィスビルが建っている。",
+  "access": ["JR秋葉原駅・御茶ノ水駅・神田駅から徒歩"],
+  "currentUsage": "商業施設・オフィス",
+  "formerUsages": ["鉄道駅", "博物館"],
+  "turnedYear": 1943,
+  "regionId": "toshin",
+  "categoryIds": ["railway"],
+  "mainImage": null,
+  "comparison": {
+    "layerIds": ["1945", "1961", "1974", "1987"],
+    "zoom": 17,
+    "note": "川に沿った高架の線路のうち、南側が幅広くふくらんだ部分が駅の跡です。どの年代にも、同じ形が残っています。"
+  },
+  "historyIds": ["manseibashi-h1", "manseibashi-h2", "manseibashi-h3"],
+  "fieldPointIds": [
+    "manseibashi-p1",
+    "manseibashi-p2",
+    "manseibashi-p3",
+    "manseibashi-p4"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "akihabara-udx",
+      "reason": "神田川の向かい、秋葉原にあった市場の跡地。"
+    },
+    {
+      "spotId": "shiodome",
+      "reason": "東京駅の開業で役目が変わった、もう一つの始発駅。"
+    },
+    {
+      "spotId": "shimokita-senrogai",
+      "reason": "駅は残り、線路が消えた下北沢。こちらは線路が残り、駅が消えた。"
+    }
+  ],
+  "questions": [
+    "駅は、どんなときに「終点」から「途中」に変わるのだろう。",
+    "使われない駅を残しておいたことは、街に何をもたらしただろう。"
+  ],
+  "article": "spots/manseibashi",
+  "featured": false,
+  "addedAt": "2026-12-23",
+  "updatedAt": "2026-12-23"
+}

@@ -1068,5 +1068,445 @@
     "accessedAt": "2026-12-22",
     "license": null,
     "type": "company"
+  },
+  {
+    "id": "sanjikkenbori-wikipedia",
+    "title": "三十間堀川 - Wikipedia",
+    "publisher": "Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/三十間堀川",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  },
+  {
+    "id": "smtrc-ginza",
+    "title": "このまちアーカイブス 銀座・京橋 戦後復興期の銀座",
+    "publisher": "三井住友トラスト不動産",
+    "url": "https://smtrc.jp/town-archives/city/ginza/p08.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "chuo-canals",
+    "title": "令和5年度 中央区の戦後復興 焼跡の灰じん処理と掘割の埋め立て vol.2",
+    "publisher": "中央区",
+    "url": "https://www.city.chuo.lg.jp/a0013/kusei/kousoukeikaku/heiwajigyou/heiwavm/r5kikaku.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "kk-arikata",
+    "title": "東京高速道路（KK線）の既存施設のあり方検討会 第1回検討会資料",
+    "publisher": "東京都都市整備局",
+    "url": "https://www.toshiseibi.metro.tokyo.lg.jp/bunyabetsu/kotsu_butsuryu/pdf/arikata_06.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "kk-release",
+    "title": "東京高速道路（KK線）の廃止（東銀座出口を除く）について",
+    "publisher": "東京高速道路",
+    "url": "https://www.tokyo-kousoku.jp/pdf/PressRelease_20250214.pdf",
+    "publishedAt": "2025-02-14",
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "kk-wikipedia",
+    "title": "東京高速道路 - Wikipedia",
+    "publisher": "Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/東京高速道路",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  },
+  {
+    "id": "kk-official",
+    "title": "東京高速道路株式会社",
+    "publisher": "東京高速道路",
+    "url": "https://www.tokyo-kousoku.jp/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "sumida-park-plan",
+    "title": "墨田区公園マスタープラン 第2章 基礎条件",
+    "publisher": "墨田区",
+    "url": "https://www.city.sumida.lg.jp/kuseijoho/sumida_kihon/ku_kakusyukeikaku/kouenmasuterplan.files/kouenmasterplan_capter2-1.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "oyokogawa-wikipedia",
+    "title": "大横川親水公園 - Wikipedia",
+    "publisher": "Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/大横川親水公園",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  },
+  {
+    "id": "oyokogawa-park-official",
+    "title": "大横川親水公園",
+    "publisher": "墨田区",
+    "url": "https://www.city.sumida.lg.jp/sisetu_info/kouen/kunai_park_annai/sumida_park/park60.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "bunshun-shibuyagawa",
+    "title": "渋谷駅の地下には「川」が流れている…かつて葛飾北斎が浮世絵に描き、スクランブル交差点の足元に今も眠る“幻の川”の正体",
+    "publisher": "文春オンライン",
+    "url": "https://bunshun.jp/articles/-/91597",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "bunshun-ankyo",
+    "title": "新宿御苑から渋谷駅へ…東京のど真ん中を流れる「渋谷川」の暗渠には何がある？",
+    "publisher": "文春オンライン",
+    "url": "https://bunshun.jp/articles/-/46045",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "cat-street-wikipedia",
+    "title": "旧渋谷川遊歩道路 - Wikipedia",
+    "publisher": "Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/旧渋谷川遊歩道路",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  },
+  {
+    "id": "yokohama-hashi",
+    "title": "はしのはなし VOL.2 吉田川・新吉田川に架けられた橋",
+    "publisher": "横浜市道路局",
+    "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/doro/kensetsu/kyoryo/hashinohanashi.files/0002_20190123.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "yokohama-canals",
+    "title": "写真で見る都市横浜の河川運河（広報よこはま2025年2月号）",
+    "publisher": "横浜市",
+    "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/koho/insatsubutsu/koyoko/shiban/saihakken/202502.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "yokohama-odori-renewal",
+    "title": "「大通り公園リニューアルプラン」を策定しました！",
+    "publisher": "横浜市",
+    "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/kankyo/2025/1128odori-rp.files/0001_20251119.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "edogawa-furukawa",
+    "title": "江戸川区解説シート 古川親水公園",
+    "publisher": "江戸川区",
+    "url": "https://www.city.edogawa.tokyo.jp/documents/9201/4-07.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "furukawa-wikipedia",
+    "title": "古川親水公園 - Wikipedia",
+    "publisher": "Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/古川親水公園",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  },
+  {
+    "id": "edogawa-furukawa-park",
+    "title": "古川親水公園",
+    "publisher": "江戸川区",
+    "url": "https://www.city.edogawa.tokyo.jp/e066/kuseijoho/gaiyo/shisetsuguide/bunya/koendobutsuen/furukawa.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "trafficnews-shiki",
+    "title": "新宿歌舞伎町の「廃線」って？ 小道に隠されていた鉄道の記憶",
+    "publisher": "乗りものニュース",
+    "url": "https://trafficnews.jp/post/125921",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "shinjuku-shiki",
+    "title": "新宿遊歩道公園 四季の路",
+    "publisher": "新宿区",
+    "url": "https://www.city.shinjuku.lg.jp/seikatsu/midori01_001003.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "sunamachi-wikipedia",
+    "title": "都電砂町線 - Wikipedia",
+    "publisher": "Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/都電砂町線",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  },
+  {
+    "id": "santatsu-sunamachi",
+    "title": "亀戸から下町エリアを縦断！ 城東電気軌道砂町線の廃線跡を歩く",
+    "publisher": "さんたつ by 散歩の達人",
+    "url": "https://san-tatsu.jp/articles/136121/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "koto-minamisuna",
+    "title": "南砂緑道公園の改修の方針について",
+    "publisher": "江東区",
+    "url": "https://www.city.koto.lg.jp/470602/machizukuri/kasenkoen/hoshin/minamisunaryokudoukouenkeikaku.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "setagaya-tamaden",
+    "title": "玉川電気鉄道（玉電）",
+    "publisher": "世田谷区",
+    "url": "https://www.city.setagaya.lg.jp/02212/10489.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "trafficnews-kinuta",
+    "title": "「ジャリ電」から「ジャマ電」へ…復興のために走り抜けた東急砧線の昔といま",
+    "publisher": "乗りものニュース",
+    "url": "https://trafficnews.jp/post/86356",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "tamagawa-line-wikipedia",
+    "title": "東急玉川線 - Wikipedia",
+    "publisher": "Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/東急玉川線",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  },
+  {
+    "id": "trafficnews-kinuta-2",
+    "title": "「ジャリ電」から「ジャマ電」へ…復興のために走り抜けた東急砧線の昔といま（2ページ目）",
+    "publisher": "乗りものニュース",
+    "url": "https://trafficnews.jp/post/86356/2",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "shimokitazawa-wikipedia",
+    "title": "下北沢駅 - Wikipedia",
+    "publisher": "Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/下北沢駅",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  },
+  {
+    "id": "toyokeizai-shimokita",
+    "title": "小田急、シモキタ地下化で“ゴール”見える",
+    "publisher": "東洋経済オンライン",
+    "url": "https://toyokeizai.net/articles/-/13385",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "trafficnews-senrogai",
+    "title": "地上の線路跡地に温泉旅館、カフェ、イベント広場！ 下北沢で「下北線路街」計画始動",
+    "publisher": "乗りものニュース",
+    "url": "https://trafficnews.jp/post/89853",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "odakyu-senrogai",
+    "title": "下北線路街ニュース Vol.16",
+    "publisher": "小田急電鉄",
+    "url": "https://www.odakyu.jp/news/o5oaa100000239vp-att/o5oaa100000239vw.pdf",
+    "publishedAt": "2022-04-27",
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "company"
+  },
+  {
+    "id": "watch-senrogai",
+    "title": "「下北線路街」が全面開業。小田急線路跡地 全長1.7km",
+    "publisher": "Impress Watch",
+    "url": "https://www.watch.impress.co.jp/docs/news/1401898.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "kanaloco-kisha",
+    "title": "鉄道開業150年 みなとみらいに残る「汽車道」歩く",
+    "publisher": "神奈川新聞",
+    "url": "https://www.kanaloco.jp/news/life/article-854901.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "kishamichi-wikipedia",
+    "title": "汽車道 - Wikipedia",
+    "publisher": "Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/汽車道",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  },
+  {
+    "id": "santatsu-kisha",
+    "title": "空撮で見る、横浜博覧会後の臨港線廃線跡",
+    "publisher": "さんたつ by 散歩の達人",
+    "url": "https://san-tatsu.jp/articles/125289/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "mlit-kisha",
+    "title": "汽車道（事業概要・整備の経緯）",
+    "publisher": "国土交通省",
+    "url": "https://www.mlit.go.jp/common/000030159.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "nippon-manseibashi",
+    "title": "東京観光の新名所、赤レンガアーチの旧「万世橋駅」",
+    "publisher": "nippon.com",
+    "url": "https://www.nippon.com/articles/-/5577",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "trafficnews-manseibashi",
+    "title": "旧「万世橋駅」のいま 交通博物館の休憩所は階段に",
+    "publisher": "乗りものニュース",
+    "url": "https://trafficnews.jp/post/80022",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "manseibashi-wikipedia",
+    "title": "万世橋駅 - Wikipedia",
+    "publisher": "Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/万世橋駅",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": "CC BY-SA 4.0",
+    "type": "other"
+  },
+  {
+    "id": "trafficnews-shimogawara",
+    "title": "砂利・軍需品から競馬ファン・囚人まで！ いろいろ運んだ異色の国鉄線",
+    "publisher": "乗りものニュース",
+    "url": "https://trafficnews.jp/post/677423",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "shimogawara-shiori",
+    "title": "旧下河原線沿線探訪",
+    "publisher": "東京都立図書館",
+    "url": "https://www.library.metro.tokyo.lg.jp/guide/event/uploads/shimogawara_tate_2.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "public"
+  },
+  {
+    "id": "trafficnews-shimogawara-2",
+    "title": "砂利・軍需品から競馬ファン・囚人まで！ いろいろ運んだ異色の国鉄線（2ページ目）",
+    "publisher": "乗りものニュース",
+    "url": "https://trafficnews.jp/post/677423/2",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "press"
+  },
+  {
+    "id": "santatsu-shimogawara",
+    "title": "砂利も人も運んだ、働き者路線。下河原線の廃線跡を歩く",
+    "publisher": "さんたつ by 散歩の達人",
+    "url": "https://san-tatsu.jp/articles/135470/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-23",
+    "license": null,
+    "type": "press"
   }
 ]

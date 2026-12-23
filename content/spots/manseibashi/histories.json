@@ -1,0 +1,55 @@
+[
+  {
+    "id": "manseibashi-h1",
+    "spotId": "manseibashi",
+    "period": "1912年〜1943年",
+    "startYear": 1912,
+    "endYear": 1943,
+    "name": "万世橋駅",
+    "usage": "鉄道駅",
+    "description": "中央本線の始発駅として開業。辰野金吾らの設計による、赤レンガの駅舎が建っていた。",
+    "background": "駅前では路面電車に乗り換えられ、東京を代表する駅の一つとしてにぎわった。",
+    "turningPoint": "1919年に線路が東京駅まで延び、途中駅となった。関東大震災で駅舎も失い、1943年に営業を休止した。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": [
+      "nippon-manseibashi",
+      "trafficnews-manseibashi",
+      "manseibashi-wikipedia"
+    ]
+  },
+  {
+    "id": "manseibashi-h2",
+    "spotId": "manseibashi",
+    "period": "1936年〜2006年",
+    "startYear": 1936,
+    "endYear": 2006,
+    "name": "鉄道博物館・交通博物館",
+    "usage": "博物館",
+    "description": "東京駅の高架下から鉄道博物館が移り、駅と一体になって開館した。戦後は交通博物館として親しまれた。",
+    "background": "駅が休止したあとも、ホームや階段は閉ざされたまま残された。",
+    "turningPoint": "2006年5月14日に閉館し、鉄道博物館として、さいたま市へ移った。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["trafficnews-manseibashi", "nippon-manseibashi"]
+  },
+  {
+    "id": "manseibashi-h3",
+    "spotId": "manseibashi",
+    "period": "2013年〜現在",
+    "startYear": 2013,
+    "endYear": null,
+    "name": "マーチエキュート神田万世橋",
+    "usage": "商業施設・オフィス",
+    "description": "2013年9月に開業。高架橋のアーチの中に店が入り、旧ホームにデッキとカフェができた。",
+    "background": "1912年と1935年につくられた二つの階段も公開された。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": [
+      "trafficnews-manseibashi",
+      "nippon-manseibashi",
+      "manseibashi-wikipedia"
+    ]
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "minamisuna-ryokudo-h1",
+    "spotId": "minamisuna-ryokudo",
+    "period": "1920年〜1942年",
+    "startYear": 1920,
+    "endYear": 1942,
+    "name": "城東電気軌道砂町線",
+    "usage": "路面電車の軌道",
+    "description": "民間の会社が敷いた路面電車。1920年に最初の区間が開通し、1920年代の終わりまでに全線が開通した。",
+    "background": "沿線には小名木川などの運河が通り、工場が建っていた。",
+    "turningPoint": "1942年に東京市が買い取り、翌年に都電となった。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["sunamachi-wikipedia", "santatsu-sunamachi", "gsi-tiles"]
+  },
+  {
+    "id": "minamisuna-ryokudo-h2",
+    "spotId": "minamisuna-ryokudo",
+    "period": "1942年〜1972年",
+    "startYear": 1942,
+    "endYear": 1972,
+    "name": "都電砂町線",
+    "usage": "路面電車の軌道",
+    "description": "都電の29系統と38系統が走った。38系統は、錦糸堀車庫前と日本橋を結んだ。",
+    "background": "水神森から境川までは、二つの系統が同じ線路を使った。",
+    "turningPoint": "1972年11月に全線が廃止された。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["sunamachi-wikipedia", "santatsu-sunamachi"]
+  },
+  {
+    "id": "minamisuna-ryokudo-h3",
+    "spotId": "minamisuna-ryokudo",
+    "period": "1979年〜現在",
+    "startYear": 1979,
+    "endYear": null,
+    "name": "南砂緑道公園など",
+    "usage": "緑道公園",
+    "description": "南砂緑道公園は1979年に開園した。長さは1.0km、面積は1.3haある。",
+    "background": "大島、亀戸の緑道とあわせ、線路跡の多くを歩いてたどれる。南砂では、2025年秋から2027年春にかけて改修工事が行われている。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["koto-minamisuna", "santatsu-sunamachi"]
+  }
+]

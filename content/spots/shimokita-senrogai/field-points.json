@@ -1,0 +1,44 @@
+[
+  {
+    "id": "shimokita-senrogai-p1",
+    "spotId": "shimokita-senrogai",
+    "name": "reload",
+    "description": "東北沢と下北沢のあいだにある、小さな建物の集まる商店街。",
+    "latitude": 35.663112,
+    "longitude": 139.669656,
+    "approximate": false,
+    "observationGuide": "建物は細長い敷地に沿って並ぶ。複線の線路の幅を思い浮かべてみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["odakyu-senrogai"]
+  },
+  {
+    "id": "shimokita-senrogai-p2",
+    "spotId": "shimokita-senrogai",
+    "name": "NANSEI PLUSと「ののはら」",
+    "description": "下北沢駅の南西口の前にある施設と緑の広場。最後に完成したエリア。",
+    "latitude": 35.6607,
+    "longitude": 139.6664,
+    "approximate": true,
+    "observationGuide": "駅前に大きなビルではなく原っぱがある。誰が手入れをしているのかにも注目しよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["odakyu-senrogai", "watch-senrogai"]
+  },
+  {
+    "id": "shimokita-senrogai-p3",
+    "spotId": "shimokita-senrogai",
+    "name": "BONUS TRACK",
+    "description": "下北沢と世田谷代田のあいだにある、小さな店の並ぶ一角。",
+    "latitude": 35.659133,
+    "longitude": 139.663879,
+    "approximate": false,
+    "observationGuide": "店のあいだの空き地で足を止め、線路の向こう側だった街を見渡してみよう。",
+    "evidence": "visible",
+    "checkedAt": null,
+    "imageIds": [],
+    "sourceIds": ["odakyu-senrogai"]
+  }
+]

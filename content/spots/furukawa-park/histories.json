@@ -1,0 +1,51 @@
+[
+  {
+    "id": "furukawa-park-h1",
+    "spotId": "furukawa-park",
+    "period": "1590年〜1629年",
+    "startYear": 1590,
+    "endYear": 1629,
+    "name": "船堀川（行徳川）",
+    "usage": "運河",
+    "description": "徳川家康が江戸に入ったあと、もとの川筋をつなぎ直してつくった水路。行徳の塩を江戸へ運んだ。",
+    "background": "西へ進むと小名木川につながり、江戸の中心まで船で行くことができた。",
+    "turningPoint": "曲がりが多く、大きな船の通行に不便だったため、1629年に南側へまっすぐな新川が掘られた。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["edogawa-furukawa"]
+  },
+  {
+    "id": "furukawa-park-h2",
+    "spotId": "furukawa-park",
+    "period": "1629年〜1970年代",
+    "startYear": 1629,
+    "endYear": 1972,
+    "name": "古川",
+    "usage": "用水路・排水路",
+    "description": "船の道が新川へ移り、生活と農業の水路になった。川沿いの寺の風景は『江戸名所図会』に描かれた。",
+    "background": "昭和30年代の後半から住宅や工場が増え、汚水で悪臭を放つ川になった。",
+    "turningPoint": "1964年頃に埋め立てが計画されたが、地元の要望で見直され、1972年に親水計画がつくられた。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["edogawa-furukawa", "furukawa-wikipedia"]
+  },
+  {
+    "id": "furukawa-park-h3",
+    "spotId": "furukawa-park",
+    "period": "1973年〜現在",
+    "startYear": 1973,
+    "endYear": null,
+    "name": "古川親水公園",
+    "usage": "区立公園",
+    "description": "水に親しむことを目的とした、国内で最初の親水公園。長さは約1.2km。",
+    "background": "1974年に全建賞を受けた。区内ではその後、ほかの水路でも親水公園や親水緑道の整備が進んだ。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": [
+      "edogawa-furukawa-park",
+      "edogawa-furukawa",
+      "furukawa-wikipedia"
+    ]
+  }
+]

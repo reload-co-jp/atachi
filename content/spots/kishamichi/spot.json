@@ -1,0 +1,54 @@
+{
+  "id": "kishamichi",
+  "slug": "kishamichi",
+  "name": "横浜臨港線の跡地",
+  "currentName": "汽車道",
+  "formerName": "臨港線（税関線）",
+  "address": "神奈川県横浜市中区新港2丁目、西区みなとみらい2丁目",
+  "latitude": 35.453,
+  "longitude": 139.6355,
+  "description": "桜木町駅前と新港地区を結ぶ、海の上の遊歩道。港へ貨物を運んだ線路と鉄橋が、そのまま残されている。",
+  "hook": "足元のレールの先に、赤レンガ倉庫が見える。貨車の向かった先だ。",
+  "extentNote": "汽車道は、臨港線のうち約500mの区間にあたる。線路はその先、新港埠頭の倉庫や岸壁まで延びていた。",
+  "access": ["JR・横浜市営地下鉄桜木町駅から徒歩"],
+  "currentUsage": "遊歩道（港湾緑地）",
+  "formerUsages": ["貨物線"],
+  "turnedYear": 1986,
+  "regionId": "yokohama",
+  "categoryIds": ["railway", "waterfront"],
+  "mainImage": null,
+  "comparison": {
+    "layerIds": ["1945", "1961", "1974", "1987"],
+    "zoom": 17,
+    "note": "二つの細長い人工の島と、それをつなぐ鉄橋の形は、昔もいまも同じです。1945〜78年の写真では、周りに荷を運ぶ船が集まっています。"
+  },
+  "historyIds": ["kishamichi-h1", "kishamichi-h2", "kishamichi-h3"],
+  "fieldPointIds": [
+    "kishamichi-p1",
+    "kishamichi-p2",
+    "kishamichi-p3",
+    "kishamichi-p4"
+  ],
+  "relatedSpots": [
+    {
+      "spotId": "yokohama-red-brick",
+      "reason": "線路の先にあった、港の倉庫。"
+    },
+    {
+      "spotId": "minato-mirai",
+      "reason": "汽車道の入口側に広がっていた、造船所の跡地。"
+    },
+    {
+      "spotId": "odori-park",
+      "reason": "同じ横浜で、運河の跡を歩く道に変えた例。"
+    }
+  ],
+  "questions": [
+    "海の上に、わざわざ線路を敷いたのはなぜだろう。",
+    "古い鉄橋を、よそから運んでまで残す意味は何だろう。"
+  ],
+  "article": "spots/kishamichi",
+  "featured": false,
+  "addedAt": "2026-12-23",
+  "updatedAt": "2026-12-23"
+}

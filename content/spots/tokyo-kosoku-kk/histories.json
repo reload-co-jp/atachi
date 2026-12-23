@@ -1,0 +1,47 @@
+[
+  {
+    "id": "tokyo-kosoku-kk-h1",
+    "spotId": "tokyo-kosoku-kk",
+    "period": "江戸時代〜1965年頃",
+    "startYear": null,
+    "endYear": 1965,
+    "name": "外堀川・京橋川・汐留川",
+    "usage": "堀・河川",
+    "description": "江戸城の外堀と、そこから分かれて銀座の北と南を流れる川。数寄屋橋、京橋、土橋などの橋が架かっていた。",
+    "background": "「数寄屋橋」「京橋」などの地名は、これらの川に架かっていた橋の名である。",
+    "turningPoint": "戦後、自動車の道路を通すために埋め立てられた。",
+    "certainty": "supported",
+    "imageIds": [],
+    "sourceIds": ["chuo-canals", "kk-arikata"]
+  },
+  {
+    "id": "tokyo-kosoku-kk-h2",
+    "spotId": "tokyo-kosoku-kk",
+    "period": "1959年〜2025年",
+    "startYear": 1959,
+    "endYear": 2025,
+    "name": "東京高速道路（KK線）",
+    "usage": "自動車専用の道路・店舗",
+    "description": "川の跡に建てた高架の道路。1959年に一部が、1966年に全線が開通した。",
+    "background": "道路の下をビルにして店舗などに貸し、その賃料で道路を維持した。このため通行は無料だった。",
+    "turningPoint": "首都高速道路の日本橋区間の地下化に伴って役割が下がり、2025年4月5日に東銀座出口を除いて廃止された。",
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["kk-release", "kk-wikipedia"]
+  },
+  {
+    "id": "tokyo-kosoku-kk-h3",
+    "spotId": "tokyo-kosoku-kk",
+    "period": "2025年〜現在",
+    "startYear": 2025,
+    "endYear": null,
+    "name": "KK線再生事業",
+    "usage": "歩行者空間へ再生中",
+    "description": "上部を、歩行者中心の公共的な空間に変える事業が進む。高架下のビルは引き続き使われている。",
+    "background": "全区間の整備完了は、2030年代から2040年代が目標とされる。",
+    "turningPoint": null,
+    "certainty": "confirmed",
+    "imageIds": [],
+    "sourceIds": ["kk-release", "kk-official"]
+  }
+]
