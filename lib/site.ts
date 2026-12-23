@@ -33,3 +33,6 @@ export const formatDistance = (meters: number) =>
   meters < 1000
     ? `${Math.round(meters / 10) * 10}m`
     : `${(meters / 1000).toFixed(1)}km`
+
+/** Google Analytics 4 の測定 ID */
+export const GA_MEASUREMENT_ID = "G-R9X8L308JD"
