@@ -14,6 +14,7 @@ const sitemap = (): MetadataRoute.Sitemap =>
       "/regions/",
       "/routes/",
       "/about/",
+      "/privacy/",
     ],
     ...content.categories.map((c) => `/themes/${c.slug}/`),
     ...content.regions.map((r) => `/regions/${r.slug}/`),

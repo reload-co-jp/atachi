@@ -108,6 +108,11 @@ export const SiteFooter = () => (
           </Link>
         </p>
         <p className={css({ mt: "12px" })}>
+          <Link href="/privacy/" className={footLink}>
+            プライバシーポリシー
+          </Link>
+        </p>
+        <p className={css({ mt: "12px" })}>
           地図・空中写真：
           <a href={GSI_LIST_URL} className={footLink}>
             国土地理院 地理院タイル
