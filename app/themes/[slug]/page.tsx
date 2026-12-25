@@ -1,7 +1,8 @@
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { CollectionPage } from "@/components/collection"
-import { content, spotsInCategory } from "@/lib/content"
+import { GuideLinks } from "@/components/guide-list"
+import { content, guidesInCategory, spotsInCategory } from "@/lib/content"
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -31,7 +32,12 @@ const Page = async (props: Props) => {
       description={category.description}
       back={{ href: "/themes/", label: "ほかのテーマを見る" }}
       spots={spotsInCategory(category.id)}
-    />
+    >
+      <GuideLinks
+        label="このテーマの特集"
+        guides={guidesInCategory(category.id)}
+      />
+    </CollectionPage>
   )
 }
 

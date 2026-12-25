@@ -4,6 +4,7 @@ import { z } from "zod"
 import {
   categorySchema,
   fieldPointSchema,
+  guideSchema,
   historySchema,
   imageSchema,
   regionSchema,
@@ -62,6 +63,7 @@ const load = (): Content => {
     regions: read("regions.json", z.array(regionSchema)),
     categories: read("categories.json", z.array(categorySchema)),
     routes: read("routes.json", z.array(routeSchema)),
+    guides: read("guides.json", z.array(guideSchema)),
     sources: read("sources.json", z.array(sourceSchema)),
     images: read("images.json", z.array(imageSchema)),
     citations: Object.fromEntries(
@@ -119,6 +121,12 @@ export const spotsInRegion = (id: string): Spot[] => {
 
 export const routesWithSpot = (id: string) =>
   content.routes.filter((r) => r.spotIds.includes(id))
+
+export const guidesWithSpot = (id: string) =>
+  content.guides.filter((g) => g.items.some((i) => i.spotId === id))
+
+export const guidesInCategory = (id: string) =>
+  content.guides.filter((g) => g.categoryIds.includes(id))
 
 export type Reference = { source: Source; usedIn: string[] }
 

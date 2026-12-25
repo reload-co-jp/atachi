@@ -13,6 +13,7 @@ const sitemap = (): MetadataRoute.Sitemap =>
       "/themes/",
       "/regions/",
       "/routes/",
+      "/guides/",
       "/about/",
       "/privacy/",
     ],
@@ -22,6 +23,10 @@ const sitemap = (): MetadataRoute.Sitemap =>
   ]
     .map((p): MetadataRoute.Sitemap[number] => ({ url: SITE.url + p }))
     .concat(
+      content.guides.map((g) => ({
+        url: `${SITE.url}/guides/${g.slug}/`,
+        lastModified: g.updatedAt,
+      })),
       content.spots.map((s) => ({
         url: `${SITE.url}/spots/${s.slug}/`,
         lastModified: s.updatedAt,

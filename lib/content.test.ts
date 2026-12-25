@@ -80,6 +80,22 @@ describe("checkIntegrity", () => {
     expect(problems.join("\n")).toContain("年代順ではない")
   })
 
+  it("特集が別の跡地の観察ポイントを参照しているのを見つける", () => {
+    const [first, ...rest] = content.guides
+    const [a, b, ...items] = first.items
+    const problems = checkIntegrity({
+      ...content,
+      guides: [
+        {
+          ...first,
+          items: [{ ...a, fieldPointId: b.fieldPointId }, b, ...items],
+        },
+        ...rest,
+      ],
+    })
+    expect(problems.join("\n")).toContain("別の跡地のもの")
+  })
+
   it("本文からの未定義の出典の引用を見つける", () => {
     const problems = checkIntegrity({
       ...content,

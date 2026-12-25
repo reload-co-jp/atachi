@@ -1,6 +1,7 @@
 import type {
   Category,
   FieldPoint,
+  Guide,
   History,
   Region,
   Route,
@@ -16,6 +17,7 @@ export type Content = {
   regions: Region[]
   categories: Category[]
   routes: Route[]
+  guides: Guide[]
   sources: Source[]
   images: SiteImage[]
   /** 跡地idごとの、本文から引用されている出典id */
@@ -41,6 +43,7 @@ export const checkIntegrity = (c: Content): string[] => {
   const sources = ids("source", c.sources)
   const images = ids("image", c.images)
   ids("route", c.routes)
+  ids("guide", c.guides)
 
   const need = (set: Set<string>, id: string | null, where: string) => {
     if (id !== null && !set.has(id))
@@ -109,6 +112,22 @@ export const checkIntegrity = (c: Content): string[] => {
     r.spotIds.forEach((id) => need(spots, id, `route「${r.id}」`))
     if (r.legs.length !== r.spotIds.length)
       problems.push(`route「${r.id}」の legs と spotIds の数が違う`)
+  })
+  const guideSlugs = new Set<string>()
+  c.guides.forEach((g) => {
+    const at = `guide「${g.id}」`
+    if (guideSlugs.has(g.slug)) problems.push(`guideのslug「${g.slug}」が重複`)
+    guideSlugs.add(g.slug)
+    g.categoryIds.forEach((id) => need(categories, id, at))
+    g.items.forEach((i) => {
+      need(spots, i.spotId, at)
+      need(points, i.fieldPointId, at)
+      const point = c.fieldPoints.find((p) => p.id === i.fieldPointId)
+      if (point && point.spotId !== i.spotId)
+        problems.push(`${at} の「${i.fieldPointId}」は別の跡地のもの`)
+    })
+    if (new Set(g.items.map((i) => i.spotId)).size !== g.items.length)
+      problems.push(`${at} に同じ跡地が重複`)
   })
   return problems
 }
