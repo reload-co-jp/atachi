@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { CompareView } from "@/components/compare-view"
+import { GuideList } from "@/components/guide-list"
 import { MapView } from "@/components/map-view"
 import { RouteCard } from "@/components/route-card"
 import { SpotCard, SpotPicture } from "@/components/spot-card"
@@ -158,6 +159,11 @@ const Page = () => {
           </ul>
         </section>
       )}
+
+      <section className={section}>
+        <SectionHead title="特集" href="/guides/" linkLabel="特集一覧" />
+        <GuideList guides={content.guides} />
+      </section>
 
       <section className={section}>
         <SectionHead title="意外な過去を持つ場所" />

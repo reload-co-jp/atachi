@@ -4,6 +4,7 @@ import { notFound } from "next/navigation"
 import type { ReactNode } from "react"
 import { Article, Cite } from "@/components/article"
 import { CompareView } from "@/components/compare-view"
+import { GuideLinks } from "@/components/guide-list"
 import { InArticleAd } from "@/components/in-article-ad"
 import { MapView } from "@/components/map-view"
 import { SpotCard } from "@/components/spot-card"
@@ -21,6 +22,7 @@ import {
   getReferences,
   getRegion,
   getSpot,
+  guidesWithSpot,
   photoIds,
   readArticle,
   routesWithSpot,
@@ -531,6 +533,10 @@ const Page = async (props: Props) => {
           </Section>
 
           <Section id="related">
+            <GuideLinks
+              label="この跡地が登場する特集"
+              guides={guidesWithSpot(spot.id)}
+            />
             <ul className={cardGridClass}>
               {spot.relatedSpots.map((r) => (
                 <li key={r.spotId}>

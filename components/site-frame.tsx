@@ -10,6 +10,7 @@ const NAV = [
   { href: "/themes/", label: "テーマ" },
   { href: "/regions/", label: "地域" },
   { href: "/routes/", label: "コース" },
+  { href: "/guides/", label: "特集" },
 ]
 
 const navLink = css({

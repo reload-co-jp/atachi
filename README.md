@@ -52,6 +52,8 @@ public/images 掲載写真
 
 出典は `sources.json`、写真は `images.json`、地域・テーマ・コースは `regions.json`・`categories.json`・`routes.json` に登録します。
 
+複数の跡地を一つの切り口でまとめた特集は `guides.json` に登録すると、`/guides/<slug>/` に載ります。書く事実は、各跡地の記事で出典を示しているものに限ります。
+
 本文では次の部品が使えます。
 
 ```mdx

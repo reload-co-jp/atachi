@@ -133,6 +133,48 @@ export const routeSchema = z.strictObject({
   difficulty: z.enum(["easy", "normal", "hard"]),
 })
 
+/** 複数の跡地を一つの切り口でまとめた特集。事実は各跡地の記事にもとづく */
+export const guideSchema = z.strictObject({
+  id: slug,
+  slug,
+  /** 一覧やリンクに使う短い名称 */
+  name: z.string().min(1),
+  /** 見出しと title 要素に使う。末尾に件数が付く */
+  title: z.string().min(1),
+  description: z.string().min(1),
+  lead: z.array(z.string().min(1)).min(1),
+  /** 早見表の、items の keyFact を並べる列の見出し */
+  keyFactLabel: z.string().min(1),
+  /** この特集へのリンクを置くテーマ */
+  categoryIds: z.array(slug).min(1),
+  items: z
+    .array(
+      z.strictObject({
+        spotId: slug,
+        heading: z.string().min(1),
+        /** 特集で扱う時代の名称。跡地の formerName と違うときだけ書く */
+        formerName: z.string().min(1).optional(),
+        keyFact: z.string().min(1),
+        text: z.string().min(1),
+        /** 見どころとして紹介する、その跡地の観察ポイント */
+        fieldPointId: slug,
+      })
+    )
+    .min(2),
+  sections: z.array(
+    z.strictObject({
+      heading: z.string().min(1),
+      certainty: certaintySchema,
+      paragraphs: z.array(z.string().min(1)).min(1),
+    })
+  ),
+  faqs: z.array(
+    z.strictObject({ question: z.string().min(1), answer: z.string().min(1) })
+  ),
+  addedAt: date,
+  updatedAt: date,
+})
+
 export const sourceSchema = z.strictObject({
   id: slug,
   title: z.string().min(1),
@@ -179,6 +221,7 @@ export type FieldPoint = z.infer<typeof fieldPointSchema>
 export type Region = z.infer<typeof regionSchema>
 export type Category = z.infer<typeof categorySchema>
 export type Route = z.infer<typeof routeSchema>
+export type Guide = z.infer<typeof guideSchema>
 export type Source = z.infer<typeof sourceSchema>
 export type SiteImage = z.infer<typeof imageSchema>
 export type Certainty = z.infer<typeof certaintySchema>
