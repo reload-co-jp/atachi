@@ -39,3 +39,6 @@ export const GA_MEASUREMENT_ID = "G-R9X8L308JD"
 
 /** Google AdSense のサイト運営者 ID。public/ads.txt にも同じ ID を書く */
 export const ADSENSE_PUBLISHER_ID = "pub-6542845006087970"
+
+/** Google AdSense の記事内広告ユニットの ID */
+export const ADSENSE_IN_ARTICLE_SLOT = "4625326006"
