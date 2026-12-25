@@ -4,6 +4,7 @@ import { notFound } from "next/navigation"
 import type { ReactNode } from "react"
 import { Article, Cite } from "@/components/article"
 import { CompareView } from "@/components/compare-view"
+import { InArticleAd } from "@/components/in-article-ad"
 import { MapView } from "@/components/map-view"
 import { SpotCard } from "@/components/spot-card"
 import { cardGridClass } from "@/components/styles"
@@ -332,6 +333,8 @@ const Page = async (props: Props) => {
               references={references}
             />
           </Section>
+
+          <InArticleAd />
 
           <Section id="changes">
             <Timeline
